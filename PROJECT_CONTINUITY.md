@@ -18,3 +18,8 @@ For every LernWelt lesson (not merely each Lernfeld):
 4. Check coverage against official KMK curriculum and verify changing legal, technical and exam facts against authoritative current sources. Label corrections and supplementary material separately from the book-derived scope.
 5. Verify licenses of any reused third-party material, including attribution, source, license and modifications for CC BY 4.0; no protected PDFs or private materials in the public repository.
 6. Preserve prior previews and stable release until approval. V007 has 19 introductory LF1 lessons; full IT-Lernapp content comparison remains pending. This policy does not certify existing content as complete.
+
+
+## V008 LF1 — review
+- Preview `preview-v008-lf1.html`, commit e8fbfc45c34d1773e934df8bef7277c367d5f68e; 28 introductory lessons (4/5/11/4/4 across chapters 1.1–1.5), 28 practice tasks, 28 single-choice questions and 28 flashcards. Added error review using local storage. Previous previews and index unchanged.
+- Reviewed additional primary textbook pages 69–93, 97–116 and selected workbook pages, supplemented gaps on management, digital transformation, business software, economics, market equilibrium, customers and team development. Lesson-specific IT-Lernapp comparison is still open because actual course content is not accessible; public learning-method descriptions alone cannot establish content coverage. Legal details, full depth and browser functional tests remain pending. No proprietary book pages copied.
