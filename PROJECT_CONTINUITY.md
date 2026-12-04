@@ -8,3 +8,13 @@ V001: standalone HTML/CSS/JS interactive homepage prototype. German UI, responsi
 - Main reference: Westermann IT-Berufe Grundstufe LF1–5, 2nd ed. 2025, ISBN 978-3-14-220001-9, pp. 9–116. Workbook 2020, ISBN 978-3-14-220008-8, pp. 10–88, supplementary orientation only. Selected pages inspected; detailed full chapter review and comprehensive assessment pending.
 - Legal checks: BBiG §11 (Textform), FIAusbV §24, BetrVG §§60–61. Do not copy or publish proprietary PDFs, illustrations, exercises or answer keys. Original materials only. Verify specific third-party licenses before reuse; CC BY 4.0 requires attribution, license link and indication of changes; third-party exclusions must be checked.
 - Public Pages deployment not verified. Do not claim browser tests or live availability until checked. Next: review user feedback, expand LF1 in depth and validate every lesson against sources; integrate approved preview into stable navigation.
+
+
+## Binding editorial workflow — user instruction 2026-12-04
+For every LernWelt lesson (not merely each Lernfeld):
+1. Use the newest supplied Westermann Schülerbuch for the applicable Lernfeld as the primary source. For LF1–5 this is the second edition (2025), ISBN 978-3-14-220001-9. Use the matching workbook as a secondary source for competencies and practice, clearly marking older editions.
+2. Inspect the actual relevant pages; record edition, chapter and printed page range. Develop original German explanations, examples, diagrams, exercises and feedback. Do not copy proprietary book pages or reproduce exercise collections.
+3. Cross-check each lesson against the corresponding content of IT-Lernapp (https://it-lernapp.de/), including subtopics and terminology, whenever accessible. Add relevant missing topics in independently written form, clearly labeled as supplements. Record a per-lesson comparison status: verified / partial / not accessible. Do not infer the contents of gated courses from marketing pages; if unavailable, request the relevant user-supplied course outline or screenshots. Never mark a comparison complete without inspecting the actual corresponding content.
+4. Check coverage against official KMK curriculum and verify changing legal, technical and exam facts against authoritative current sources. Label corrections and supplementary material separately from the book-derived scope.
+5. Verify licenses of any reused third-party material, including attribution, source, license and modifications for CC BY 4.0; no protected PDFs or private materials in the public repository.
+6. Preserve prior previews and stable release until approval. V007 has 19 introductory LF1 lessons; full IT-Lernapp content comparison remains pending. This policy does not certify existing content as complete.
