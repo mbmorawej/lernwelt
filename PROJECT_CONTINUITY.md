@@ -23,3 +23,10 @@ For every LernWelt lesson (not merely each Lernfeld):
 ## V008 LF1 — review
 - Preview `preview-v008-lf1.html`, commit e8fbfc45c34d1773e934df8bef7277c367d5f68e; 28 introductory lessons (4/5/11/4/4 across chapters 1.1–1.5), 28 practice tasks, 28 single-choice questions and 28 flashcards. Added error review using local storage. Previous previews and index unchanged.
 - Reviewed additional primary textbook pages 69–93, 97–116 and selected workbook pages, supplemented gaps on management, digital transformation, business software, economics, market equilibrium, customers and team development. Lesson-specific IT-Lernapp comparison is still open because actual course content is not accessible; public learning-method descriptions alone cannot establish content coverage. Legal details, full depth and browser functional tests remain pending. No proprietary book pages copied.
+
+
+## Versioning rule (user instruction)
+- Keep V013 as the existing baseline for LF1. Increment only the revision suffix for iterative improvements within the same section: V013.1, V013.2, V013.3, etc. Display a decimal comma in the German UI (V013,1; V013,2); use a dot or hyphen in filenames for predictable URLs (e.g. preview-v013.1-lf1.html).
+- Increase the main version by one only when beginning a new substantial section after the current section is completed and approved (e.g. V014 for LF2). Do not increase it for layout fixes, small features, corrections or additions within LF1.
+- Preserve prior previews and stable files. Record changes in the continuity document. Existing V001–V013 files remain unchanged.
+- Project communication is always Persian even if the user writes German; educational content and default UI remain German.
