@@ -1,7 +1,7 @@
 /* LernWelt V013,8.2 — explicit offline save, no API or auth-response caching. */
 const CACHE="lernwelt-lf1-v01382-offline";
 const BASE=new URL("./",self.location.href);
-const allowed=[new URL("preview-v013.8.2-lf1.html",BASE).href,new URL("preview-v013.8.3-lf1.html",BASE).href,new URL("preview-v013.8.4-lf1.html",BASE).href,new URL("preview-v013.8.5-lf1.html",BASE).href,new URL("preview-v013.8.6-lf1.html",BASE).href,new URL("preview-v013.8.7-lf1.html",BASE).href,new URL("preview-v013.8.8-lf1.html",BASE).href,new URL("preview-v013.8.9-lf1.html",BASE).href,new URL("preview-v013.9-lf1.html",BASE).href,new URL("preview-v013.9.1-lf1.html",BASE).href,new URL("lernraum.html",BASE).href];
+const allowed=[new URL("preview-v013.8.2-lf1.html",BASE).href,new URL("preview-v013.8.3-lf1.html",BASE).href,new URL("preview-v013.8.4-lf1.html",BASE).href,new URL("preview-v013.8.5-lf1.html",BASE).href,new URL("preview-v013.8.6-lf1.html",BASE).href,new URL("preview-v013.8.7-lf1.html",BASE).href,new URL("preview-v013.8.8-lf1.html",BASE).href,new URL("preview-v013.8.9-lf1.html",BASE).href,new URL("preview-v013.9-lf1.html",BASE).href,new URL("preview-v013.9.1-lf1.html",BASE).href,new URL("preview-v014-techlab-lf1.html",BASE).href,new URL("lernraum.html",BASE).href];
 const config=new URL("lernwelt-auth-config.js?v=0132",BASE).href;
 const sdk="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0";
 self.addEventListener("install",e=>e.waitUntil(self.skipWaiting()));
