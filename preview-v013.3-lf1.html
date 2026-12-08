@@ -168,7 +168,7 @@ const local=snapshot(),remote=row?JSON.stringify(cleanState(row.state)):null,ver
 if(choice){
 const old=c.conflict;if(!old||old.remote!==remote||old.version!==version||old.local!==local){markConflict(c,remote,version,local);return false}
 if(!backupConflict(c,local,remote)){setSync(c,"error","Konflikt-Sicherung nicht möglich");return false}
-if(choice==="cloud"){if(!applyCloud(c,remote?JSON.parse(remote):null)){setSync(c,"error","Lokales Speichern fehlgeschlagen");return false}rememberBase(c,remote||emptySnapshot);c.conflict=null;setSync(c,"saved");return true}
+if(choice==="cloud"){if(!applyCloud(c,remote?JSON.parse(remote):null)){setSync(c,"error","Lokales Speichern fehlgeschlagen");return false}rememberBase(c,remote);c.conflict=null;setSync(c,"saved");return true}
 if(choice!=="local")return false;
 if(!(await writeCloud(c,local,row))){retry=true;c.conflict=null;return false}
 if(!isCurrent(c))return false;rememberBase(c,local);c.conflict=null;setSync(c,"saved");if(snapshot()!==local)retry=true;return true
