@@ -1,0 +1,10 @@
+/* LernWelt V013,8.2 — explicit offline save, no API or auth-response caching. */
+const CACHE="lernwelt-lf1-v01382-offline";
+const BASE=new URL("./",self.location.href);
+const allowed=[new URL("preview-v013.8.2-lf1.html",BASE).href,new URL("lernraum.html",BASE).href];
+const config=new URL("lernwelt-auth-config.js?v=0132",BASE).href;
+const sdk="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0";
+self.addEventListener("install",e=>e.waitUntil(self.skipWaiting()));
+self.addEventListener("activate",e=>e.waitUntil(self.clients.claim()));
+self.addEventListener("message",e=>{const port=e.ports[0];if(!port)return;const data=e.data||{};const url=data.url;if(!allowed.includes(url)){port.postMessage({ok:false,error:"Ungültige Seite"});return}e.waitUntil((async()=>{try{const cache=await caches.open(CACHE);if(data.type==="status"){port.postMessage({ok:true,saved:!!(await cache.match(url))});return}if(data.type==="remove"){await cache.delete(url);port.postMessage({ok:true,saved:false});return}if(data.type!=="save")throw Error("Ungültige Aktion");const response=await fetch(url,{cache:"reload",credentials:"same-origin"});if(!response.ok||!((response.headers.get("content-type")||"").includes("text/html")))throw Error("Lerntext nicht verfügbar");await cache.put(url,response);try{const r=await fetch(config,{cache:"reload"});if(r.ok)await cache.put(config,r);const s=await fetch(sdk,{mode:"no-cors",cache:"reload"});if(s.ok||s.type==="opaque")await cache.put(sdk,s)}catch{}port.postMessage({ok:true,saved:true})}catch(e){port.postMessage({ok:false,error:String(e.message||e)})}})())});
+self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET")return;const u=new URL(r.url);if(r.mode==="navigate"&&allowed.includes(u.origin+u.pathname)&&!u.search){e.respondWith((async()=>{try{return await fetch(r)}catch(error){const c=await caches.open(CACHE);const saved=await c.match(u.origin+u.pathname);if(saved)return saved;throw error}})());return}if(r.url===config||r.url===sdk){e.respondWith((async()=>{try{return await fetch(r)}catch(error){const c=await caches.open(CACHE);const saved=await c.match(r.url);if(saved)return saved;throw error}})())}});
