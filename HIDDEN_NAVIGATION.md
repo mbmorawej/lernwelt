@@ -1,21 +1,27 @@
-# Hidden Navigation Items — LernWelt V017.7
+# Hidden Navigation Items
 
-Status: preview only, 2026-12-08. Original rail remains in the DOM, hidden by CSS; no feature implementation removed. The following entries are intentionally not included in the glass bottom dock. Future placement is undecided.
+V017.7 – Glass Dock & Precise Screen Alignment (2026-12-08)
 
-| Original German label | Existing target / control | Status |
+The original sidebar remains in the DOM with its handlers; it is visually hidden. No learning feature or saved data was deleted. This inventory is for future placement.
+
+| Original item | Identifier | Status |
 |---|---|---|
-| Praxis | data-rail-tab=practice | Hidden from main navigation |
-| Quiz | data-rail-tab=quiz | Hidden from main navigation |
-| Lernkarten | data-rail-tab=cards | Hidden from main navigation |
-| Markierungen | data-rail-tab=highlights | Hidden from main navigation |
-| Notizen | data-rail-tab=notes | Hidden from main navigation |
-| Fehlertraining | data-rail-tab=review | Hidden from main navigation |
+| Praxis | practice | Hidden from main navigation |
+| Quiz | quiz | Hidden from main navigation |
+| Lernkarten | cards | Hidden from main navigation |
+| Markierungen | highlights | Hidden from main navigation |
+| Notizen | notes | Hidden from main navigation |
+| Fehlertraining | review | Hidden from main navigation |
+| Fokusmodus | railFocus | Hidden from main navigation |
 | Mehr | mobileMore | Hidden from main navigation |
-| Fokusmodus | railFocus | Hidden from main navigation; existing focus controls retained |
-| Hauptmenü ein-/ausklappen | railToggle | Hidden; obsolete for bottom dock |
+| Hauptmenü ein-/ausklappen | railToggle | Obsolete sidebar control, retained |
+| Lernmenü anzeigen | focusRestore | Hidden legacy sidebar restoration control |
 
 ## Visible dock
-Dashboard, Lernen, Suche, Lernfortschritt (existing dashboard fields), Profil (existing profile/account button). Original lesson-level controls remain available. No additional hidden feature menu is introduced.
+- Dashboard: existing returnToDashboard
+- Lernen: existing openCatalog
+- Suche: existing openSearch
+- Lernfortschritt: dashboard XP progress section (xpProgress)
+- Profil: existing profileBtn
 
-## Preview
-`preview-v017-7-glass-navigation.html`. Production `index.html` remains V015.4. Visual alignment and browser interaction still require testing.
+Existing topbar, lesson controls and learning state are retained. The dock uses German accessibility labels without visible captions. Preview only; production index.html is unchanged.
