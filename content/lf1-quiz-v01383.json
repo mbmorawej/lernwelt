@@ -12,15 +12,15 @@
       "Richtig: Anwendungsentwicklung."
     ],
     [
-      1,
-      "Wer verbindet IT und vernetzte Produktionssysteme?",
+      0,
+      "Ein Beruf hat vier Fachrichtungen. Was gilt für den Fachinformatiker-Beruf?",
       [
-        "Digitale Vernetzung",
-        "IT-System-Management",
-        "Digitalisierungsmanagement"
+        "Er umfasst vier Fachrichtungen innerhalb eines Berufs",
+        "Jede Fachrichtung ist ein völlig unabhängiger Ausbildungsberuf",
+        "Er umfasst ausschließlich Systemintegration"
       ],
       0,
-      "Richtig: Digitale Vernetzung."
+      "Im Lerntext wird der Fachinformatiker als ein Beruf mit vier Fachrichtungen beschrieben."
     ],
     [
       1,
@@ -58,15 +58,15 @@
       "Richtig: Ausbildungsordnung."
     ],
     [
-      0,
-      "Welcher Lernort vermittelt schulischen Unterricht?",
+      2,
+      "Wie kann eine Umschulung organisiert sein?",
       [
-        "Berufsschule",
-        "IHK-Prüfungsausschuss",
-        "Lieferant"
+        "Mit Bildungsträger und Praktikumsbetrieb",
+        "Ausschließlich durch ein IT-Unternehmen ohne Lernangebote",
+        "Nur durch einen IT-Hersteller"
       ],
       0,
-      "Richtig: Berufsschule."
+      "Die Lernorte einer Umschulung können von der regulären dualen Ausbildung abweichen; der berufliche Abschluss bleibt das Ziel."
     ],
     [
       1,
@@ -805,15 +805,15 @@
       "Richtig: DMS."
     ],
     [
-      1,
-      "Welche Funktion unterstützt BI?",
+      0,
+      "Welches Ziel verfolgen integrierte Unternehmensanwendungen?",
       [
-        "Datenauswertung",
-        "Reine Verkabelung",
-        "Druckerwartung"
+        "Betriebliche Daten und Prozesse verbinden",
+        "Daten grundsätzlich getrennt und widersprüchlich halten",
+        "Nur den Zugang zum Internet ermöglichen"
       ],
       0,
-      "Richtig: Datenauswertung."
+      "ERP und ergänzende Anwendungen verbinden betriebliche Daten und Vorgänge."
     ],
     [
       2,
