@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "version": "026.4",
+  "title": "Arbeitsplätze nach Kundenwunsch ausstatten",
+  "notice": "Eigenständig formulierte Einstiegslektionen entlang der Buchgliederung; keine vollständige Wiedergabe der Lehrbücher. Buchseiten sind Kapitelverweise, keine wörtlichen Zitate.",
+  "sources": [
+    {
+      "id": "book",
+      "name": "IT-Berufe – Schülerband, Grundstufe, Lernfelder 1–5",
+      "pages": "117–276",
+      "type": "Primärquelle / Kapitelstruktur"
+    },
+    {
+      "id": "workbook",
+      "name": "Westermann – IT-Berufe, Grundstufe, Arbeitsbuch",
+      "type": "Übungsorientierung; Aufgaben eigenständig formuliert"
+    },
+    {
+      "id": "app-hardware",
+      "name": "IT-Lernapp – PC- und Server-Hardware",
+      "url": "https://it-lernapp.de/courses/57",
+      "type": "Ergänzende öffentlich sichtbare Kursbeschreibung"
+    },
+    {
+      "id": "app-electric",
+      "name": "IT-Lernapp – Elektrotechnik / Schaltungs-Simulator",
+      "url": "https://it-lernapp.de/handbuch/schaltungs-simulator",
+      "type": "Ergänzender Themenhinweis"
+    },
+    {
+      "id": "app-numbers",
+      "name": "IT-Lernapp – Rechenfläche",
+      "url": "https://it-lernapp.de/handbuch/rechenflaeche",
+      "type": "Ergänzender Themenhinweis"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "2.1",
+      "title": "IT-Grundlagen",
+      "pages": "118–127",
+      "lessons": [
+        {
+          "id": "2.1.1",
+          "title": "EVA und Datenverarbeitung",
+          "page": 118,
+          "body": "Eingabegeräte erfassen Daten, die CPU verarbeitet sie nach Programmanweisungen, Ausgabegeräte stellen Ergebnisse dar. Speicher hält Programme und Daten bereit. Ein Scanner ist Eingabe, ein Monitor Ausgabe; ein Touchscreen erfüllt beide Aufgaben.",
+          "question": "Ordne Scanner, CPU und Monitor dem EVA-Prinzip zu.",
+          "answer": "Scanner: Eingabe; CPU: Verarbeitung; Monitor: Ausgabe.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.1.2",
+          "title": "Entwicklung der Computertechnik",
+          "page": 120,
+          "body": "Die Entwicklung von elektronischen Schaltungen über integrierte Schaltkreise zu Mikroprozessoren ermöglicht kompaktere und leistungsfähigere Systeme. Vergleiche Generationen anhand von Energiebedarf, Größe und Einsatzmöglichkeiten.",
+          "question": "Warum ermöglicht Integration kleinere Computer?",
+          "answer": "Viele elektronische Funktionen werden auf einem Chip zusammengefasst.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.1.3",
+          "title": "Technologische Trends",
+          "page": 124,
+          "body": "Bewerte neue Technologien anhand konkreter Anwendungsfälle statt allein anhand von Werbeaussagen. Vergleiche Nutzen, Kosten, Sicherheit und Lebensdauer.",
+          "question": "Nenne zwei Kriterien zur Bewertung eines neuen IT-Trends.",
+          "answer": "Zum Beispiel Nutzen und Gesamtkosten.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.1.4",
+          "title": "Hersteller und Systemarchitektur",
+          "page": 124,
+          "body": "Hardwarekomponenten und Software müssen zur Architektur passen. Bei der Auswahl sind Herstellerdokumentation, Befehlssatz und Systemanforderungen wichtig.",
+          "question": "Warum lässt sich nicht jede Software auf jeder Prozessorarchitektur ausführen?",
+          "answer": "Befehlssatz, Betriebssystem und verfügbare Software müssen zusammenpassen.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "IT-Systeme und Leistungsangebot",
+      "pages": "128–139",
+      "lessons": [
+        {
+          "id": "2.2.1",
+          "title": "Arbeitsumgebungen",
+          "page": 128,
+          "body": "Ein Arbeitsplatz wird für seine Nutzer und Aufgaben geplant. Büro, mobile Arbeit und technische Konstruktion stellen unterschiedliche Anforderungen an Leistung, Mobilität, Ergonomie und Schutz.",
+          "question": "Vergleiche einen mobilen Vertriebsarbeitsplatz mit einer CAD-Workstation.",
+          "answer": "Mobilität und Akkulaufzeit gegenüber Rechen- und Grafikleistung.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.2.2",
+          "title": "Systemarten",
+          "page": 133,
+          "body": "Desktop, Notebook, Workstation und Thin Client unterscheiden sich in Bauform und lokaler Verarbeitung. Thin Clients nutzen häufig zentrale Anwendungsdienste; ihre Eignung hängt von Netz und Server ab.",
+          "question": "Wann ist ein Thin Client sinnvoll?",
+          "answer": "Wenn Anwendungen zentral bereitgestellt werden und eine geeignete Verbindung besteht.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.2.3",
+          "title": "IT-Dienstleistungen",
+          "page": 139,
+          "body": "Ein Systemhaus kann Beratung, Beschaffung, Installation, Schulung und Wartung als Leistungen kombinieren. Das Angebot muss zum Kundenbedarf passen.",
+          "question": "Nenne drei Leistungen neben dem Hardwareverkauf.",
+          "answer": "Beratung, Installation und Schulung.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "Auswahlkriterien, Nachhaltigkeit und Schutz",
+      "pages": "140–149",
+      "lessons": [
+        {
+          "id": "2.3.1",
+          "title": "Qualität und Leistung",
+          "page": 140,
+          "body": "Vergleiche Systeme mit reproduzierbaren Anforderungen und geeigneten Messwerten. Zuverlässigkeit, Wartbarkeit und Support sind neben Geschwindigkeit wichtig.",
+          "question": "Warum ist der schnellste Rechner nicht immer die beste Wahl?",
+          "answer": "Kosten, Zuverlässigkeit und tatsächlicher Bedarf müssen ebenfalls passen.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.3.2",
+          "title": "Green IT",
+          "page": 143,
+          "body": "Energieeffiziente Hardware, Energiesparfunktionen, Reparatur und lange Nutzungsdauer können Ressourcenverbrauch senken. Bewerte auch Herstellung und Entsorgung.",
+          "question": "Nenne vier Green-IT-Maßnahmen.",
+          "answer": "Energiesparmodus, effiziente Netzteile, Reparatur und Wiederverwendung.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.3.3",
+          "title": "Wirtschaftlichkeit",
+          "page": 146,
+          "body": "Wirtschaftlichkeit betrachtet den erzielten Nutzen im Verhältnis zum Aufwand. Vergleiche Alternativen über denselben Zeitraum und berücksichtige Betriebskosten.",
+          "question": "Warum genügt der Kaufpreis nicht?",
+          "answer": "Energie, Wartung und weitere laufende Kosten fehlen.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.3.4",
+          "title": "IT-Sicherheit und Datenschutz",
+          "page": 147,
+          "body": "Vertraulichkeit, Integrität und Verfügbarkeit sind zentrale Schutzziele. Personenbezogene Daten benötigen geeignete Schutzmaßnahmen; Zugriffe sollen auf notwendige Berechtigungen beschränkt sein.",
+          "question": "Welche Maßnahme schützt die Vertraulichkeit?",
+          "answer": "Zum Beispiel geeignete Zugriffskontrolle oder Verschlüsselung.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "Komponenten und Software",
+      "pages": "150–198",
+      "lessons": [
+        {
+          "id": "2.4.1",
+          "title": "Zentraleinheit und Betriebssystem",
+          "page": 150,
+          "body": "CPU, RAM, Mainboard und Firmware arbeiten zusammen. Firmware initialisiert Hardware und startet den Bootvorgang; das Betriebssystem verwaltet Ressourcen und stellt Dienste für Anwendungen bereit.",
+          "question": "Was unterscheidet RAM und nichtflüchtigen Speicher?",
+          "answer": "RAM verliert gewöhnlich ohne Strom seinen Inhalt; nichtflüchtiger Speicher behält ihn.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.2",
+          "title": "Mainboard",
+          "page": 152,
+          "body": "Das Mainboard verbindet Komponenten und stellt Steckplätze, Stromversorgung und Schnittstellen bereit. Sockel, Formfaktor, RAM-Standard und Firmware müssen zu den ausgewählten Komponenten passen.",
+          "question": "Welche drei Merkmale sind für die Mainboard-Auswahl wichtig?",
+          "answer": "Zum Beispiel Sockel, RAM-Standard und Formfaktor.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.3",
+          "title": "Prozessor",
+          "page": 153,
+          "body": "Die CPU führt Befehle aus. Kerne, Threads, Takt, Architektur und Cache beeinflussen die Leistung je nach Arbeitslast. Ein Vergleich allein über GHz ist unzureichend.",
+          "question": "Warum kann eine CPU mit weniger GHz schneller sein?",
+          "answer": "Architektur, Befehle pro Takt und Parallelisierung unterscheiden sich.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.4",
+          "title": "Arbeitsspeicher",
+          "page": 157,
+          "body": "RAM stellt laufenden Programmen schnellen flüchtigen Speicher bereit. Kapazität, Datenrate, Latenz und Speicherkanäle beeinflussen die Leistung. DDR-Generationen sind nicht beliebig austauschbar.",
+          "question": "Warum müssen RAM und Mainboard zusammenpassen?",
+          "answer": "Speicherstandard, elektrische Eigenschaften und unterstützte Konfiguration unterscheiden sich.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.5",
+          "title": "Schnittstellen",
+          "page": 160,
+          "body": "PCIe verbindet Erweiterungen, SATA Massenspeicher und USB externe oder interne Geräte. M.2 beschreibt eine Bauform; NVMe ist ein Protokoll. Prüfe bei jedem Anschluss die tatsächlich unterstützte Technik.",
+          "question": "Sind alle M.2-SSDs automatisch NVMe-SSDs?",
+          "answer": "Nein, M.2 allein legt das Protokoll nicht fest.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.6",
+          "title": "Netzteil",
+          "page": 163,
+          "body": "Ein Netzteil wandelt elektrische Energie für die Komponenten um. Leistung, Anschlüsse, Schutzfunktionen und Wirkungsgrad müssen zur Konfiguration passen. Wirkungsgrad ist Ausgangsleistung geteilt durch Eingangsleistung.",
+          "question": "Ein Netzteil liefert 360 W bei 90 % Wirkungsgrad. Welche Leistung nimmt es auf?",
+          "answer": "400 W = 360 W / 0,9.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.7",
+          "title": "Massenspeicher",
+          "page": 165,
+          "body": "HDD speichert magnetisch, SSD nutzt Halbleiterspeicher. Vergleiche Kapazität, Zugriffsdauer, Datenrate, Haltbarkeit und Preis. Datensicherung bleibt unabhängig vom Speichertyp erforderlich.",
+          "question": "Warum ersetzt eine SSD kein Backup?",
+          "answer": "Auch SSDs können ausfallen; Löschung und Schadsoftware bleiben Risiken.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.8",
+          "title": "Tastaturen",
+          "page": 169,
+          "body": "Layout, Anschluss, Ergonomie, Bedienbarkeit und Einsatzbedingungen bestimmen die Auswahl. Spezialtastaturen können besondere Anforderungen erfüllen.",
+          "question": "Welche Kriterien gelten für einen gemeinsam genutzten Arbeitsplatz?",
+          "answer": "Zum Beispiel robustes Layout, Reinigung und einfache Bedienbarkeit.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.9",
+          "title": "Monitore",
+          "page": 171,
+          "body": "Auflösung, Größe, Panel, Anschlüsse und Ergonomie sind wichtige Auswahlgrößen. Für Bildbearbeitung sind unter anderem geeignete Farbdarstellung und Kalibrierung relevant.",
+          "question": "Warum ist eine höhere Auflösung nicht das einzige Qualitätsmerkmal?",
+          "answer": "Farbdarstellung, Kontrast, Ergonomie und weitere Merkmale zählen ebenfalls.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.10",
+          "title": "Drucker",
+          "page": 175,
+          "body": "Vergleiche Drucktechnologie, Seitenleistung, Duplex, Netzwerkfunktionen und Verbrauchsmaterial. Gesamtkosten hängen von Druckvolumen und Kosten pro Seite ab.",
+          "question": "Welche Kosten gehören neben dem Kaufpreis zum Druckervergleich?",
+          "answer": "Toner oder Tinte, Papier, Wartung und Energie.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.11",
+          "title": "Scanner",
+          "page": 182,
+          "body": "Scanner digitalisieren Dokumente. Auflösung, Einzug, Duplex und Ausgabeformate beeinflussen die Eignung. OCR kann aus Bilddaten durchsuchbaren Text erzeugen.",
+          "question": "Welches Merkmal hilft bei großen beidseitigen Dokumentstapeln?",
+          "answer": "Automatischer Dokumenteneinzug mit Duplexfunktion.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.12",
+          "title": "Zubehör und Barrierefreiheit",
+          "page": 183,
+          "body": "Eingabehilfen, verstellbare Halterungen, geeignete Anzeige- und Bedienhilfen sowie Ersatzteile werden nach individuellem Bedarf ausgewählt.",
+          "question": "Nenne zwei mögliche Hilfen für barrierearme Arbeitsplätze.",
+          "answer": "Zum Beispiel Bildschirmlesesoftware und alternative Eingabegeräte.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.13",
+          "title": "Unternehmenssoftware",
+          "page": 186,
+          "body": "Anwendungen unterstützen Geschäftsprozesse. Vergleiche Funktionen, Integration, Lizenzen und Bereitstellung. Bei Cloud-Diensten sind Datenschutz, Verfügbarkeit und Verantwortlichkeiten zu prüfen.",
+          "question": "Worin unterscheiden sich SaaS und IaaS?",
+          "answer": "SaaS stellt Anwendungen bereit; IaaS stellt Infrastrukturressourcen bereit.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.4.14",
+          "title": "IT-Lösungen",
+          "page": 196,
+          "body": "Eine Lösung kombiniert geeignete Geräte, Software und Dienstleistungen für einen konkreten Auftrag. Standardangebote und individuell konfigurierte Systeme unterscheiden sich im Planungsaufwand.",
+          "question": "Warum benötigt eine Spezial-Workstation eine genauere Analyse?",
+          "answer": "Spezielle Anwendungen stellen unterschiedliche Anforderungen an Leistung und Ausstattung.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "title": "Kundenorientierung und Projektplanung",
+      "pages": "199–218",
+      "lessons": [
+        {
+          "id": "2.5.1",
+          "title": "Kundenzufriedenheit",
+          "page": 200,
+          "body": "Erwartungen werden aufgenommen und in nachvollziehbare Anforderungen übersetzt. Rückmeldungen und Abnahmekriterien helfen, die erbrachte Leistung zu bewerten.",
+          "question": "Wie lässt sich Kundenzufriedenheit bei der Abnahme unterstützen?",
+          "answer": "Vorab vereinbarte Kriterien prüfen und den Kunden einweisen.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.5.2",
+          "title": "Marketing und Verkauf",
+          "page": 210,
+          "body": "IT-Angebote werden für passende Zielgruppen verständlich dargestellt. Vorteile sollten durch belegbare Eigenschaften gestützt werden.",
+          "question": "Wie unterscheidet sich eine Eigenschaft vom Kundennutzen?",
+          "answer": "Eine Eigenschaft beschreibt das Produkt; Nutzen beschreibt den Vorteil im konkreten Einsatz.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.5.3",
+          "title": "Projektmanagement",
+          "page": 212,
+          "body": "Teile einen Auftrag in Arbeitspakete, ordne Zuständigkeiten zu und plane Abhängigkeiten und Termine. Ein Netzplan macht zeitliche Abhängigkeiten sichtbar.",
+          "question": "Was bedeutet kritischer Pfad?",
+          "answer": "Die Folge zeitkritischer Vorgänge, deren Verzögerung den Projektendtermin verschiebt, sofern kein Puffer vorhanden ist.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "title": "Bedarf und Anforderungen",
+      "pages": "219–224",
+      "lessons": [
+        {
+          "id": "2.6.1",
+          "title": "Anforderungsanalyse",
+          "page": 219,
+          "body": "Beginne mit Kundenanfrage und Ist-Analyse. Ermittle Ziele, Einschränkungen und Bedarf im Gespräch, bevor ein Lösungskonzept entsteht.",
+          "question": "Warum ist eine Ist-Analyse vor dem Kauf wichtig?",
+          "answer": "Bestehende Ressourcen und Schnittstellen können die Lösung beeinflussen.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.6.2",
+          "title": "Kundenanforderungen",
+          "page": 220,
+          "body": "Ein Lastenheft beschreibt die gewünschten Ergebnisse aus Sicht des Auftraggebers. Funktionale Anforderungen beschreiben Funktionen, nichtfunktionale Anforderungen beispielsweise Qualität oder Leistung.",
+          "question": "Formuliere eine nichtfunktionale Anforderung.",
+          "answer": "Zum Beispiel: Die Anwendung soll innerhalb von zwei Sekunden reagieren.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.6.3",
+          "title": "Systemvoraussetzungen",
+          "page": 223,
+          "body": "Prüfe Hardware, Software, Betriebssystem, Treiber und Infrastruktur gegen die dokumentierten Anforderungen. Halte Abweichungen fest.",
+          "question": "Was ist vor einer Softwareinstallation zu prüfen?",
+          "answer": "Unter anderem unterstütztes Betriebssystem, Speicherbedarf und Lizenz.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.7",
+      "title": "Pflichtenheft und Lösungsvarianten",
+      "pages": "225–243",
+      "lessons": [
+        {
+          "id": "2.7.1",
+          "title": "Desktop und Workstation",
+          "page": 225,
+          "body": "Ein Pflichtenheft konkretisiert die geplante Umsetzung. Leite Komponenten und Prüfkriterien aus dem Lastenheft ab.",
+          "question": "Was unterscheidet Lastenheft und Pflichtenheft?",
+          "answer": "Lastenheft: was benötigt wird; Pflichtenheft: wie es umgesetzt wird.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.7.2",
+          "title": "Notebook und Tablet",
+          "page": 232,
+          "body": "Mobile Arbeitsplätze benötigen passende Akkulaufzeit, Gewicht, Eingabemöglichkeiten, Anschlüsse und Sicherheitsfunktionen.",
+          "question": "Was ist bei einem mobilen Außendienstgerät besonders zu beachten?",
+          "answer": "Mobilität, Akkulaufzeit, geeignete Verbindung und Schutz.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.7.3",
+          "title": "Thin Clients",
+          "page": 235,
+          "body": "Zentral bereitgestellte Anwendungen können lokale Anforderungen reduzieren. Serverkapazität, Netzverfügbarkeit und Lizenzierung müssen jedoch berücksichtigt werden.",
+          "question": "Welche Folge kann ein Netzwerkausfall haben?",
+          "answer": "Zentral bereitgestellte Anwendungen können unerreichbar sein.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.7.4",
+          "title": "Miete, Leasing und DaaS",
+          "page": 241,
+          "body": "Kauf, Miete und Leasing unterscheiden sich in Eigentum, Zahlungsverlauf und Vertragsbedingungen. Desktop as a Service stellt Arbeitsumgebungen als Dienst bereit.",
+          "question": "Welche Größen sind bei einem Vergleich zu berücksichtigen?",
+          "answer": "Laufzeit, Gesamtzahlungen, Leistungen und Bedingungen am Vertragsende.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.8",
+      "title": "Kalkulation und Rendite",
+      "pages": "244–252",
+      "lessons": [
+        {
+          "id": "2.8.1",
+          "title": "Umsatz, Kosten und Gewinn",
+          "page": 244,
+          "body": "Umsatz entsteht durch Verkauf von Leistungen. Gewinn ergibt sich vereinfacht aus Erträgen abzüglich Aufwendungen. Umsatz ist daher nicht mit Gewinn gleichzusetzen.",
+          "question": "Erlöse 12.000 €, Aufwendungen 9.000 €. Ergebnis?",
+          "answer": "3.000 € Gewinn.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.8.2",
+          "title": "Handelskalkulation",
+          "page": 246,
+          "body": "Rabatt, Skonto und Bezugskosten beeinflussen den Bezugspreis. Rechne Prozentabzüge nacheinander auf der jeweiligen Basis.",
+          "question": "Listenpreis 1.000 €, 10 % Rabatt, 2 % Skonto, 20 € Bezugskosten. Bezugspreis?",
+          "answer": "902 € = 1.000 × 0,9 × 0,98 + 20.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.8.3",
+          "title": "Stundensatz",
+          "page": 250,
+          "body": "Ein kostendeckender Stundensatz berücksichtigt relevante Kosten und tatsächlich verrechenbare Arbeitsstunden. Ein Gewinnzuschlag kann hinzukommen.",
+          "question": "60.000 € Kosten bei 1.200 verrechenbaren Stunden. Kostensatz?",
+          "answer": "50 €/h.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.8.4",
+          "title": "TCO und ROI",
+          "page": 252,
+          "body": "Total Cost of Ownership betrachtet Kosten über die Nutzungsdauer. ROI setzt einen definierten Erfolg ins Verhältnis zum investierten Kapital; die verwendete Definition muss zur Aufgabe passen.",
+          "question": "Kauf 800 €, Betrieb 120 € pro Jahr, drei Jahre. Vereinfachte TCO?",
+          "answer": "1.160 € = 800 + 3 × 120.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.9",
+      "title": "Beschaffung und Angebotsvergleich",
+      "pages": "253–263",
+      "lessons": [
+        {
+          "id": "2.9.1",
+          "title": "Beschaffungsplanung",
+          "page": 254,
+          "body": "Ermittle Bedarf, recherchiere Anbieter und plane Beschaffungszeitpunkt und Menge. Lieferfähigkeit und Qualität gehören zur Bewertung.",
+          "question": "Wann eignet sich Bedarfsbeschaffung?",
+          "answer": "Wenn konkrete Mengen bei Bedarf bestellt werden können und Lieferzeiten vertretbar sind.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.9.2",
+          "title": "Quantitativer Angebotsvergleich",
+          "page": 257,
+          "body": "Vergleiche Angebote auf einheitlicher Mengen- und Preisbasis, einschließlich relevanter Nebenkosten.",
+          "question": "A kostet 100 € plus 10 € Versand, B 108 € frei Haus. Welches Angebot ist günstiger?",
+          "answer": "B mit 108 € gegenüber A mit 110 €.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.9.3",
+          "title": "Nutzwertanalyse",
+          "page": 258,
+          "body": "Gewichte Kriterien, bewerte Alternativen nach einheitlicher Skala und addiere gewichtete Punkte. Muss-Kriterien sollten vorab geprüft werden.",
+          "question": "Leistung 60 % mit 4 Punkten, Service 40 % mit 3 Punkten. Nutzwert?",
+          "answer": "3,6 Punkte = 0,6 × 4 + 0,4 × 3.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.9.4",
+          "title": "Verträge und AGB",
+          "page": 260,
+          "body": "Unterscheide Vertragsarten anhand der vereinbarten Leistung. Prüfe Vertragsinhalt, Lieferbedingungen und wirksam einbezogene Bedingungen; konkrete Rechtsfragen brauchen aktuelle Quellen.",
+          "question": "Was ist bei einem Angebot vor Bestellung zu prüfen?",
+          "answer": "Leistungsumfang, Preis, Liefer- und Zahlungsbedingungen.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.10",
+      "title": "Installation und Übergabe",
+      "pages": "264–275",
+      "lessons": [
+        {
+          "id": "2.10.1",
+          "title": "Abnahme vorbereiten",
+          "page": 265,
+          "body": "Prüfe gelieferte Waren gegen Bestellung, dokumentiere Mängel und teste vereinbarte Funktionen. Abnahmekriterien werden vorab festgelegt.",
+          "question": "Was gehört in ein Abnahmeprotokoll?",
+          "answer": "Prüfkriterien, Ergebnisse, Mängel, Datum und Beteiligte.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.10.2",
+          "title": "Arbeitssicherheit und Ergonomie",
+          "page": 267,
+          "body": "Arbeitsplätze müssen sicher eingerichtet werden. Beachte geeignete Arbeitsmittel, ergonomische Anordnung und elektrische Sicherheit; Hardwarearbeiten erfolgen spannungsfrei.",
+          "question": "Nenne zwei ergonomische Maßnahmen.",
+          "answer": "Zum Beispiel geeignete Monitorhöhe und anpassbarer Arbeitsstuhl.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.10.3",
+          "title": "Risikoanalyse",
+          "page": 272,
+          "body": "Identifiziere schützenswerte Werte, Gefährdungen und mögliche Auswirkungen. Bewerte Risiken und wähle geeignete Maßnahmen.",
+          "question": "Wie lässt sich das Risiko eines Datenverlusts reduzieren?",
+          "answer": "Durch geeignete Datensicherung und getestete Wiederherstellung.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.10.4",
+          "title": "Entsorgung und Recycling",
+          "page": 273,
+          "body": "IT-Geräte und Batterien werden geeigneten Rückgabe- und Verwertungswegen zugeführt. Datenträger benötigen vor Weitergabe eine angemessene Datenlöschung.",
+          "question": "Warum genügt das Löschen einer Datei vor Geräteweitergabe nicht immer?",
+          "answer": "Daten können wiederherstellbar bleiben.",
+          "source": "book",
+          "status": "intro"
+        },
+        {
+          "id": "2.10.5",
+          "title": "Liefer- und Installationsprozess",
+          "page": 275,
+          "body": "Plane Lieferung, Aufbau, Konfiguration, Funktionstest, Einweisung und Übergabe als nachvollziehbaren Ablauf.",
+          "question": "Warum sollten Tests vor Übergabe erfolgen?",
+          "answer": "Fehler werden erkannt, bevor das System produktiv eingesetzt wird.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    },
+    {
+      "id": "2.11",
+      "title": "Kompetenzkontrolle",
+      "pages": "276",
+      "lessons": [
+        {
+          "id": "2.11.1",
+          "title": "Reflexion und Transfer",
+          "page": 276,
+          "body": "Bewerte, ob du Kundenbedarf ermitteln, ein passendes System begründen, Kosten vergleichen und eine Übergabe dokumentieren kannst. Übertrage das Gelernte auf einen neuen Fall.",
+          "question": "Entwirf einen kurzen Plan für fünf neue Büroarbeitsplätze.",
+          "answer": "Bedarf ermitteln, Lösung planen, Angebote vergleichen, beschaffen, installieren, prüfen und übergeben.",
+          "source": "book",
+          "status": "intro"
+        }
+      ]
+    }
+  ],
+  "supplements": [
+    {
+      "id": "S1",
+      "title": "Elektrotechnik-Rechnen",
+      "body": "U = R × I; P = U × I. Beispiel: 12 V bei 2 A entsprechen 24 W. Energie in kWh ergibt sich aus Leistung in kW × Zeit in Stunden.",
+      "question": "Ein Gerät benötigt 60 W und läuft 5 Stunden. Energiebedarf?",
+      "answer": "0,3 kWh.",
+      "source": "app-electric",
+      "status": "supplement",
+      "comparison": "Ergänzende Rechenübung; nicht als nachgewiesene Buchlücke markiert."
+    },
+    {
+      "id": "S2",
+      "title": "Zahlensysteme und Datenmengen",
+      "body": "Binär verwendet Basis 2, hexadezimal Basis 16. 1 Byte = 8 Bit. 1 KiB = 1024 Byte, 1 kB = 1000 Byte.",
+      "question": "1010₂ entspricht welcher Dezimalzahl?",
+      "answer": "10.",
+      "source": "app-numbers",
+      "status": "supplement",
+      "comparison": "Ergänzende Rechenübung; Zuordnung zu LF2 didaktisch, nicht als nachgewiesene Buchlücke markiert."
+    },
+    {
+      "id": "S3",
+      "title": "ECC, PCIe-Lanes und moderne Schnittstellen",
+      "body": "ECC kann je nach Implementierung bestimmte Speicherfehler erkennen und korrigieren. PCIe-Lanes bestimmen zusammen mit der Generation die mögliche Datenrate. USB-C bezeichnet die Steckerform, nicht automatisch ein bestimmtes Protokoll.",
+      "question": "Garantiert USB-C eine Thunderbolt-Verbindung?",
+      "answer": "Nein, die unterstützten Protokolle müssen geprüft werden.",
+      "source": "app-hardware",
+      "status": "supplement",
+      "comparison": "Öffentliche Kursbeschreibung bestätigt Themen; genaue Buchabdeckung nicht vollständig geprüft."
+    }
+  ]
+}
