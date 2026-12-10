@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "version": "025.0",
+  "notice": "Lehrmodelle: technische Produktdaten, Lizenz und Montagefreigabe getrennt. Das generische Mainboard ist nicht als AM5 verifiziert.",
+  "parts": [
+    {
+      "id": "board-atx",
+      "category": "mainboard",
+      "name": "ATX Mainboard · Lehrmodell",
+      "asset": "atx-motherboard-optimized.glb",
+      "creator": "Innerscene",
+      "license": "CC0-1.0",
+      "source": "https://innerscene.com/",
+      "spec": {
+        "formFactor": "ATX",
+        "socket": null,
+        "memoryType": null
+      },
+      "status": "unverified",
+      "notes": "Generisches Modell; Sockel und Hersteller nicht bestätigt."
+    },
+    {
+      "id": "cpu-7600x",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 7600X",
+      "asset": "ryzen-7600x-fit.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pKoWp",
+      "spec": {
+        "socket": "AM5",
+        "tdpWatts": 105,
+        "memoryType": "DDR5"
+      },
+      "status": "unverified",
+      "notes": "Montageprofil für Lehrmodell; keine bestätigte Board-Kompatibilität."
+    },
+    {
+      "id": "ram-ddr5",
+      "category": "ram",
+      "name": "Corsair VENGEANCE RGB DDR5",
+      "asset": "ram-corsair-ddr5.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pIONC",
+      "spec": {
+        "memoryType": "DDR5"
+      },
+      "status": "unverified",
+      "notes": "Kapazität, QVL und exakte Produktvariante nicht verifiziert."
+    },
+    {
+      "id": "gpu-black",
+      "category": "gpu",
+      "name": "Black Graphics Card",
+      "asset": "gpu-black.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pKosX",
+      "spec": {
+        "interface": "PCIe"
+      },
+      "status": "unverified",
+      "notes": "Generisches Modell; Abmessungen und Strombedarf nicht bestätigt."
+    },
+    {
+      "id": "ssd-sn7100",
+      "category": "ssd",
+      "name": "WD BLACK SN7100",
+      "asset": "ssd-wd-sn7100.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pK9YD",
+      "spec": {
+        "interface": "NVMe",
+        "formFactor": "M.2 2280"
+      },
+      "status": "unverified",
+      "notes": "M.2-Slot und Lane-Konfiguration prüfen."
+    },
+    {
+      "id": "cooler-wraith",
+      "category": "cooler",
+      "name": "AMD Wraith Stealth",
+      "asset": "cooler-wraith-stealth.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pJXNM",
+      "spec": {},
+      "status": "unverified",
+      "notes": "Kühlleistung für 7600X nicht freigegeben; Kabel fehlt."
+    },
+    {
+      "id": "psu-basic",
+      "category": "psu",
+      "name": "Power Supply – Basic",
+      "asset": null,
+      "creator": "Up1x",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/6WMWT",
+      "spec": {},
+      "status": "planned",
+      "notes": "Noch nicht integriert; keine Leistungsdaten."
+    }
+  ]
+}
