@@ -1,0 +1,38 @@
+/* LernfachIT Design System v1: UI only. Never target canvas or 3D transforms.
+   New views use these tokens and the existing Anzeige preferences. */
+:root{--lfit-ui:var(--lw-ui-scale,1);--lfit-reading:var(--lw-reading-scale,1);--lfit-font-base:18px;--lfit-font-secondary:16px;--lfit-font-title:22px;--lfit-font-section:26px;--lfit-font-page:32px;--lfit-touch:44px;--lfit-gap:12px;--lfit-radius:16px;--lfit-body-size:calc(var(--lfit-font-base)*var(--lfit-reading));--lfit-small-size:calc(var(--lfit-font-secondary)*var(--lfit-reading));--lfit-control-size:calc(var(--lfit-font-base)*var(--lfit-ui));--lfit-heading-size:calc(var(--lfit-font-title)*var(--lfit-reading));--lfit-control-height:calc(var(--lfit-touch)*var(--lfit-ui))}
+html[data-lfit-view="manager"]{--lfit-ui:var(--ui,1);--lfit-reading:var(--manager-text,1)}
+html[data-lfit-view="lab"]{--lfit-ui:var(--lab-ui,1);--lfit-reading:var(--lab-text,1)}
+/* Scope to known UI containers; leave renderer and interaction geometry alone. */
+#lwFutureCampus .lwc-portals button[data-campus] strong,#lwFutureCampus .lwc-portals button#lwHardwareStudio strong{font-size:var(--lfit-control-size);line-height:1.3}
+#lwFutureCampus .lwc-portals button[data-campus] small,#lwFutureCampus .lwc-portals button#lwHardwareStudio small{font-size:var(--lfit-small-size);line-height:1.4}
+#lwFutureCampus .lwc-top-actions button,#lwFutureCampus #lwCampusAuth button{font-size:var(--lfit-control-size);min-height:var(--lfit-control-height)}
+#lwFutureCampus .lwc-copy p{font-size:var(--lfit-body-size)}
+#lwFutureCampus .lwc-foot{font-size:var(--lfit-small-size)}
+#lwFutureCampus .lwc-version{font-size:var(--lfit-small-size)}
+#lfitEngineeringStudio{font-size:var(--lfit-body-size)!important}
+#lfitEngineeringStudio header strong{font-size:var(--lfit-heading-size);line-height:1.3}
+#lfitEngineeringStudio button,#lfitEngineeringStudio input,#lfitEngineeringStudio select,#lfitEngineeringStudio textarea{font-size:var(--lfit-control-size);min-height:var(--lfit-control-height)}
+#lfitEngineeringStudio p,#lfitEngineeringStudio label{font-size:var(--lfit-body-size);line-height:1.5}
+#lfitEngineeringStudio h2{font-size:calc(var(--lfit-font-section)*var(--lfit-reading))}
+#lfitEngineeringStudio h3{font-size:var(--lfit-heading-size)}
+#lfitEngineeringStudio small{font-size:var(--lfit-small-size)}
+#utilityDialog{font-size:var(--lfit-body-size)}
+#utilityDialog :is(button,input,select,textarea){font-size:var(--lfit-control-size)}
+#utilityDialog p{font-size:var(--lfit-body-size);line-height:1.5}
+#lfHardware .hwTop strong,#lfHardware .hwTop button,#lfHardware .hwNav button{font-size:var(--lfit-control-size)!important}
+#lfHardware .hwCard h3{font-size:var(--lfit-heading-size)!important}
+#lfHardware .hwCard small,#lfHardware .hwCard p{font-size:var(--lfit-small-size)!important;line-height:1.45}
+#lesson #theory :is(p,li),#lesson #lessonSummary{font-size:var(--lfit-body-size)!important;line-height:1.65}
+#overview .quick-body,#overview .lw-field-title{font-size:var(--lfit-small-size)}
+html[data-lfit-view="manager"] body{font-size:var(--lfit-body-size)}
+html[data-lfit-view="manager"] :is(button,input,select){font-size:var(--lfit-control-size)}
+html[data-lfit-view="manager"] .muted{font-size:var(--lfit-small-size)}
+html[data-lfit-view="manager"] #projectName{font-size:var(--lfit-heading-size)}
+html[data-lfit-view="lab"] #labSidebar h1{font-size:var(--lfit-heading-size);white-space:normal;overflow-wrap:anywhere}
+html[data-lfit-view="lab"] :is(#labTabs button,#parts,#labTools button,#labControls .bar button,#labControls select,#labInfo button){font-size:var(--lfit-control-size);line-height:1.3}
+html[data-lfit-view="lab"] #labTabs .projectPartLabel small{font-size:var(--lfit-small-size)}
+html[data-lfit-view="lab"] :is(#labControls [role=status],#status,#labInfo p,#labInfo small,#labInfo .note,#partHint,#labControls .labGroup p){font-size:var(--lfit-small-size)!important;line-height:1.45}
+html[data-lfit-view="lab"] #labInfo #lessonText{font-size:var(--lfit-body-size)}
+html[data-lfit-view="lab"] #labInfo :is(h1,h2){font-size:var(--lfit-heading-size)}
+@media(max-width:700px){#lfitEngineeringStudio header{flex-wrap:wrap}#lfitEngineeringStudio main{min-height:0}#lfitEngineeringStudio nav button{min-height:var(--lfit-control-height)}}
