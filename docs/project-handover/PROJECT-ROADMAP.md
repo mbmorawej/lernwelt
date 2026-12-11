@@ -19,3 +19,6 @@ V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchang
 - V027.5.6 implemented as user-priority usability release. Next: one-click browser report review, then resume residual collision/individual rear I/O and GPU evidence; no more routine multi-step user checklists.
 
 V027.5.6 actual browser: simple/automatic completed in 12.680s, 55/55 tests, final isolation PASS, nine mounting points retained, 30→0 audio depth blocked, 13 BVH pairs remain, other three port groups 64/64 shield blocked, GPU unverified. Next proposed V027.5.7: individual port geometry and residual intersection diagnostics; retain one-click UI. Await approval; docs-only checkpoint.
+
+## Revised user-approved universal-engine priority
+V027.5.7 foundation implemented; V027.5.8 standard registry and declarative compatibility, V027.5.9 generic anchors, V027.6.0 assembly, V027.6.1 collisions, V027.6.2 guarded repair, V027.6.3 persistent Hardware-Pass database, V027.6.4 diverse real-model regression, V028 teaching integration. Earlier rear-I/O-specific V027.5.7 proposal superseded, problems retained as regression fixtures. Keep Start/Export simple UI.
