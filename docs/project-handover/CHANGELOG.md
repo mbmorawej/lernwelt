@@ -14,3 +14,5 @@
 - V027.5.3 actual browser report reviewed: 30/30 engine tests, 5/5 display interaction checks, repaired 9/9; shield obstruction confirmed by 30/30 sampled rays; calibration history empty in exported report despite completed user checklist. Documentation only; V027.5.4 proposed, not started.
 
 - V027.5.4-r1: hash/evidence-bound separate audio shield face variant, grouped rear ray comparison, preserved calibration audit journal with release identity, GPU candidate measurements; 36/36 module tests plus report-shaped synthetic 30→0 blocked rays. Actual browser report pending. Original index, catalog and GLBs unchanged.
+
+- V027.5.4-r1 browser report: 36/36 tests, 1/1 actual shield pan, calibration journal 2 events retained, original engineering unchanged, 9-point pose preserved. Front face aperture generated; all 30 Audio samples still blocked by second Shield_1 face, ~0.4mm further inward; 13 BVH pairs unchanged. Documentation only, V027.5.5 proposed.
