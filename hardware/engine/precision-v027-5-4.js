@@ -48,3 +48,17 @@ export function runPrecisionTests(T){
  const root=new T.Group(),g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute([0,0,0,.02,0,0,.02,.02,0,0,.02,0],3));g.setIndex([0,1,2,0,2,3]);const m=new T.Mesh(g,new T.MeshBasicMaterial({side:T.DoubleSide}));m.name='Rear_IO_shield_2';root.add(m);const design={face:m.name,minMm:[0,0,0],maxMm:[20,20,0],holes:[{centerMm:[10,10],radiusMm:4.1}]};const variant=createShieldVariant(T,root,design),ray=new T.Raycaster(new T.Vector3(.01,.01,-.01),new T.Vector3(0,0,1));const originalHit=ray.intersectObject(root,true).length>0,variantHit=ray.intersectObject(variant.root,true).length>0;ray.set(new T.Vector3(.001,.001,-.01),new T.Vector3(0,0,1));const rimHit=ray.intersectObject(variant.root,true).length>0;const same=m.geometry===g;variant.geometry.dispose();g.dispose();m.material.dispose();
  return [{name:'discard retains evaluated calibration',pass:d.length===2&&d[0].result.factor===.01&&d[1].action==='discard'&&h.length===1},{name:'unknown asset repair rejected',pass:fail},{name:'diagnostic aperture opens center ray',pass:originalHit&&!variantHit},{name:'shield rim preserved',pass:rimHit},{name:'source geometry unchanged',pass:same},{name:'diagnostic variant never approves',pass:variant.metrics.approval===false}];
 }
+
+export function inspectOtherRearGroups(T,assembly,validation){
+ const rule=validation?.rules?.find(r=>r.id==='rear-io-plane');if(!Number.isFinite(rule?.rearPlaneMm))return {status:'unknown',approval:false};
+ const plane=rule.rearPlaneMm/1000,groups=new Map(),steel=[],shield=[];assembly.updateMatrixWorld(true);
+ assembly.children[0].traverse(o=>{if(o.isMesh&&/steel.chassis.panels/i.test(o.name))steel.push(o)});
+ assembly.children[1].traverse(o=>{if(!o.isMesh)return;if(/rear.io.shield/i.test(o.name))shield.push(o);const key=/^LAN_jack_[12]$/i.test(o.name)?'LAN':/^Antenna_connectors_and_button/i.test(o.name)?'Antenne / Taster':/^Rear_IO_port_shells/i.test(o.name)?'Weitere I/O-Gehäuse':null;if(!key)return;const b=new T.Box3().setFromObject(o,true);if(groups.has(key))groups.get(key).union(b);else groups.set(key,b)});
+ if(!steel.some(o=>{const b=new T.Box3().setFromObject(o,true);return b.getSize(new T.Vector3()).z<.00005&&Math.abs(b.getCenter(new T.Vector3()).z-plane)<.0001})||!shield.length)return {status:'unknown',approval:false};
+ const ray=new T.Raycaster(),direction=new T.Vector3(0,0,1),changes=[],results=[];
+ try{for(const o of [...steel,...shield]){const original=o.material,clones=[].concat(original).map(m=>{const c=m.clone();c.side=T.DoubleSide;return c});changes.push({o,original,clones});o.material=Array.isArray(original)?clones:clones[0]}
+ const hit=(list)=>list.some(o=>ray.intersectObject(o,false).some(h=>Math.abs(h.point.z-plane)<=.002));
+ for(const [name,b] of groups){let steelBlocked=0,shieldBlocked=0,total=0;for(let i=0;i<8;i++)for(let j=0;j<8;j++){ray.set(new T.Vector3(b.min.x+(b.max.x-b.min.x)*(i+.5)/8,b.min.y+(b.max.y-b.min.y)*(j+.5)/8,plane-.01),direction);ray.near=0;ray.far=.025;total++;if(hit(steel))steelBlocked++;if(hit(shield))shieldBlocked++}results.push({name,total,steelBlocked,shieldBlocked})}
+ }finally{for(const {o,original,clones} of changes){o.material=original;clones.forEach(m=>m.dispose())}}
+ return {status:results.length?'projected-group-samples':'unknown',groups:results,approval:false,limitations:['Bounding box projections; may include spaces between connectors','No individual socket or plug access certification','Rear -Z geometry only']};
+}
