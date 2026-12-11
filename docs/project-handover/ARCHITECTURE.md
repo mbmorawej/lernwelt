@@ -11,3 +11,6 @@ V027.5.3: calibration-v027-5-3.js: calibrateScale(report, references) with hash 
 
 ## V027.5.4-r1
 precision-v027-5-4.js: hash/evidence-gated localized shield variant, independent clone with only new geometry privately owned, unchanged board pose; separate rear sample groups; append-only session calibration events; GPU AABB feature candidates. No approval. New workflow engineering-workflow-v027-5-4.html. Original source resources immutable.
+
+## V027.5.5-r1
+multilayer-v027-5-5.js extends precision module with verified-topology guard, two privately owned geometries, back-face triangulation and hole walls, depth-sorted sample rays, per-mesh connected triangle groups and GPU longest-axis vertex profiles. No source mutation, no certification; workflow engineering-workflow-v027-5-5.html.
