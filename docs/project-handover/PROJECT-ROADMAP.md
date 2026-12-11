@@ -11,3 +11,5 @@
 - V027.5.4-r1 implemented; next browser test and evidence review. Further geometry repairs require exact geometry and approval. GPU product reference/replacement and validated mating anchors remain before installation.
 
 - V027.5.4-r1 browser report reviewed. Proposed V027.5.5 paired shield-face aperture geometry and depth-ordered obstruction diagnostics, then per-port shapes, GPU verified reference or replacement. Await explicit approval.
+
+- V027.5.5-r1 implemented; validate actual two-face topology and ray results in browser, then review residual collisions and individually identified rear ports. GPU reference/replacement before placement. Await user approval for next code release.
