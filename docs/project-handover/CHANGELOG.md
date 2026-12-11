@@ -24,3 +24,5 @@ V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchang
 - V027.5.6-r1: simple default mode, sequential guarded diagnostics, full expert mode retained, one export, 55/55 engine tests and mocked UI wiring PASS; real browser pending. No source GLB or production index changes.
 
 V027.5.6 actual browser: simple/automatic completed in 12.680s, 55/55 tests, final isolation PASS, nine mounting points retained, 30→0 audio depth blocked, 13 BVH pairs remain, other three port groups 64/64 shield blocked, GPU unverified. Next proposed V027.5.7: individual port geometry and residual intersection diagnostics; retain one-click UI. Await approval; docs-only checkpoint.
+
+- V027.5.7-r1: open v2 passport contract, provenance, provider registry, migrated nine profiles, 36 metadata pair screens, direct local GLB import in simple component mode, 70/70 unit tests. No general repair or full compatibility approval. Actual browser pending.
