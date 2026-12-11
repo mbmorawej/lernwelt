@@ -14,3 +14,5 @@ precision-v027-5-4.js: hash/evidence-gated localized shield variant, independent
 
 ## V027.5.5-r1
 multilayer-v027-5-5.js extends precision module with verified-topology guard, two privately owned geometries, back-face triangulation and hole walls, depth-sorted sample rays, per-mesh connected triangle groups and GPU longest-axis vertex profiles. No source mutation, no certification; workflow engineering-workflow-v027-5-5.html.
+
+V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchanged 13 BVH pairs, 9-point pose retained, GPU unverified. Next priority per user: one-click automatic diagnostic workflow, minimal default UI, full technical results in expert mode and JSON; see HANDOVER-LATEST. Await code approval.
