@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "version": "027.4.1",
+  "notice": "Lehrmodelle. Geometrie, technische Daten und Freigabe getrennt. Keine automatische Montagefreigabe.",
+  "parts": [
+    {
+      "id": "board-atx",
+      "category": "mainboard",
+      "name": "ATX Mainboard · Lehrmodell",
+      "asset": "atx-motherboard-optimized.glb",
+      "creator": "Innerscene",
+      "license": "CC0-1.0",
+      "source": "https://innerscene.com/",
+      "spec": {
+        "formFactor": "ATX",
+        "socket": null,
+        "memoryType": null
+      },
+      "status": "unverified",
+      "notes": "Generisches Modell; Sockel und Hersteller nicht bestätigt.",
+      "engineering": {
+        "geometry": {
+          "pcbMm": [
+            305.01,
+            1.6,
+            244.009
+          ],
+          "ioShieldMm": [
+            158.75,
+            44.45
+          ],
+          "slotPitchMm": 20.32
+        },
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": [
+          {
+            "type": "geometry-report",
+            "version": "027.3.1",
+            "scope": "AABB only; no fit approval"
+          }
+        ]
+      },
+      "passportVersion": 1
+    },
+    {
+      "id": "cpu-7600x",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 7600X",
+      "asset": "ryzen-7600x-fit.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pKoWp",
+      "spec": {
+        "socket": "AM5",
+        "tdpWatts": 105,
+        "memoryType": "DDR5"
+      },
+      "status": "unverified",
+      "notes": "Montageprofil für Lehrmodell; keine bestätigte Board-Kompatibilität.",
+      "engineering": {
+        "geometry": null,
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": []
+      },
+      "passportVersion": 1
+    },
+    {
+      "id": "ram-ddr5",
+      "category": "ram",
+      "name": "Corsair VENGEANCE RGB DDR5",
+      "asset": "ram-corsair-ddr5.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pIONC",
+      "spec": {
+        "memoryType": "DDR5"
+      },
+      "status": "unverified",
+      "notes": "Kapazität, QVL und exakte Produktvariante nicht verifiziert.",
+      "engineering": {
+        "geometry": null,
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": []
+      },
+      "passportVersion": 1
+    },
+    {
+      "id": "gpu-black",
+      "category": "gpu",
+      "name": "Black Graphics Card",
+      "asset": "gpu-black.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pKosX",
+      "spec": {
+        "interface": "PCIe"
+      },
+      "status": "unverified",
+      "notes": "Generisches Modell; Abmessungen und Strombedarf nicht bestätigt.",
+      "engineering": {
+        "geometry": null,
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": []
+      },
+      "passportVersion": 1
+    },
+    {
+      "id": "ssd-sn7100",
+      "category": "ssd",
+      "name": "WD BLACK SN7100",
+      "asset": "ssd-wd-sn7100.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pK9YD",
+      "spec": {
+        "interface": "NVMe",
+        "formFactor": "M.2 2280"
+      },
+      "status": "unverified",
+      "notes": "M.2-Slot und Lane-Konfiguration prüfen.",
+      "engineering": {
+        "geometry": null,
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": []
+      },
+      "passportVersion": 1
+    },
+    {
+      "id": "cooler-wraith",
+      "category": "cooler",
+      "name": "AMD Wraith Stealth",
+      "asset": "cooler-wraith-stealth.glb.gz",
+      "creator": "PolyDavid",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/pJXNM",
+      "spec": {},
+      "status": "unverified",
+      "notes": "Kühlleistung für 7600X nicht freigegeben; Kabel fehlt.",
+      "engineering": {
+        "geometry": null,
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": []
+      },
+      "passportVersion": 1
+    },
+    {
+      "id": "cooler-vinish",
+      "category": "cooler",
+      "name": "CPU Tower Cooler · Vinish",
+      "asset": "cpu-cooler.glb",
+      "creator": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "source": "https://vinish.dev/free-3d-models/",
+      "spec": {
+        "modelBytes": 673072,
+        "triangles": 16016,
+        "meshes": 2,
+        "materials": 14,
+        "fanNode": "Fan"
+      },
+      "status": "unverified",
+      "notes": "Separater Lüfterknoten. Schrauben und Kabel sind nicht als unabhängige Knoten vorhanden. Montagefreigabe und CPU_FAN-Anbindung noch nicht validiert.",
+      "engineering": {
+        "geometry": null,
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": []
+      },
+      "passportVersion": 1
+    },
+    {
+      "id": "psu-basic",
+      "category": "psu",
+      "name": "Power Supply – Basic",
+      "asset": "power_supply_-_basic.glb",
+      "creator": "Up1x",
+      "license": "CC-BY-4.0",
+      "source": "https://skfb.ly/6WMWT",
+      "spec": {},
+      "status": "unverified",
+      "notes": "Noch nicht integriert; keine Leistungsdaten.",
+      "engineering": {
+        "geometry": null,
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": []
+      },
+      "passportVersion": 1
+    },
+    {
+      "id": "case-open-atx",
+      "category": "case",
+      "name": "Open Mid-Tower ATX · Lehrmodell",
+      "asset": "open-mid-tower-pc-case.glb",
+      "creator": "Innerscene",
+      "license": "CC0-1.0",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/open-mid-tower-pc-case-089c34c8",
+      "spec": {
+        "candidateFormFactors": [
+          "ATX"
+        ]
+      },
+      "status": "unverified",
+      "engineering": {
+        "geometry": {
+          "sizeMm": [
+            476.76,
+            491.6,
+            475.8
+          ],
+          "bodyWidthMm": 230.01,
+          "standoffPlaneXmm": -78.65,
+          "rearPlaneZmm": -235
+        },
+        "anchors": [],
+        "approval": "unverified",
+        "coordinateSystem": "glTF local, right-handed; millimetres",
+        "evidence": [
+          {
+            "type": "geometry-report",
+            "version": "027.3.1",
+            "scope": "AABB only; no fit approval"
+          }
+        ]
+      },
+      "passportVersion": 1
+    }
+  ]
+}
