@@ -22,3 +22,5 @@
 V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchanged 13 BVH pairs, 9-point pose retained, GPU unverified. Next priority per user: one-click automatic diagnostic workflow, minimal default UI, full technical results in expert mode and JSON; see HANDOVER-LATEST. Await code approval.
 
 - V027.5.6-r1: simple default mode, sequential guarded diagnostics, full expert mode retained, one export, 55/55 engine tests and mocked UI wiring PASS; real browser pending. No source GLB or production index changes.
+
+V027.5.6 actual browser: simple/automatic completed in 12.680s, 55/55 tests, final isolation PASS, nine mounting points retained, 30→0 audio depth blocked, 13 BVH pairs remain, other three port groups 64/64 shield blocked, GPU unverified. Next proposed V027.5.7: individual port geometry and residual intersection diagnostics; retain one-click UI. Await approval; docs-only checkpoint.
