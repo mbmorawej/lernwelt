@@ -1,0 +1,3 @@
+# UHEE V027.4.0
+
+Existing Hardware Campus, project storage and lessons remain unchanged. Engineering Studio links existing geometry, alignment, precision and laboratory previews. Original GLBs remain in place. Catalog v025.6 is migrated additively to v027.4, not a second independent library; production catalog migration follows validation. Existing connector-engine-v026-0.js is re-exported by core. Unknown is never approved. Next: versioned passports, verified anchors, standard registry, placement, BVH collision and connector access, project state migration, regression tests. No real VM or mechanical certification.
