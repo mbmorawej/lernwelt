@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 2,
+  "version": "027.5.7",
+  "derivedFrom": "components-v027-4-1.json",
+  "notice": "Initial migrated metadata. Runtime workflow still reads legacy catalog for compatibility; this snapshot is not a verified product database.",
+  "parts": [
+    {
+      "schemaVersion": 2,
+      "id": "board-atx",
+      "category": "mainboard",
+      "name": "ATX Mainboard · Lehrmodell",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "atx-motherboard-optimized.glb",
+        "sha256": null,
+        "license": "CC0-1.0",
+        "source": "https://innerscene.com/",
+        "creator": "Innerscene",
+        "originalPreserved": true
+      },
+      "facts": {
+        "formFactor": {
+          "value": "ATX",
+          "quality": "declared",
+          "source": "https://innerscene.com/",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "socket": {
+          "value": null,
+          "quality": "unknown",
+          "source": "https://innerscene.com/",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "memoryType": {
+          "value": null,
+          "quality": "unknown",
+          "source": "https://innerscene.com/",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": {
+          "value": {
+            "pcbMm": [
+              305.01,
+              1.6,
+              244.009
+            ],
+            "ioShieldMm": [
+              158.75,
+              44.45
+            ],
+            "slotPitchMm": 20.32
+          },
+          "quality": "declared",
+          "source": "https://innerscene.com/",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "cpu-7600x",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 7600X",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "ryzen-7600x-fit.glb.gz",
+        "sha256": null,
+        "license": "CC-BY-4.0",
+        "source": "https://skfb.ly/pKoWp",
+        "creator": "PolyDavid",
+        "originalPreserved": true
+      },
+      "facts": {
+        "socket": {
+          "value": "AM5",
+          "quality": "declared",
+          "source": "https://skfb.ly/pKoWp",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "tdpWatts": {
+          "value": 105,
+          "quality": "declared",
+          "source": "https://skfb.ly/pKoWp",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "memoryType": {
+          "value": "DDR5",
+          "quality": "declared",
+          "source": "https://skfb.ly/pKoWp",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": null
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "ram-ddr5",
+      "category": "ram",
+      "name": "Corsair VENGEANCE RGB DDR5",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "ram-corsair-ddr5.glb.gz",
+        "sha256": null,
+        "license": "CC-BY-4.0",
+        "source": "https://skfb.ly/pIONC",
+        "creator": "PolyDavid",
+        "originalPreserved": true
+      },
+      "facts": {
+        "memoryType": {
+          "value": "DDR5",
+          "quality": "declared",
+          "source": "https://skfb.ly/pIONC",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": null
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "gpu-black",
+      "category": "gpu",
+      "name": "Black Graphics Card",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "gpu-black.glb.gz",
+        "sha256": null,
+        "license": "CC-BY-4.0",
+        "source": "https://skfb.ly/pKosX",
+        "creator": "PolyDavid",
+        "originalPreserved": true
+      },
+      "facts": {
+        "interface": {
+          "value": "PCIe",
+          "quality": "declared",
+          "source": "https://skfb.ly/pKosX",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": null
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "ssd-sn7100",
+      "category": "ssd",
+      "name": "WD BLACK SN7100",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "ssd-wd-sn7100.glb.gz",
+        "sha256": null,
+        "license": "CC-BY-4.0",
+        "source": "https://skfb.ly/pK9YD",
+        "creator": "PolyDavid",
+        "originalPreserved": true
+      },
+      "facts": {
+        "interface": {
+          "value": "NVMe",
+          "quality": "declared",
+          "source": "https://skfb.ly/pK9YD",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "formFactor": {
+          "value": "M.2 2280",
+          "quality": "declared",
+          "source": "https://skfb.ly/pK9YD",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": null
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "cooler-wraith",
+      "category": "cooler",
+      "name": "AMD Wraith Stealth",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "cooler-wraith-stealth.glb.gz",
+        "sha256": null,
+        "license": "CC-BY-4.0",
+        "source": "https://skfb.ly/pJXNM",
+        "creator": "PolyDavid",
+        "originalPreserved": true
+      },
+      "facts": {},
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": null
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "cooler-vinish",
+      "category": "cooler",
+      "name": "CPU Tower Cooler · Vinish",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "cpu-cooler.glb",
+        "sha256": null,
+        "license": "CC-BY-4.0",
+        "source": "https://vinish.dev/free-3d-models/",
+        "creator": "vinish.dev",
+        "originalPreserved": true
+      },
+      "facts": {
+        "modelBytes": {
+          "value": 673072,
+          "quality": "declared",
+          "source": "https://vinish.dev/free-3d-models/",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "triangles": {
+          "value": 16016,
+          "quality": "declared",
+          "source": "https://vinish.dev/free-3d-models/",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "meshes": {
+          "value": 2,
+          "quality": "declared",
+          "source": "https://vinish.dev/free-3d-models/",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "materials": {
+          "value": 14,
+          "quality": "declared",
+          "source": "https://vinish.dev/free-3d-models/",
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "fanNode": {
+          "value": "Fan",
+          "quality": "declared",
+          "source": "https://vinish.dev/free-3d-models/",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": null
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "psu-basic",
+      "category": "psu",
+      "name": "Power Supply – Basic",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "power_supply_-_basic.glb",
+        "sha256": null,
+        "license": "CC-BY-4.0",
+        "source": "https://skfb.ly/6WMWT",
+        "creator": "Up1x",
+        "originalPreserved": true
+      },
+      "facts": {},
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": null
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "case-open-atx",
+      "category": "case",
+      "name": "Open Mid-Tower ATX · Lehrmodell",
+      "identity": {
+        "manufacturer": null,
+        "model": null,
+        "revision": null,
+        "quality": "unknown"
+      },
+      "asset": {
+        "path": "open-mid-tower-pc-case.glb",
+        "sha256": null,
+        "license": "CC0-1.0",
+        "source": "https://www.innerscene.com/tools/library/3d-parts/open-mid-tower-pc-case-089c34c8",
+        "creator": "Innerscene",
+        "originalPreserved": true
+      },
+      "facts": {
+        "candidateFormFactors": {
+          "value": [
+            "ATX"
+          ],
+          "quality": "declared",
+          "source": "https://www.innerscene.com/tools/library/3d-parts/open-mid-tower-pc-case-089c34c8",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "geometry": {
+        "unit": "mm",
+        "coordinateSystem": "root world, glTF right-handed Y-up",
+        "scale": {
+          "factor": 1,
+          "quality": "unknown",
+          "reference": null
+        },
+        "bounds": {
+          "value": null,
+          "quality": "unknown",
+          "source": null,
+          "scope": "catalog metadata, not manufacturer verified"
+        },
+        "legacy": {
+          "value": {
+            "sizeMm": [
+              476.76,
+              491.6,
+              475.8
+            ],
+            "bodyWidthMm": 230.01,
+            "standoffPlaneXmm": -78.65,
+            "rearPlaneZmm": -235
+          },
+          "quality": "declared",
+          "source": "https://www.innerscene.com/tools/library/3d-parts/open-mid-tower-pc-case-089c34c8",
+          "scope": "catalog metadata, not manufacturer verified"
+        }
+      },
+      "interfaces": [],
+      "anchorCandidates": [],
+      "verifiedAnchors": [],
+      "evidence": [],
+      "variants": [],
+      "approval": {
+        "status": "unverified",
+        "mechanical": false,
+        "electrical": false,
+        "system": false
+      }
+    }
+  ]
+}
