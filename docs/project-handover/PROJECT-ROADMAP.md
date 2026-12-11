@@ -13,3 +13,5 @@
 - V027.5.4-r1 browser report reviewed. Proposed V027.5.5 paired shield-face aperture geometry and depth-ordered obstruction diagnostics, then per-port shapes, GPU verified reference or replacement. Await explicit approval.
 
 - V027.5.5-r1 implemented; validate actual two-face topology and ray results in browser, then review residual collisions and individually identified rear ports. GPU reference/replacement before placement. Await user approval for next code release.
+
+V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchanged 13 BVH pairs, 9-point pose retained, GPU unverified. Next priority per user: one-click automatic diagnostic workflow, minimal default UI, full technical results in expert mode and JSON; see HANDOVER-LATEST. Await code approval.
