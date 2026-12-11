@@ -7,3 +7,5 @@
 - Release discipline: user approval, baseline commit, additive version, preserve prior files, tests, direct link, Pages status, Handover/Changelog/Issues/Tests updated. No repeated tests of unaffected features unless regression required.
 
 - Proposed V027.5.4: calibration audit retention/release identity regression; evidence-bound rear shield aperture diagnostic variant and comparison; GPU feature/scale verification or replacement. Do not shift motherboard or cut chassis based on limited samples. Await explicit approval.
+
+- V027.5.4-r1 implemented; next browser test and evidence review. Further geometry repairs require exact geometry and approval. GPU product reference/replacement and validated mating anchors remain before installation.
