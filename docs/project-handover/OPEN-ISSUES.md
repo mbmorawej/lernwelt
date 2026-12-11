@@ -29,3 +29,6 @@ V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchang
 One-click real browser regression pending. Prior 13 BVH pairs, other port openings, GPU identity/scale/anchors remain unresolved; no mechanical approval. UI changes do not resolve these geometry issues. Export partial report on errors.
 
 V027.5.6 actual browser: simple/automatic completed in 12.680s, 55/55 tests, final isolation PASS, nine mounting points retained, 30→0 audio depth blocked, 13 BVH pairs remain, other three port groups 64/64 shield blocked, GPU unverified. Next proposed V027.5.7: individual port geometry and residual intersection diagnostics; retain one-click UI. Await approval; docs-only checkpoint.
+
+## Current open after V027.5.7
+General repair and assembly are NOT implemented; only legacy hash-specific diagnostics. Standard registry, source verification, generic anchors, electrical/system constraints, durable database, multiple real new GLB trials remain. Other I/O openings, 13 BVH pairs and GPU verification remain deferred fixtures. Browser report pending. No approval.
