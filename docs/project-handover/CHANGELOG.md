@@ -12,3 +12,5 @@
 - V027.5.3 follow-up: full baseline archived as HANDOVER-V027.5.2.md; calibration evidence now retained after discarding preview (4777a958e95f54b6ad875b901fd4b2a607762b1a). All 30 engine tests and 3 synthetic rear tests independently rerun PASS. Browser pending.
 
 - V027.5.3 actual browser report reviewed: 30/30 engine tests, 5/5 display interaction checks, repaired 9/9; shield obstruction confirmed by 30/30 sampled rays; calibration history empty in exported report despite completed user checklist. Documentation only; V027.5.4 proposed, not started.
+
+- V027.5.4-r1: hash/evidence-bound separate audio shield face variant, grouped rear ray comparison, preserved calibration audit journal with release identity, GPU candidate measurements; 36/36 module tests plus report-shaped synthetic 30→0 blocked rays. Actual browser report pending. Original index, catalog and GLBs unchanged.
