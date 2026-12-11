@@ -1,0 +1,42 @@
+{
+  "version": "027.3",
+  "units": "m",
+  "case": {
+    "file": "tower-workstation-pc.glb",
+    "status": "rejected",
+    "reason": [
+      "closed outer shell",
+      "no verified rear IO opening",
+      "no verified expansion slot openings",
+      "no verified standoffs",
+      "no verified PSU vent"
+    ]
+  },
+  "board": {
+    "file": "atx-motherboard-optimized.glb",
+    "pcb": [
+      0.3050095371,
+      0.00160000008,
+      0.2440085492
+    ],
+    "rearIoShield": {
+      "min": [
+        0.146,
+        -0.00061,
+        -0.245
+      ],
+      "max": [
+        0.304750025,
+        0.04384,
+        -0.2446
+      ]
+    },
+    "status": "geometry inspected; mounting-hole coordinates not yet verified"
+  },
+  "candidate": {
+    "file": "open-mid-tower-pc-case.glb",
+    "url": "https://www.innerscene.com/tools/library/3d-parts/open-mid-tower-pc-case-089c34c8",
+    "license": "CC0 per source",
+    "status": "not imported or mechanically validated"
+  }
+}
