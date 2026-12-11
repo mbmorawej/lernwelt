@@ -22,3 +22,5 @@ Calibration history confirmed fixed (evaluate/discard retained in export). Audio
 
 ## Current open after implementation V027.5.5
 Double-layer audio shield diagnostic implemented; actual topology guard and actual GLB rays/BVH pending. Other connector group samples remain unresolved until individual candidate geometry validated. GPU profile evidence only; scale/product unknown. No approval.
+
+V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchanged 13 BVH pairs, 9-point pose retained, GPU unverified. Next priority per user: one-click automatic diagnostic workflow, minimal default UI, full technical results in expert mode and JSON; see HANDOVER-LATEST. Await code approval.
