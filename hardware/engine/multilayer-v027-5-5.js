@@ -66,3 +66,14 @@ export function runLayerTests(T){
  const a=hits(root,10,10),b=hits(one.root,10,10),c=hits(two.root,10,10),rim=hits(two.root,1,1);let reject=false;try{inspectInnerFace(T,front,d)}catch{reject=true}
  const res=[{name:'two original layers block',pass:a.includes(front.name)&&a.includes(inner.name)},{name:'single opening exposes second blocker',pass:!b.includes(front.name)&&b.includes(inner.name)},{name:'paired apertures clear sample',pass:c.length===0},{name:'outer rim retained',pass:rim.includes(front.name)&&rim.includes(inner.name)},{name:'eight side triangles retained',pass:two.metrics.outerSideTrianglesPreserved===8},{name:'thickness wall triangles generated',pass:two.metrics.apertureWallTriangles===128},{name:'source geometry unchanged',pass:front.geometry===g0&&inner.geometry===g1},{name:'unexpected topology rejected',pass:reject},{name:'no mechanical approval',pass:two.metrics.approval===false}];one.geometry.dispose();disposeLayerVariant(two);g0.dispose();g1.dispose();mat.dispose();return res
 }
+
+// Raw mesh profile under an explicitly unverified uniform scale. No fit-to-slot.
+export function inspectGpuCandidateProfiles(T,root,evidence){
+ if(!evidence||evidence.scaleHypothesis!==.01)return {status:'unknown',approval:false};
+ root.updateMatrixWorld(true);const candidates=[];
+ for(const c of evidence.candidates){const m=named(root,c.name),tri=trianglesWorld(T,m),pts=tri.flat().map(v=>v.p.clone().multiplyScalar(evidence.scaleHypothesis)),box=new T.Box3().setFromPoints(pts),s=box.getSize(new T.Vector3()).toArray(),axes=[0,1,2].sort((a,b)=>s[b]-s[a]),axis=axes[0],bins=Array.from({length:24},()=>({vertices:0,min:[Infinity,Infinity],max:[-Infinity,-Infinity]})),cross=axes.slice(1);
+ for(const p of pts){const v=p.toArray(),i=Math.min(23,Math.max(0,Math.floor((v[axis]-box.min.getComponent(axis))/Math.max(s[axis],1e-9)*24))),b=bins[i];b.vertices++;for(let k=0;k<2;k++){b.min[k]=Math.min(b.min[k],v[cross[k]]);b.max[k]=Math.max(b.max[k],v[cross[k]])}}
+ candidates.push({name:c.name,tags:c.tags,triangles:tri.length,dimensionsMm:s,profileAxis:axis,crossAxes:cross,bins:bins.map((b,i)=>({fromMm:box.min.getComponent(axis)+s[axis]*i/24,toMm:box.min.getComponent(axis)+s[axis]*(i+1)/24,triangleVertexSamples:b.vertices,crossBoundsMm:b.vertices?{min:b.min,max:b.max}:null})),verified:false});
+ }
+ return {status:'unverified-profile',scaleHypothesis:.01,candidates,approval:false,limitations:['Vertex distribution only; empty bin does not prove a notch or gap','No product-specific reference or mating datum','PCI-SIG CEM is a general mechanical standard; exact model identity still unknown']};
+}
