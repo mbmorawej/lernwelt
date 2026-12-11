@@ -7,4 +7,4 @@
 - V027.5.0 unified 10-step workflow; actual report repaired 9/9, rear gap 0, 13 mesh pairs vs 63 before.
 - V027.5.1 local intersection visualization, door/light/xray/camera, port sampling, cover candidates; 20/20 self tests; audio 8/64 blocked, 7 covers, uniform -3.302 mm.
 - V027.5.2 independent display copies, mouse controls, reset, snapshot invariance; 24/24 browser self-tests and 19/19 interactions; GPU raw audit. Pages success fcd863860d6c11a9b38e8e2f89ed8ae22e40d831. 
-- V027.5.3 authorized: establish persistent docs and calibration/evidence workflow. No release yet at this checkpoint.
+- V027.5.3: permanent six handover documents (checkpoint 361b3dad389e8092035082fb41cfc4018d6b7c04); calibration module and integrated workflow, reference-bound uniform scale hypotheses, geometric candidates and separate steel/shield audio rays. 6/6 calibration + 3/3 synthetic rear tests executed. Original assets unchanged; actual browser report pending.

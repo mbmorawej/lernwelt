@@ -6,3 +6,6 @@
 5. Viewer controls tested alternative (19 movements), automatic repair isolation pass, no full repair interaction regression. Mobile pinch/rotate and runtime all controls not exhaustively tested.
 6. Main index still points old Studio; preserve until explicit production integration; admin access control and full project persistence absent. 
 7. Real VM/Windows/Hyper-V infrastructure not implemented. 
+
+## V027.5.3 status
+Reference-based preview exists; .01 still unverified. Separate per-audio-mesh shield/steel samples implemented, actual model output pending. No automatic model repair yet. Source short link https://skfb.ly/pKosX could not be resolved during research; same-name Sketchfab listing is insufficient to identify exact asset or dimensions. PCI-SIG CEM is a standards reference, not a product-specific measurement. Next obtain evidence/actual geometry and only then create repair variant. Browser regression pending.
