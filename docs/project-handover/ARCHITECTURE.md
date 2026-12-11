@@ -19,3 +19,5 @@ V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchang
 
 ## V027.5.6-r1
 smart-workflow-v027-5-6.js orchestration API: analyze → conditionally repair → conditionally shield → finalize, event log, partial outcomes, approval false; delegates to established engine modules. Page simple/expert UI share state and complete report, no separate engineering model or hidden data loss. 3D manipulations still isolated. Only exact-model diagnostic variants auto-tested, never automatic manufacturing approval.
+
+V027.5.6 actual browser: simple/automatic completed in 12.680s, 55/55 tests, final isolation PASS, nine mounting points retained, 30→0 audio depth blocked, 13 BVH pairs remain, other three port groups 64/64 shield blocked, GPU unverified. Next proposed V027.5.7: individual port geometry and residual intersection diagnostics; retain one-click UI. Await approval; docs-only checkpoint.
