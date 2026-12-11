@@ -20,3 +20,5 @@
 - V027.5.5-r1: two-face hash/evidence-bound apertures, preserved sides and thickness walls, sorted depth obstruction, rear connected components and GPU triangle vertex profile. 45/45 engine tests, synthetic six-hole fixture 30→0 blocked. Actual GLB browser report pending.
 
 V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchanged 13 BVH pairs, 9-point pose retained, GPU unverified. Next priority per user: one-click automatic diagnostic workflow, minimal default UI, full technical results in expert mode and JSON; see HANDOVER-LATEST. Await code approval.
+
+- V027.5.6-r1: simple default mode, sequential guarded diagnostics, full expert mode retained, one export, 55/55 engine tests and mocked UI wiring PASS; real browser pending. No source GLB or production index changes.
