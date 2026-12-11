@@ -18,3 +18,5 @@
 - V027.5.4-r1 browser report: 36/36 tests, 1/1 actual shield pan, calibration journal 2 events retained, original engineering unchanged, 9-point pose preserved. Front face aperture generated; all 30 Audio samples still blocked by second Shield_1 face, ~0.4mm further inward; 13 BVH pairs unchanged. Documentation only, V027.5.5 proposed.
 
 - V027.5.5-r1: two-face hash/evidence-bound apertures, preserved sides and thickness walls, sorted depth obstruction, rear connected components and GPU triangle vertex profile. 45/45 engine tests, synthetic six-hole fixture 30→0 blocked. Actual GLB browser report pending.
+
+V027.5.5 actual report: 45/45 tests, 30→0 blocked audio depth samples, unchanged 13 BVH pairs, 9-point pose retained, GPU unverified. Next priority per user: one-click automatic diagnostic workflow, minimal default UI, full technical results in expert mode and JSON; see HANDOVER-LATEST. Await code approval.
