@@ -8,3 +8,5 @@
 - V027.5.1 local intersection visualization, door/light/xray/camera, port sampling, cover candidates; 20/20 self tests; audio 8/64 blocked, 7 covers, uniform -3.302 mm.
 - V027.5.2 independent display copies, mouse controls, reset, snapshot invariance; 24/24 browser self-tests and 19/19 interactions; GPU raw audit. Pages success fcd863860d6c11a9b38e8e2f89ed8ae22e40d831. 
 - V027.5.3: permanent six handover documents (checkpoint 361b3dad389e8092035082fb41cfc4018d6b7c04); calibration module and integrated workflow, reference-bound uniform scale hypotheses, geometric candidates and separate steel/shield audio rays. 6/6 calibration + 3/3 synthetic rear tests executed. Original assets unchanged; actual browser report pending.
+
+- V027.5.3 follow-up: full baseline archived as HANDOVER-V027.5.2.md; calibration evidence now retained after discarding preview (4777a958e95f54b6ad875b901fd4b2a607762b1a). All 30 engine tests and 3 synthetic rear tests independently rerun PASS. Browser pending.
