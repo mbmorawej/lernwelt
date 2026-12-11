@@ -16,3 +16,5 @@
 - V027.5.4-r1: hash/evidence-bound separate audio shield face variant, grouped rear ray comparison, preserved calibration audit journal with release identity, GPU candidate measurements; 36/36 module tests plus report-shaped synthetic 30→0 blocked rays. Actual browser report pending. Original index, catalog and GLBs unchanged.
 
 - V027.5.4-r1 browser report: 36/36 tests, 1/1 actual shield pan, calibration journal 2 events retained, original engineering unchanged, 9-point pose preserved. Front face aperture generated; all 30 Audio samples still blocked by second Shield_1 face, ~0.4mm further inward; 13 BVH pairs unchanged. Documentation only, V027.5.5 proposed.
+
+- V027.5.5-r1: two-face hash/evidence-bound apertures, preserved sides and thickness walls, sorted depth obstruction, rear connected components and GPU triangle vertex profile. 45/45 engine tests, synthetic six-hole fixture 30→0 blocked. Actual GLB browser report pending.
