@@ -19,3 +19,6 @@ Separate Shield_2 diagnostic apertures implemented; actual GLB regression pendin
 
 ## Current open after actual V027.5.4-r1 report
 Calibration history confirmed fixed (evaluate/discard retained in export). Audio front-face apertures are confirmed by the nearest blocker shifting from Shield_2 to Shield_1, 0.4mm behind; all 30 remain blocked. 13/13 intersections unchanged; other groups each 64/64 shield blocked. Next inspect Shield_1 topology and paired face apertures with thickness-wall preservation, then individual port geometry. GPU remains unverified. No approval.
+
+## Current open after implementation V027.5.5
+Double-layer audio shield diagnostic implemented; actual topology guard and actual GLB rays/BVH pending. Other connector group samples remain unresolved until individual candidate geometry validated. GPU profile evidence only; scale/product unknown. No approval.
