@@ -1,0 +1,6 @@
+# Verified baseline results — V027.5.2
+Source: actual user browser JSON UHEE-027.5.2-Pruefbericht.json (2026-12-11), original in handover bundle. Public summary excludes personal metadata and raw report.
+24/24 self-tests; interaction pan 10, part 6, rotate 3, all pass; automatic repair clone isolation pass, fault false, display reset false (not moved). Original asset hashes board b21d4ca8391b6ab35c024aa3aa128461dd7d75daf271f5a0d39ed71cc3a67938, GPU 94015425c5f0d703a5cc2bf45d2bea75eee66047b44814b3f38b9fa4c391d815. Case original hash check in repair module. 
+Board PCB 305.01×1.6×244.009 mm; original case 9 standoffs; repaired pose 9/9, orientation dot 1, contact delta ~4.64e-8 mm, rear plane -235 mm gap 0, clearance estimated 5.73999 mm (not local solid check). Repair case reflected X, standoffs shifted [0,-3.3,-11] mm, source unchanged. Rear shield bounds x34.81..79.26 y307.70..466.45 z-235..-234.60. 
+13 residual mesh pairs: 7 Audio, 4 I/O shield, 2 standoff/PCB. Audio blocked 8/64, other port groups no blockage in sampled steel test. Seven slotcovers; four delta Y -3.30243..-3.30246 mm. GPU raw dims 3100.669×13215.558×27527.237 mm; zero bracket/edge name candidates. No approval.
+V027.5.3 tests pending. Any new synthetic tests must distinguish execution in JS from actual browser/model tests.

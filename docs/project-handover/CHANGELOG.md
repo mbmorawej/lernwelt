@@ -1,0 +1,10 @@
+# Changelog
+- V017–V018 LF1 responsive, 3D Switch/Monitor, Glass Dock, lesson and sources. Preserve previous work.
+- V025.6 catalog/render; V026 connector engine, projects/lab; V026.8 production baseline backup.
+- V027.3 geometry previews 3.1/3.2/3.3: case, board, standoff and rear analysis, manual alignment provisional.
+- V027.4.0 foundation, production index updated; backup commit 9b35337edf197685839165f089c48ab92d0848e7. 
+- 4.1 passports; 4.2 geometry/hash; 4.3 circular candidates; 4.4 bore/standoff rigid match; 4.5 orientation/plane reject (9/9 but normal wrong and gap 11mm); 4.5.1/4.5.2 UI steps, role guard; 4.6 orientation-constrained 6/9, no eligible pose; 4.7 hash-gated case reflection X and standoffs [0,-3.3,-11] mm, BVH candidate audit.
+- V027.5.0 unified 10-step workflow; actual report repaired 9/9, rear gap 0, 13 mesh pairs vs 63 before.
+- V027.5.1 local intersection visualization, door/light/xray/camera, port sampling, cover candidates; 20/20 self tests; audio 8/64 blocked, 7 covers, uniform -3.302 mm.
+- V027.5.2 independent display copies, mouse controls, reset, snapshot invariance; 24/24 browser self-tests and 19/19 interactions; GPU raw audit. Pages success fcd863860d6c11a9b38e8e2f89ed8ae22e40d831. 
+- V027.5.3 authorized: establish persistent docs and calibration/evidence workflow. No release yet at this checkpoint.
