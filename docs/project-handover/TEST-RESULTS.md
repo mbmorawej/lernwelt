@@ -90,3 +90,8 @@ Next user: open V027.5.9.2, Automatische Prüfung starten, Prüfbericht exportie
 
 ## Browser 027.5.9.2, 2026-12-12 — before visibility refinement
 [Restore previous repository snapshot](https://github.com/mbmorawej/lernwelt/tree/c462cc25d2f3f05da096dded0c0910a7a3fc75d9). Studio blob 2131ec9. All 153 tests passed, 152/152 anchor meshes, 138/138 combined targets, display isolation passed. Four blade targets have ambiguous signs and few hits. 138 textured targets, zero pixels read. No render conclusion. Repair audit 2 contact candidates and 11 unresolved pairs. No assembly approval.
+
+
+## V027.5.9.3-r1 · 2026-12-12
+[Engineering Studio](https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-5-9-3.html) · Authorized visibility refinement. Restore point c462cc25d2f3f05da096dded0c0910a7a3fc75d9. Prior version archived. Original GLBs, production index and registry unchanged.
+Three.js r170 integrated 163/163 PASS locally and on live Pages. Local Chromium GLTFLoader full monitor 6/6 and workstation 34/34. Live default ATX automatic report ready. Audio-Shield view, all four blade axes approximately ±Z. Front 1, 2, 3 and rear clear samples respectively 0,1,0,0 out of 12 hits each. The 47 blocked samples do not demonstrate a sealed case. Targeted scan controls disabled in test browser. Rendered fan correctness pending. Selector previously marked any blocker as occluded, corrected to use the report classification in 5bf4c700cccad8ab1416bf600e2efffcbbc3b3de, local tests rerun.
