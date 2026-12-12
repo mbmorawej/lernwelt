@@ -3,7 +3,7 @@
   "registryId": "uhee-compatibility",
   "version": "027.5.8-r1",
   "reviewedOn": "2026-12-12",
-  "notice": "Initial engineering screening rules derived from public guidance, not full normative specifications. Rule revisions are local, source revision null where not specified. Lists must be exhaustive to reject absent items. Product facts are not supplied by these general sources.",
+  "notice": "Initial engineering screening rules derived from public guidance, not full normative specifications. Rule revisions are local, source revision null where not specified. Lists must be exhaustive to reject absent items. Product facts are not supplied by these general sources. Public guidance reviewed via accessible source results; full CEM standard not inspected. A missing supported CPU list entry is not a rejection unless the list is explicitly exhaustive.",
   "sources": {
     "amd": {
       "publisher": "AMD",
@@ -17,7 +17,7 @@
     "bios": {
       "publisher": "ASUS",
       "title": "Motherboard CPU compatibility and BIOS",
-      "url": "https://www.asus.com/uk/support/faq/1045511/",
+      "url": "https://www.asus.com/support/faq/1045511/",
       "scope": "Model-specific CPU support and BIOS prerequisites",
       "reviewedOn": "2026-12-12",
       "sourceRevision": null,
@@ -35,7 +35,7 @@
     "memoryType": {
       "publisher": "Kingston",
       "title": "Server Memory support",
-      "url": "https://www.kingston.com/unitedkingdom/en/support/technical/products/server-memory",
+      "url": "https://www.kingston.com/de/support/technical/products/server-memory",
       "scope": "Module type and motherboard restrictions",
       "reviewedOn": "2026-12-12",
       "sourceRevision": null,
@@ -52,8 +52,8 @@
     },
     "storage": {
       "publisher": "Kingston",
-      "title": "FAQs for SATA and M.2 SSDs",
-      "url": "https://www.kingston.com/unitedkingdom/en/ssd/ssd-faq",
+      "title": "M.2 SSD compatibility FAQ",
+      "url": "https://www.kingston.com/unitedkingdom/en/support/technical/products/sfyr2s",
       "scope": "M.2 protocol, key and length supported by host",
       "reviewedOn": "2026-12-12",
       "sourceRevision": null,
@@ -80,7 +80,7 @@
     "power": {
       "publisher": "Corsair",
       "title": "Which PSU cables go where?",
-      "url": "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/which-psu-cables-go-where/",
+      "url": "https://www.corsair.com/de/cs/explorer/diy-builder/power-supply-units/which-psu-cables-go-where/",
       "scope": "Device-side ATX/EPS/PCIe connector distinctions; no modular pinout inference",
       "reviewedOn": "2026-12-12",
       "sourceRevision": null,
@@ -94,6 +94,15 @@
       "reviewedOn": "2026-12-12",
       "sourceRevision": null,
       "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "cem": {
+      "publisher": "PCI-SIG",
+      "title": "Card Electromechanical Specification Revision 6.0.1 (public overview)",
+      "url": "https://pcisig.com/PCIExpress/Spec/CEM/CardElectromechanical_6.0.1",
+      "scope": "Public specification identification only; no normative dimensional tables incorporated",
+      "sourceRevision": "6.0.1",
+      "reviewedOn": "2026-12-12",
+      "kind": "standard-organization-public-overview"
     }
   },
   "rules": [
@@ -176,14 +185,14 @@
         "categories": [
           "cpu"
         ],
-        "fact": "memoryType"
+        "fact": "supportedMemoryTypes"
       },
-      "op": "equal",
+      "op": "member",
       "type": "token",
       "sourceIds": [
         "memory"
       ],
-      "scope": "CPU memory generation only; multiple supported types require explicit list; no speed inference"
+      "scope": "Single explicitly specified memory generation only; multiple supported generations must be represented by a separate list rule"
     },
     {
       "id": "memory-module",
@@ -269,9 +278,9 @@
       "op": "member",
       "type": "integer",
       "sourceIds": [
-        "pcie"
+        "cem"
       ],
-      "scope": "Explicit mechanically accepted card widths, not electrical lane count or automatic inference"
+      "scope": "Explicit accepted connector lane-width class, not measured slot length, electrical lane count or card clearance"
     },
     {
       "id": "ssd-m2-format",
