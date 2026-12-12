@@ -95,3 +95,7 @@ Next user: open V027.5.9.2, Automatische Prüfung starten, Prüfbericht exportie
 ## V027.5.9.3-r1 · 2026-12-12
 [Engineering Studio](https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-5-9-3.html) · Authorized visibility refinement. Restore point c462cc25d2f3f05da096dded0c0910a7a3fc75d9. Prior version archived. Original GLBs, production index and registry unchanged.
 Three.js r170 integrated 163/163 PASS locally and on live Pages. Local Chromium GLTFLoader full monitor 6/6 and workstation 34/34. Live default ATX automatic report ready. Audio-Shield view, all four blade axes approximately ±Z. Front 1, 2, 3 and rear clear samples respectively 0,1,0,0 out of 12 hits each. The 47 blocked samples do not demonstrate a sealed case. Targeted scan controls disabled in test browser. Rendered fan correctness pending. Selector previously marked any blocker as occluded, corrected to use the report classification in 5bf4c700cccad8ab1416bf600e2efffcbbc3b3de, local tests rerun.
+
+
+## 2026-12-12 · Browser 027.5.9.3
+[Recovery snapshot before assembly work](https://github.com/mbmorawej/lernwelt/tree/9632bfd27662cf6abbaaaa738c1191963ac9853e). 163/163 tests, 152/152 anchor and 138/138 combined targets, 69 opaque texture bypasses, zero alpha requests. 47/48 blade hits blocked, one clear. Front_bezel_and_mesh_2 and steel panels intersect multiple sightlines. No proof of a sealed enclosure. Repair diagnostic unverified, 2 contact candidates and 11 additional intersections.
