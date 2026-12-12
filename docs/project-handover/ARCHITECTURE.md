@@ -24,3 +24,5 @@ V027.5.6 actual browser: simple/automatic completed in 12.680s, 55/55 tests, fin
 
 ## V027.5.7-r1
 Universal core and component v2 contract: hardware/engine/universal-core-v027-5-7.js and hardware/catalog/COMPONENT-CONTRACT-V2.md. Open category/standard identifiers, provenance separated from physical verification, runtime migration from old catalog, additive v2 snapshot. Generic diagnostic provider registry; initial pair screening is still explicit category rules. Legacy hash-bound adapters are not universal repairs. Full database and declarative registry are future stages.
+
+V027.5.7 actual browser checkpoint 2026-12-12: 70/70, 7.911s, 9 catalog profiles/3 scans/36 unknown pair screens (29 no specific rule,7 missing facts), 0 verified anchors, new local import not tested. Previous 9/9 mounting and 30→0 sampled audio clearance retained,13 intersection pairs remain, GPU unverified. Next .5.8 declarative standard registry and provenance, await approval. See HANDOVER-LATEST.
