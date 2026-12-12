@@ -47,3 +47,7 @@ V027.5.9.2-r1: name-independent visibility target/occluder ray sampling, geometr
 ## V027.5.9.3-r1 · 2026-12-12
 [Engineering Studio](https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-5-9-3.html) · Authorized visibility refinement. Restore point c462cc25d2f3f05da096dded0c0910a7a3fc75d9. Prior version archived. Original GLBs, production index and registry unchanged.
 Next request UHEE-027.5.9.3-Pruefbericht.json after Automatische Prüfung starten and Prüfbericht exportieren. Review coverage, blockers and material evidence before Generic Assembly Engine V027.6.0. Physical scale, anchors and 13 previous collision pairs unresolved. No assembly approval. No additional source changes without user authorization.
+
+
+## V027.6.0-r2 · 2026-12-12
+Keep the two nine-point hypotheses separate until mounting side, external I/O and alignment evidence distinguish them. Check nearestExternal against front bezel and rear steel. Local openings are sampled only. Request UHEE-027.6.0-Pruefbericht.json from Automatische Prüfung starten → Prüfbericht exportieren. No physical approval or further source edits without explicit authorization.
