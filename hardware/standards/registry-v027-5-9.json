@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "registryId": "uhee-compatibility",
+  "version": "027.5.8-r1",
+  "reviewedOn": "2026-12-12",
+  "notice": "Initial engineering screening rules derived from public guidance, not full normative specifications. Rule revisions are local, source revision null where not specified. Lists must be exhaustive to reject absent items. Product facts are not supplied by these general sources. Public guidance reviewed via accessible source results; full CEM standard not inspected. A missing supported CPU list entry is not a rejection unless the list is explicitly exhaustive.",
+  "sources": {
+    "amd": {
+      "publisher": "AMD",
+      "title": "Socket AM5 chipset / platform support",
+      "url": "https://www.amd.com/en/products/processors/chipsets/am5.html",
+      "scope": "Platform/socket support; exact motherboard CPU list still required",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "bios": {
+      "publisher": "ASUS",
+      "title": "Motherboard CPU compatibility and BIOS",
+      "url": "https://www.asus.com/support/faq/1045511/",
+      "scope": "Model-specific CPU support and BIOS prerequisites",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "memory": {
+      "publisher": "Kingston",
+      "title": "DDR4 vs DDR5 DRAM",
+      "url": "https://www.kingston.com/en/blog/pc-performance/ddr-memory-generation-differences",
+      "scope": "Memory generation and platform compatibility",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "memoryType": {
+      "publisher": "Kingston",
+      "title": "Server Memory support",
+      "url": "https://www.kingston.com/de/support/technical/products/server-memory",
+      "scope": "Module type and motherboard restrictions",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "pcie": {
+      "publisher": "PCI-SIG",
+      "title": "PCI Express generation interoperability",
+      "url": "https://pcisig.com/will-pcie-60-products-be-compatible-previous-generations",
+      "scope": "Generation interoperability, not slot geometry, firmware or power",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "storage": {
+      "publisher": "Kingston",
+      "title": "M.2 SSD compatibility FAQ",
+      "url": "https://www.kingston.com/unitedkingdom/en/support/technical/products/sfyr2s",
+      "scope": "M.2 protocol, key and length supported by host",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "case": {
+      "publisher": "Corsair",
+      "title": "FRAME 4000D RS specifications",
+      "url": "https://www.corsair.com/ww/en/p/pc-cases/cc-9011312-ww/frame-4000d-rs-modular-mid-tower-pc-case-cc-9011312-ww",
+      "scope": "Example of vendor-defined mounting support and clearance; do not copy product dimensions to other models",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "cooler": {
+      "publisher": "Noctua",
+      "title": "Socket compatibility",
+      "url": "https://www.noctua.at/en/compatibility/socket-overview",
+      "scope": "Cooler/socket checks; motherboard and CPU restrictions remain",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "power": {
+      "publisher": "Corsair",
+      "title": "Which PSU cables go where?",
+      "url": "https://www.corsair.com/de/cs/explorer/diy-builder/power-supply-units/which-psu-cables-go-where/",
+      "scope": "Device-side ATX/EPS/PCIe connector distinctions; no modular pinout inference",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "cables": {
+      "publisher": "Corsair",
+      "title": "Are PSU cables universal?",
+      "url": "https://www.corsair.com/ww/en/explorer/diy-builder/power-supply-units/are-psu-cables-universal/",
+      "scope": "Manufacturer-specific cable compatibility, no assumption from appearance",
+      "reviewedOn": "2026-12-12",
+      "sourceRevision": null,
+      "kind": "manufacturer-or-standard-organization-guidance"
+    },
+    "cem": {
+      "publisher": "PCI-SIG",
+      "title": "Card Electromechanical Specification Revision 6.0.1 (public overview)",
+      "url": "https://pcisig.com/PCIExpress/Spec/CEM/CardElectromechanical_6.0.1",
+      "scope": "Public specification identification only; no normative dimensional tables incorporated",
+      "sourceRevision": "6.0.1",
+      "reviewedOn": "2026-12-12",
+      "kind": "standard-organization-public-overview"
+    }
+  },
+  "rules": [
+    {
+      "id": "cpu-socket",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "cpu"
+        ],
+        "fact": "socket"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "socket"
+      },
+      "op": "equal",
+      "type": "token",
+      "sourceIds": [
+        "amd"
+      ],
+      "scope": "Socket designation only"
+    },
+    {
+      "id": "cpu-support",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "cpu"
+        ],
+        "fact": "productId"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "supportedCpuIds"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "bios"
+      ],
+      "scope": "Exact CPU entry in complete support list; BIOS remains separate"
+    },
+    {
+      "id": "memory-generation",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "ram"
+        ],
+        "fact": "memoryType"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "memoryType"
+      },
+      "op": "equal",
+      "type": "token",
+      "sourceIds": [
+        "memory"
+      ],
+      "scope": "DDR generation only"
+    },
+    {
+      "id": "cpu-memory-generation",
+      "revision": 2,
+      "left": {
+        "categories": [
+          "ram"
+        ],
+        "fact": "memoryType"
+      },
+      "right": {
+        "categories": [
+          "cpu"
+        ],
+        "fact": "supportedMemoryTypes"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "memory"
+      ],
+      "scope": "Explicit supported memory generation list (one or more entries); no inference from a single legacy scalar; firmware and platform constraints remain."
+    },
+    {
+      "id": "memory-module",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "ram"
+        ],
+        "fact": "moduleType"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "supportedModuleTypes"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "memoryType"
+      ],
+      "scope": "UDIMM/RDIMM/SODIMM and other explicitly supported module types"
+    },
+    {
+      "id": "board-form-factor",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "formFactor"
+      },
+      "right": {
+        "categories": [
+          "case"
+        ],
+        "fact": "supportedFormFactors"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "case"
+      ],
+      "scope": "Explicit supported form factor list, not case name"
+    },
+    {
+      "id": "gpu-pcie-interface",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "gpu"
+        ],
+        "fact": "interface"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "supportedExpansionInterfaces"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "pcie"
+      ],
+      "scope": "Interface family only; no generation equality requirement"
+    },
+    {
+      "id": "gpu-pcie-physical",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "gpu"
+        ],
+        "fact": "pcieCardWidth"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "supportedPcieCardWidths"
+      },
+      "op": "member",
+      "type": "integer",
+      "sourceIds": [
+        "cem"
+      ],
+      "scope": "Explicit accepted connector lane-width class, not measured slot length, electrical lane count or card clearance"
+    },
+    {
+      "id": "ssd-m2-format",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "ssd"
+        ],
+        "fact": "formFactor"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "supportedStorageFormFactors"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "storage"
+      ],
+      "scope": "Explicit supported storage form factor; one slot's facts must not be mixed with another",
+      "jointGroup": "storage-slot"
+    },
+    {
+      "id": "ssd-protocol",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "ssd"
+        ],
+        "fact": "interface"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "supportedStorageProtocols"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "storage"
+      ],
+      "scope": "Storage protocol only; same physical socket must support it",
+      "jointGroup": "storage-slot"
+    },
+    {
+      "id": "ssd-key",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "ssd"
+        ],
+        "fact": "m2Key"
+      },
+      "right": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "supportedM2Keys"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "storage"
+      ],
+      "scope": "Explicit accepted key list, not inferred from shape",
+      "jointGroup": "storage-slot",
+      "when": {
+        "side": "left",
+        "fact": "formFactor",
+        "prefix": "m.2 "
+      }
+    },
+    {
+      "id": "cooler-socket",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "socket"
+      },
+      "right": {
+        "categories": [
+          "cooler"
+        ],
+        "fact": "supportedSockets"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "cooler"
+      ],
+      "scope": "Explicit socket mounting support; additional brackets and clearance remain"
+    },
+    {
+      "id": "gpu-clearance",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "gpu"
+        ],
+        "fact": "lengthMm"
+      },
+      "right": {
+        "categories": [
+          "case"
+        ],
+        "fact": "gpuClearanceMm"
+      },
+      "op": "lte",
+      "type": "length",
+      "sourceIds": [
+        "case"
+      ],
+      "scope": "Specified GPU length vs clearance in same configuration"
+    },
+    {
+      "id": "psu-clearance",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "psu"
+        ],
+        "fact": "lengthMm"
+      },
+      "right": {
+        "categories": [
+          "case"
+        ],
+        "fact": "psuClearanceMm"
+      },
+      "op": "lte",
+      "type": "length",
+      "sourceIds": [
+        "case"
+      ],
+      "scope": "Specified PSU length vs clearance in same configuration"
+    },
+    {
+      "id": "cooler-clearance",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "cooler"
+        ],
+        "fact": "heightMm"
+      },
+      "right": {
+        "categories": [
+          "case"
+        ],
+        "fact": "coolerClearanceMm"
+      },
+      "op": "lte",
+      "type": "length",
+      "sourceIds": [
+        "case"
+      ],
+      "scope": "Specified cooler height vs clearance in same configuration"
+    },
+    {
+      "id": "psu-form-factor",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "psu"
+        ],
+        "fact": "formFactor"
+      },
+      "right": {
+        "categories": [
+          "case"
+        ],
+        "fact": "supportedPsuFormFactors"
+      },
+      "op": "member",
+      "type": "token",
+      "sourceIds": [
+        "case"
+      ],
+      "scope": "Explicit PSU mounting support"
+    },
+    {
+      "id": "board-power",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "mainboard"
+        ],
+        "fact": "requiredPowerConnectors"
+      },
+      "right": {
+        "categories": [
+          "psu"
+        ],
+        "fact": "providedPowerConnectors"
+      },
+      "op": "subset",
+      "type": "token",
+      "sourceIds": [
+        "power"
+      ],
+      "scope": "Device-side connector identifiers only; count, current, pinout and cable matching unresolved"
+    },
+    {
+      "id": "gpu-power",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "gpu"
+        ],
+        "fact": "requiredPowerConnectors"
+      },
+      "right": {
+        "categories": [
+          "psu"
+        ],
+        "fact": "providedPowerConnectors"
+      },
+      "op": "subset",
+      "type": "token",
+      "sourceIds": [
+        "power"
+      ],
+      "scope": "Device-side connector identifiers only; count, current and cable matching unresolved"
+    },
+    {
+      "id": "ssd-power",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "ssd"
+        ],
+        "fact": "requiredPowerConnectors"
+      },
+      "right": {
+        "categories": [
+          "psu"
+        ],
+        "fact": "providedPowerConnectors"
+      },
+      "op": "subset",
+      "type": "token",
+      "sourceIds": [
+        "power"
+      ],
+      "scope": "External storage power connectors only; empty list must be explicit, M.2 slot power separate"
+    },
+    {
+      "id": "modular-cable",
+      "revision": 1,
+      "left": {
+        "categories": [
+          "power-cable"
+        ],
+        "fact": "compatiblePsuProductIds"
+      },
+      "right": {
+        "categories": [
+          "psu"
+        ],
+        "fact": "productId"
+      },
+      "op": "contains",
+      "type": "token",
+      "sourceIds": [
+        "cables"
+      ],
+      "scope": "Exact PSU product/revision compatibility; connector appearance insufficient"
+    }
+  ],
+  "notApplicable": [
+    {
+      "categories": [
+        "ram",
+        "ssd"
+      ],
+      "scope": "No direct mating relation in this rule set; indirect motherboard/system constraints remain"
+    },
+    {
+      "categories": [
+        "ram",
+        "psu"
+      ],
+      "scope": "No direct device-side connection in this rule set; total system power remains"
+    },
+    {
+      "categories": [
+        "cpu",
+        "ssd"
+      ],
+      "scope": "No direct mating relation in this rule set; platform constraints remain"
+    },
+    {
+      "categories": [
+        "cpu",
+        "gpu"
+      ],
+      "scope": "No direct mating relation in this rule set; platform and workload constraints remain"
+    },
+    {
+      "categories": [
+        "cpu",
+        "case"
+      ],
+      "scope": "No direct mounting relation in this rule set; board/cooler constraints remain"
+    }
+  ],
+  "documentationRevision": "027.5.9-r1"
+}
