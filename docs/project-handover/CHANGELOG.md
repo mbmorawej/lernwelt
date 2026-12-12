@@ -44,3 +44,8 @@ V027.5.9.1 actual browser:135/135,20.359s,152/152 meshes and151849 triangles acc
 V027.5.9.1 full actual report:135/135 tests,20.359s,152/152 meshes and151849 accounted triangles,14155 detections/1500 retained, zero verified anchors. Fan outside99/99 uncertain material/texture blockers, zero culling-only; normal view unresolved, CPU cooler not tested. Generic name-independent visibility engine next before assembly; no code approval yet. See HANDOVER-LATEST.
 
 V027.5.9.2-r1: name-independent visibility target/occluder ray sampling, geometry vs material/alpha evidence, bounded coverage and selected-target inspection on private display materials. 153/153 tests, extracted monitor Screen and tower side patches tested with substitute materials, not full GLB/browser. Old named fan display removed from active path; legacy repair retained as regression. Original source and production unchanged. Actual fan normal view unresolved until browser report. See HANDOVER-LATEST.
+
+
+## V027.5.9.3-r1 · 2026-12-12
+[Engineering Studio](https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-5-9-3.html) · Authorized visibility refinement. Restore point c462cc25d2f3f05da096dded0c0910a7a3fc75d9. Prior version archived. Original GLBs, production index and registry unchanged.
+World vertex covariance with Jacobi rotation selects a thin axis when minimum/second variance <0.20 and rank permits. Otherwise use the area normal. Both directions sampled, no inferred front. Reports include faceAxis, varianceRatio, axisMethod, opaque bypass and alpha request counters. Default grid 3×3 per side, explicit selected scan 9×9. Mesh names are labels only. No repair or approval based on occlusion.
