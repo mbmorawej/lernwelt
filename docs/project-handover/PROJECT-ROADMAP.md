@@ -22,3 +22,5 @@ V027.5.6 actual browser: simple/automatic completed in 12.680s, 55/55 tests, fin
 
 ## Revised user-approved universal-engine priority
 V027.5.7 foundation implemented; V027.5.8 standard registry and declarative compatibility, V027.5.9 generic anchors, V027.6.0 assembly, V027.6.1 collisions, V027.6.2 guarded repair, V027.6.3 persistent Hardware-Pass database, V027.6.4 diverse real-model regression, V028 teaching integration. Earlier rear-I/O-specific V027.5.7 proposal superseded, problems retained as regression fixtures. Keep Start/Export simple UI.
+
+V027.5.7 actual browser checkpoint 2026-12-12: 70/70, 7.911s, 9 catalog profiles/3 scans/36 unknown pair screens (29 no specific rule,7 missing facts), 0 verified anchors, new local import not tested. Previous 9/9 mounting and 30→0 sampled audio clearance retained,13 intersection pairs remain, GPU unverified. Next .5.8 declarative standard registry and provenance, await approval. See HANDOVER-LATEST.
