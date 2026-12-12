@@ -8,6 +8,7 @@ function meshesOf(root){const a=[];root.traverse(m=>{if(m.isMesh&&m.geometry?.at
 function pathKey(m,root){const a=[];for(let n=m;n!==root&&n.parent;n=n.parent)a.unshift(n.parent.children.indexOf(n));return a.join('/')}
 function visible(m){for(let n=m;n;n=n.parent)if(n.visible===false)return false;return true}
 function materialSignature(m){return materialList(m.material).map(x=>x?.uuid??null)}
+function materialEvidence(m){return materialList(m.material).map(x=>x?{type:x.type,side:x.side,transparent:x.transparent,opacity:x.opacity,alphaTest:x.alphaTest,alphaHash:!!x.alphaHash,depthWrite:x.depthWrite,depthTest:x.depthTest,baseColorTexture:!!x.map,alphaTexture:!!x.alphaMap,transmission:x.transmission??0}:null)}
 function signature(m,root){return {path:pathKey(m,root),geometryUuid:m.geometry.uuid,vertices:m.geometry.attributes.position.count,indices:m.geometry.index?.count??null,worldMatrix:m.matrixWorld.elements.map(x=>Math.round(x*1e9)/1e9),materials:materialSignature(m)}}
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 function staticMesh(m){return !m.isSkinnedMesh&&!m.isInstancedMesh&&!m.geometry.morphAttributes?.position?.length}
@@ -67,9 +68,9 @@ function projectBounds(T,mesh,u,v,region){
  if(region){for(const x of [region.min.x,region.max.x])for(const y of [region.min.y,region.max.y])for(const z of [region.min.z,region.max.z])add(q.set(x,y,z))}
  else for(let i=0;i<p.count;i++)add(q.fromBufferAttribute(p,i).applyMatrix4(mesh.matrixWorld));return r
 }
-function addCount(map,key,value){let r=map.get(key);if(!r){r={...value,rays:0};map.set(key,r)}r.rays++}
+function addCount(map,key,value){let r=map.get(key);if(!r){r={...value,rays:0};map.set(key,r)}else if(value.alphaEvidence&&r.alphaEvidence){r.alphaEvidence={lo:Math.min(r.alphaEvidence.lo,value.alphaEvidence.lo),hi:Math.max(r.alphaEvidence.hi,value.alphaEvidence.hi),sources:[...new Set([...r.alphaEvidence.sources,...value.alphaEvidence.sources])]}}r.rays++}
 export function inspectVisibility(T,root,options={}){
- const o={...defaults,...options};root.updateMatrixWorld(true);const original=meshesOf(root),out={release,status:'sampled',method:'name-independent bounded two-sided geometry-normal ray sampling; not rendered pixels',scope:'static mesh or explicit world region',targets:[],skipped:[],meshCount:original.length,approval:false,limitations:['Only sampled directions and rays; not proof of complete visibility or geometry validity','Dominant normal is a hypothesis, not a required viewing direction','Occlusion may be intentional; no design intent inferred','Texture sampling conservative; unsupported shaders, mip levels or blend ordering may be unknown','No physical openings, automatic material correction or engineering approval']};
+ const o={...defaults,...options};root.updateWorldMatrix(true,true);const original=meshesOf(root),out={release,status:'sampled',method:'name-independent bounded two-sided geometry-normal ray sampling; not rendered pixels',scope:'static mesh or explicit world region',targets:[],skipped:[],meshCount:original.length,approval:false,limitations:['Only sampled directions and rays; not proof of complete visibility or geometry validity','Dominant normal is a hypothesis, not a required viewing direction','Occlusion may be intentional; no design intent inferred','Texture sampling conservative; unsupported shaders, mip levels or blend ordering may be unknown','No physical openings, automatic material correction or engineering approval']};
  if(!original.length)return {...out,status:'unknown',reason:'no-meshes',coverage:{targetsRequested:0,targetsEntered:0,rays:0}};
  const copy=root.clone(true);copy.matrix.copy(root.matrixWorld);copy.matrixAutoUpdate=false;copy.updateMatrixWorld(true);const clones=meshesOf(copy);if(clones.length!==original.length)return {...out,status:'unknown',reason:'clone-mismatch'};
  const records=[],reader=textureReader(T,o),privateMaterials=[],ray=new T.Raycaster(),whole=new T.Box3().setFromObject(copy,true),distance=Math.max(whole.getSize(new T.Vector3()).length()*2,.001);let tri=0,work=0,rays=0,entered=0,limit=false;
@@ -81,7 +82,7 @@ export function inspectVisibility(T,root,options={}){
   records.push(record)
  }
  const lookup=new Map(records.map(r=>[r.mesh,r]));
- for(const r of records){if(!requested.has(r.id))continue;const base={meshId:r.id,label:r.name,signature:r.signature,triangleCount:r.count,approval:false};
+ for(const r of records){if(!requested.has(r.id))continue;const base={meshId:r.id,label:r.name,signature:r.signature,triangleCount:r.count,materials:materialEvidence(original[Number(r.id.slice(5))]),approval:false};
   if(r.reason||r.hidden||entered>=o.maxTargets||limit){out.skipped.push({...base,reason:r.reason??(r.hidden?'hidden-by-scene':limit?'ray-or-work-budget':'target-budget')});continue}
   const a=geometryAxis(T,r.mesh);if(!a){out.skipped.push({...base,reason:'no-nondegenerate-direction'});continue}
   let region=null;const rr=regions[r.id];if(rr){if(!finite(rr.minMm)||!finite(rr.maxMm)||rr.minMm.some((x,i)=>x>rr.maxMm[i])){out.skipped.push({...base,reason:'invalid-region'});continue}region=new T.Box3(new T.Vector3(...rr.minMm.map(x=>x/1000)),new T.Vector3(...rr.maxMm.map(x=>x/1000)));if(!region.intersectsBox(r.box)){out.skipped.push({...base,reason:'region-outside-target'});continue}}
@@ -99,7 +100,7 @@ export function inspectVisibility(T,root,options={}){
     if(!target){if(hadUncertain)counts.uncertain++;else if(culled)counts.targetCulled++;else counts.targetDiscarded++;continue}
     const before=hits.filter(h=>h.distance<target.distance-eps&&(!inRegion(h)||h.object!==r.mesh));let opaque=false,unknown=hadUncertain,self=false;const seen=new Set();
     for(const h of before){const b=lookup.get(h.object),c=evalHit(h);reasons[c.reason]=(reasons[c.reason]??0)+1;if(c.state==='discarded')continue;if(b===r){self=true;continue}if(c.state==='opaque')opaque=true;else unknown=true;
-     const key=b.id+':'+c.state+':'+c.reason;if(!seen.has(key)){seen.add(key);addCount(blockers,key,{meshId:b.id,label:b.name,signature:b.signature,state:c.state,reason:c.reason,alphaEvidence:c.evidence??null})}
+     const key=b.id+':'+c.state+':'+c.reason;if(!seen.has(key)){seen.add(key);addCount(blockers,key,{meshId:b.id,label:b.name,signature:b.signature,state:c.state,reason:c.reason,materials:materialEvidence(original[Number(b.id.slice(5))]),alphaEvidence:c.evidence??null})}
     }
     if(self)counts.hiddenBySelf++;else if(opaque)counts.opaqueBlocked++;else if(unknown)counts.uncertain++;else counts.clearNormal++;
    }
@@ -115,7 +116,7 @@ export function inspectVisibility(T,root,options={}){
 // Explicit user-selected inspection only, on display clones. All actual blockers eligible,
 // but no canonical mutation, no automatic repair, no geometry changes.
 export function applyVisibilityInspection(T,root,evidence,targetId){
- if(!root||!evidence||!targetId)return [];root.updateMatrixWorld(true);const target=evidence.targets?.find(t=>t.meshId===targetId);if(!target)return [];
+ if(!root||!evidence||!targetId)return [];root.updateWorldMatrix(true,true);const target=evidence.targets?.find(t=>t.meshId===targetId);if(!target)return [];
  const meshes=meshesOf(root),changes=[],selected=meshes[Number(targetId.slice(5))];if(!selected||!same(signature(selected,root),target.signature))return [];
  const map=new Map(target.blockers.map(b=>[b.meshId,b]));for(const [id,b] of map){const mesh=meshes[Number(id.slice(5))];if(!mesh||mesh===selected||!same(signature(mesh,root),b.signature))continue;const original=mesh.material,clones=materialList(original).map(m=>{const c=m.clone();c.transparent=true;c.opacity=Math.min(m.opacity??1,.18);c.depthWrite=false;return c});mesh.material=Array.isArray(original)?clones:clones[0];changes.push({mesh,original,clones})}
  return changes
