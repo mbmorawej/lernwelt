@@ -5,7 +5,7 @@ const materialList=m=>Array.isArray(m)?m:[m];
 const isOpaque=m=>m&&m.visible!==false&&!m.transparent&&(m.opacity??1)>=.99&&!m.alphaMap&&!m.alphaTest&&!m.map;
 const name=m=>m.name||'(unnamed)';
 export function inspectFanVisibility(T,root,{maxFans=12,grid=7}={}){
- root.updateMatrixWorld(true);const original=[],meshes=[],targets=[];root.traverse(m=>{if(m.isMesh&&m.geometry?.attributes.position){meshes.push(m);if(fanPattern.test(m.name))targets.push(m)}});
+ root.updateMatrixWorld(true);const original=[],meshes=[],targets=[];root.traverse(m=>{if(m.isMesh&&m.geometry?.attributes.position){meshes.push(m);if(fanPattern.test(m.name)||/^(?:fan|lüfter|luefter|ventilator)(?:[_. -]?\d+)?$/i.test(m.name))targets.push(m)}});
  const base={version:'027.5.9.1-r1',method:'sampled static rays through fan blade mesh from both sides of thinnest AABB axis; not rendered pixels',status:targets.length?'sampled':'not-detected',fanCount:targets.length,omittedFans:Math.max(0,targets.length-maxFans),fans:[],approval:false,limitations:['Fan names select diagnostic targets, not proof of component semantics','AABB thin-axis is a view hypothesis; oblique fans may need other angles','Texture alpha and shader effects not evaluated; opaque classification conservative','No airflow, mounting or physical vent clearance proven','No source mesh or material modification']};
  if(!targets.length)return base;
  // Raycast private shallow clones with independent materials; original materials never changed.
@@ -30,14 +30,14 @@ export function inspectFanVisibility(T,root,{maxFans=12,grid=7}={}){
     target.material=Array.isArray(saved)?ds:ds[0];const geom=normalHits(origin,dir,[target])[0];target.material=saved;if(!geom)continue;counts.geometryHit++;
     const direct=normalHits(origin,dir,[target])[0];if(direct)counts.normalTargetHit++;
     const hits=normalHits(origin,dir,eligible.filter(m=>m!==target)).filter(h=>h.distance<geom.distance-1e-6&&hitMat(h)?.visible!==false);
-    const first=hits[0],opaque=hits.find(h=>isOpaque(hitMat(h))),unknown=hits.find(h=>!isOpaque(hitMat(h))&&(hitMat(h)?.opacity??1)>.25);
+    const opaque=hits.find(h=>isOpaque(hitMat(h))),unknown=hits.find(h=>!isOpaque(hitMat(h))&&(hitMat(h)?.opacity??1)>.25);
     if(opaque)counts.opaqueBlocked++;else if(unknown)counts.uncertainBlocked++;else if(!direct)counts.cullingOnly++;else counts.clearNormal++;
     if(direct&&!hits.some(h=>!xrayPattern.test(h.object.name)&&(isOpaque(hitMat(h))||(hitMat(h)?.opacity??1)>.25)))counts.xrayClearCandidate++;
     const h=opaque??unknown;if(h){const id='mesh-'+lookup.get(h.object);let b=blockers.get(id);if(!b){b={meshId:id,name:name(h.object),rays:0,opaqueRays:0};blockers.set(id,b)}b.rays++;if(opaque)b.opaqueRays++}
    }
    sides.push({direction:{axis:['X','Y','Z'][axis],sign},...counts,blockers:[...blockers.values()].sort((a,b)=>b.rays-a.rays)});
   }}finally{target.material=saved;ds.forEach(m=>m.dispose())}
-  const blockers=[...new Set(sides.flatMap(s=>s.blockers.filter(b=>b.opaqueRays>0&&xrayPattern.test(b.name)).map(b=>b.meshId)))];
+  const blockers=[...new Set(sides.flatMap(s=>s.blockers.filter(b=>b.rays>0&&xrayPattern.test(b.name)).map(b=>b.meshId)))];
   base.fans.push({meshId:'mesh-'+index,name:name(source),status:'sampled',axisHypothesis:['X','Y','Z'][axis],sides,diagnosticBlockerIds:blockers,cullingCorrectionCandidate:sides.some(s=>s.cullingOnly>0&&s.opaqueBlocked===0&&s.uncertainBlocked===0),approval:false});
  }
  return base;
@@ -48,9 +48,9 @@ export function inspectFanVisibility(T,root,{maxFans=12,grid=7}={}){
 export function applyFanDisplay(T,displayRoot,evidence,{inspection=false}={}){
  if(!displayRoot||!evidence?.fans?.length)return [];
  const byId=new Map();let i=0;displayRoot.traverse(m=>{if(m.isMesh&&m.geometry?.attributes.position)byId.set('mesh-'+i++,m)});
- const targets=new Set(evidence.fans.filter(f=>f.cullingCorrectionCandidate).map(f=>f.meshId)),blockers=new Set(inspection?evidence.fans.flatMap(f=>f.diagnosticBlockerIds??[]):[]),changes=[];
- for(const id of new Set([...targets,...blockers])){
-  const mesh=byId.get(id);if(!mesh)continue;const original=mesh.material,clones=materialList(original).map(m=>{const n=m.clone();if(targets.has(id))n.side=T.DoubleSide;if(blockers.has(id)){n.transparent=true;n.opacity=.18;n.depthWrite=false}return n});
+ const targets=new Map(evidence.fans.filter(f=>f.cullingCorrectionCandidate).map(f=>[f.meshId,f.name])),blockers=new Map(inspection?evidence.fans.flatMap(f=>f.sides?.flatMap(s=>s.blockers.filter(b=>f.diagnosticBlockerIds?.includes(b.meshId)).map(b=>[b.meshId,b.name]))??[]):[]),changes=[];
+ for(const id of new Set([...targets.keys(),...blockers.keys()])){
+  const mesh=byId.get(id);if(!mesh||name(mesh)!==(targets.get(id)??blockers.get(id)))continue;const original=mesh.material,clones=materialList(original).map(m=>{const n=m.clone();if(targets.has(id))n.side=T.DoubleSide;if(blockers.has(id)){n.transparent=true;n.opacity=.18;n.depthWrite=false}return n});
   mesh.material=Array.isArray(original)?clones:clones[0];changes.push({mesh,original,clones});
  }return changes;
 }
