@@ -49,3 +49,7 @@ V027.5.9.2-r1: name-independent visibility target/occluder ray sampling, geometr
 ## V027.5.9.3-r1 · 2026-12-12
 [Engineering Studio](https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-5-9-3.html) · Authorized visibility refinement. Restore point c462cc25d2f3f05da096dded0c0910a7a3fc75d9. Prior version archived. Original GLBs, production index and registry unchanged.
 World vertex covariance with Jacobi rotation selects a thin axis when minimum/second variance <0.20 and rank permits. Otherwise use the area normal. Both directions sampled, no inferred front. Reports include faceAxis, varianceRatio, axisMethod, opaque bypass and alpha request counters. Default grid 3×3 per side, explicit selected scan 9×9. Mesh names are labels only. No repair or approval based on occlusion.
+
+
+## V027.6.0-r2 · 2026-12-12
+Added generic placement report, paired bore probes, per-side nearest surface evidence and renderer-independent collision checks. Previous workflow remains available.
