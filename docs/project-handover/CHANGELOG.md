@@ -53,3 +53,7 @@ World vertex covariance with Jacobi rotation selects a thin axis when minimum/se
 
 ## V027.6.0-r2 · 2026-12-12
 Added generic placement report, paired bore probes, per-side nearest surface evidence and renderer-independent collision checks. Previous workflow remains available.
+
+
+## V027.6.1-r1 · 2026-12-13
+Added signed seating recommendations, strict crossing counts, and before/after audio path evidence in a separate versioned Studio workflow. Previous versions archived.
