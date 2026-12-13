@@ -61,3 +61,7 @@ Next request UHEE-027.5.9.3-Pruefbericht.json after Automatische Prüfung starte
 
 ## V027.6.0-r2 · 2026-12-12
 Keep the two nine-point hypotheses separate until mounting side, external I/O and alignment evidence distinguish them. Check nearestExternal against front bezel and rear steel. Local openings are sampled only. Request UHEE-027.6.0-Pruefbericht.json from Automatische Prüfung starten → Prüfbericht exportieren. No physical approval or further source edits without explicit authorization.
+
+
+## V027.6.1-r1 · 2026-12-13
+Side inference depends on mesh partitioning. Surface intersections and open port rays cannot establish physical fit. Check UHEE-027.6.1-Pruefbericht.json after Automatische Prüfung starten → Prüfbericht exportieren. Review properCrossings and incomplete pairs, plug clearance and mounting side. Retain all original assets. No automatic repair or mounting permission. Further source edits need explicit user authorization.
