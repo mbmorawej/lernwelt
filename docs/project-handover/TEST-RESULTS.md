@@ -103,3 +103,7 @@ Three.js r170 integrated 163/163 PASS locally and on live Pages. Local Chromium 
 
 ## V027.6.0-r2 · 2026-12-12
 184/184 local integrated tests with Three.js r170. Local Chromium UI imported complete monitor and tower GLBs deliberately as unrelated inputs and exported UHEE-027.6.0-Pruefbericht.json with insufficient evidence and approval false. Replay of 027.5.9.3 without new bore probes found two distinct nine-point poses with RMS ~0.00052 model mm, direct mounting not justified. Live GitHub Pages V027.6.0-r2 confirmed via canonical link, 184/184 PASS, automatic report ready. 13/13 locally clear, 656 hypotheses and two 9/9 fits. No audit for initial. Alternative 61 outside anchor neighborhood and 2 indeterminate, repair diagnostic 10 outside and 3 indeterminate. No approval. Static BVH overlap/separation fixtures 1/0 hits. Local unrelated import/export also completed with WebGL disabled. First release live nearest surfaces include front bezel for front blades 2 and 3 and steel panel 1 for rear. No proof of rendered visibility. GitHub workflow lookup returned no runs.
+
+
+## 2026-12-13 · 027.6.0-r2 browser checkpoint
+[Recovery snapshot before contact analysis](https://github.com/mbmorawej/lernwelt/tree/0c7cbd3426b814e1ec925ffc49ec9d5f0c83d382). 184/184 passed. Two nine-seat fits share rotation and differ by 1.60 model mm along the support normal. Repair audit 2 support, 7 audio and 4 shield pairs. Separate shield diagnostic cleared all 30 sampled port paths while 13 surface pairs remained. No approval.
