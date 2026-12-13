@@ -57,3 +57,7 @@ Added generic placement report, paired bore probes, per-side nearest surface evi
 
 ## V027.6.1-r1 · 2026-12-13
 Added signed seating recommendations, strict crossing counts, and before/after audio path evidence in a separate versioned Studio workflow. Previous versions archived.
+
+
+## V027.6.2-r1 · 2026-12-13
+Added axial overlap sampling, closed-edge screening, contact coverage, 3D measurement colors and rear port gauges. Previous version archived.
