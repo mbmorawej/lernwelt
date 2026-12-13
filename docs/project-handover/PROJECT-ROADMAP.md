@@ -55,3 +55,7 @@ Keep the two nine-point hypotheses separate until mounting side, external I/O an
 
 ## V027.6.1-r1 · 2026-12-13
 Check UHEE-027.6.1-Pruefbericht.json after Automatische Prüfung starten → Prüfbericht exportieren. Review properCrossings and incomplete pairs, plug clearance and mounting side. Retain all original assets. No automatic repair or mounting permission. Further source edits need explicit user authorization.
+
+
+## V027.6.2-r1 · 2026-12-13
+Review UHEE-027.6.2-Pruefbericht.json after Automatische Prüfung starten → Prüfbericht exportieren. Check open mesh topology, per-port byCase/byShield, truncation and contacts. Avoid assuming dimensions of actual plugs, watertight solids, confirmed fit or automatic repair. Further source changes need user authorization.
