@@ -107,3 +107,7 @@ Three.js r170 integrated 163/163 PASS locally and on live Pages. Local Chromium 
 
 ## 2026-12-13 · 027.6.0-r2 browser checkpoint
 [Recovery snapshot before contact analysis](https://github.com/mbmorawej/lernwelt/tree/0c7cbd3426b814e1ec925ffc49ec9d5f0c83d382). 184/184 passed. Two nine-seat fits share rotation and differ by 1.60 model mm along the support normal. Repair audit 2 support, 7 audio and 4 shield pairs. Separate shield diagnostic cleared all 30 sampled port paths while 13 surface pairs remained. No approval.
+
+
+## V027.6.1-r1 · 2026-12-13
+Local integrated and live Pages 198/198 PASS. Local Chromium unrelated GLB import/export without WebGL completed, no approval. BVH transverse box fixture detected crossings and separated boxes had none. [Pages success](https://github.com/mbmorawej/lernwelt/actions/runs/49149496250). Live ATX 13/13 locally clear, 656 hypotheses per variant. Original two full fits face outward. Diagnostic Lage 1 preferred, 9/9, thickness 1.60 model mm. Repair audit 2 possible support contacts (truncated), 8 transverse crossings, 1 coplanar, 2 unresolved. Initial audit unavailable. Diagnostic shield 0/30 → 30/30 clear audio samples, 13 pairs remain. No assembly approval.
