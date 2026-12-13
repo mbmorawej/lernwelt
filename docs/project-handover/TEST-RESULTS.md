@@ -111,3 +111,7 @@ Three.js r170 integrated 163/163 PASS locally and on live Pages. Local Chromium 
 
 ## V027.6.1-r1 · 2026-12-13
 Local integrated and live Pages 198/198 PASS. Local Chromium unrelated GLB import/export without WebGL completed, no approval. BVH transverse box fixture detected crossings and separated boxes had none. [Pages success](https://github.com/mbmorawej/lernwelt/actions/runs/49149496250). Live ATX 13/13 locally clear, 656 hypotheses per variant. Original two full fits face outward. Diagnostic Lage 1 preferred, 9/9, thickness 1.60 model mm. Repair audit 2 possible support contacts (truncated), 8 transverse crossings, 1 coplanar, 2 unresolved. Initial audit unavailable. Diagnostic shield 0/30 → 30/30 clear audio samples, 13 pairs remain. No assembly approval.
+
+
+## 2026-12-13 · 027.6.1-r1 browser report
+[Recovery snapshot before clearance changes](https://github.com/mbmorawej/lernwelt/tree/8a9c46ee5ca59f262d34c3e982763b2d2c08940b). 198/198 PASS. Two support pairs capped at 240, eight transverse crossing pairs (seven audio and one rear shield), one coplanar and two unresolved. Diagnostic shield increased one triangle count from 10 to 76. No depth inferred from counts.
