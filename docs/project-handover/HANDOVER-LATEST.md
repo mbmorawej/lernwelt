@@ -1,5 +1,5 @@
 # LernfachIT — HANDOVER-LATEST
-Updated 2026-12-14. Current V027.6.5-r1. Read the final section for live results and next steps.
+Updated 2026-12-14. Current V027.6.6-r1. Read the final section for live results and next steps.
 Repository: https://github.com/mbmorawej/lernwelt (main); Pages https://mbmorawej.github.io/lernwelt/.
 Read the complete historical baseline [HANDOVER-V027.5.2.md](HANDOVER-V027.5.2.md), then this and [ROADMAP](PROJECT-ROADMAP.md), [ARCHITECTURE](ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md), [OPEN-ISSUES](OPEN-ISSUES.md), [TEST-RESULTS](TEST-RESULTS.md). These public files contain no passwords, PATs, SSH keys, private account information or raw reports. Connector authorization must be checked in each new chat. GitHub connection was previously verified read/write. 
 ## ادامه در چت جدید
@@ -171,3 +171,12 @@ Display clone mesh selection via raycaster and shared dropdown. Inline state sco
 Next review UHEE-027.6.5-Pruefbericht.json after direct clicks, hiding and restoring parts. No further source edits without explicit approval.
 Added inline display actions, focus, isolation, local removal designation and selected static contact checks. Wrapped toolbars. Preserved separate six-view panel and V027.6.4 archive.
 Static meshes only. Local removable designation is a manual simulation, no authenticated approval. No swept motion or electrical verification. Existing repair 11 steel and 2 standoff surface hits remain. No front grille hit. Default shield WebGL scene not interactively retested on Pages.
+
+
+## V027.6.6-r1 · 2026-12-14
+Direct https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-6-6.html. Studio bbe48b4c758d80a6bebfdfa661dce6782cdaecde. Previous workflow retained. No cuts.
+Local Chromium WebGL with imported geometry and replay of user 027.6.5 audit: 236/236, numbered focus events, overlay objects, camera targets and JSON verified. Repair 9 matching sites, 2 plausible bearing pairs and 11 positive mesh pairs (5 unique shell pairs). Shield: 2 plausible, 7 positive, 1 crossing, 3 unresolved. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49266754619. Live default interaction not retested.
+hardware/engine/evidence-v027-6-6.js uses transformed bore endpoints and standoff tips with pose correspondences, planar bounds and zero-extent shell evidence. Positive chord takes priority, then proper crossing. contactEvidence keyed by pose. Mount tolerances in report scope, no names required for classification.
+Next review UHEE-027.6.6-Pruefbericht.json after Automatische Prüfung starten → Reparaturvariante – Diagnose → Kollisionen → pair → Prüfbericht exportieren. No further source edits without explicit approval.
+Normal mode exposes contact overlays, per-pair camera targeting, evidence and suggested checks. Sidebar includes variant-specific findings. Disabled original overlay during display movement or simulated removal.
+Contact is a geometric hypothesis. No verification of threads, installed screws, clearance or physical scale. Samples are not correction distances. No general approval. Open shield boundaries remain.
