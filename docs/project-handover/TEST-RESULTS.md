@@ -155,3 +155,7 @@ Local Chromium WebGL with imported geometry and replay of user 027.6.5 audit: 23
 
 ## Browser 027.6.6 checkpoint
 [Recovery before simplified workspace](https://github.com/mbmorawej/lernwelt/tree/5772c86ebe2e11abdc7982efacf8dc76f34eed4b). User report: 236/236, repair 2 possible supports and 11 overlapping pairs across 5 shell pairs. No mechanical approval. Retain expert workflow.
+
+
+## V027.6.7-r1 · 2026-12-14
+Chromium local tests with monitor and workstation GLBs as unrelated geometry fixtures: 236/236 self-tests, selection, hide, show, JSON download. After responsive framing fix verified 390px viewport, drawer and selection. Replayed 13 repair pairs for next/previous UI (11 possible overlaps, 2 plausible contacts), checked camera target change. WebGL disabled: single monitor fallback opened 6 parts, expert toggle worked. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49269393967. Live default interaction not retested.
