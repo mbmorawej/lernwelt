@@ -101,3 +101,8 @@ No full mounting validation, cross-session pose storage or new catalog migration
 ## V027.6.9-r1 · 2026-12-14
 
 Shared visibility and selection are session-only. No automatic migration of private storage. Real hardware fit, physical touch devices and production thumbnails still need verification.
+
+
+## V027.6.11-r1 · 2026-12-14
+
+Device-local only, no server backup. Separate browser profiles are needed on shared devices. No real-session test. Expired sessions require Campus sign-in. Exact mechanical/electrical compatibility, automatic semantic grouping, matching and insertion order remain unverified. Pair checks still need two chosen parts.

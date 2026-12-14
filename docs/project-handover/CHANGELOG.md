@@ -103,3 +103,8 @@ index.html only: isolate background shading behind content, align admin portal, 
 ## V027.6.10-r1 · 2026-12-14
 
 Reuse pan for ordinary dragging. Keep Shift/Alt and expert modes. Added “Nur dieses Teil bewegen” for one explicit drag.
+
+
+## V027.6.11-r1 · 2026-12-14
+
+Added account-scoped local GLB imports and automatic reports, three CC0 examples, two regression tests. Retained original catalog, current homepage and drag behavior.

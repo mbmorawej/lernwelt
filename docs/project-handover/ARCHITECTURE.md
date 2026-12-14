@@ -91,3 +91,8 @@ The active WebGL workshop uses one ray hit for pointer selection and manipulatio
 ## V027.6.9-r1 · 2026-12-14
 
 Active readers use hardware/catalog/catalog.js with components-v027-4-1.json. Keep legacy IDs and historical snapshots. hardware/engine/component-session.js shares per-pose state across the workshop and six-view dialog, delegating operations to components-v027-6-4.js. Visual offsets do not change source geometry.
+
+
+## V027.6.11-r1 · 2026-12-14
+
+The shared loader merges the nine original profiles with hardware/catalog/examples.json. Gzip assets retain original GLB bytes. Personal imports validate standalone GLB v2 then call the same startSmart/run/scan/inspectComponentContract as manual component analysis. Existing topology computes connected shells. They are not automatically equivalent to physical parts. Authenticated non-anonymous Campus accounts may manage their own local models. Supabase verifies the user. IndexedDB keys are [owner, SHA256]. A repeat import replaces that account’s analysis. Local reports are separate from public catalog entries.

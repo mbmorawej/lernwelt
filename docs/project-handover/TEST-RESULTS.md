@@ -183,3 +183,115 @@ Local Chromium static layout with scripts disabled, reduced motion and all six p
 ## V027.6.10-r1 · 2026-12-14
 
 Local Chromium, tests/workshop-drag.cjs: mouse and emulated touch pan changed camera with all mesh matrices unchanged across two GLB fixtures and a transformed assembly. Explicit one-part drag, restore, shared visibility, background orbit and 236 self-tests passed. No physical touch or live page test.
+
+
+## V027.6.11-r1 · 2026-12-14
+
+Local Chromium with local dependencies. tests/personal-library.cjs with mocked account verification and WebGL off passed invalid input, anonymous exclusion, 3 imports, SHA deduplication, reload, report download, delete and switch between two test accounts. 236 self-tests passed per report. tests/catalog-project.cjs passed with 12 assets. tests/catalog-models.cjs used WebGL and exported these summaries from the public samples. Hashes match uncompressed originals. No live login or mechanical sign-off.
+
+```json
+[
+  {
+    "name": "Mini-ITX · 10 L · Explosionsansicht",
+    "sha256": "1ae448f4ee0c2939f383a9dc43c37c8889b0de339278054f50b3528c81cbc7ea",
+    "geometry": {
+      "minMm": [
+        -184.995,
+        0.002,
+        -135.005
+      ],
+      "maxMm": [
+        185.007,
+        364.002,
+        134.997
+      ],
+      "sizeMm": [
+        370.002,
+        364,
+        270.001
+      ],
+      "centerMm": [
+        0.006,
+        182.002,
+        -0.004
+      ],
+      "meshCount": 10,
+      "vertices": 41220,
+      "triangles": 34392
+    },
+    "topology": "complete",
+    "openEdges": 0,
+    "components": 29,
+    "visibility": "sampled",
+    "approval": false
+  },
+  {
+    "name": "Mini-ITX · 10 L · Gehäuse",
+    "sha256": "bcc2c26fb8472700675068ec1010a7177b4c4faa7e9a25f784dfc875d107e3c5",
+    "geometry": {
+      "minMm": [
+        -184.995,
+        0.002,
+        -135.006
+      ],
+      "maxMm": [
+        185.007,
+        100.002,
+        138.796
+      ],
+      "sizeMm": [
+        370.002,
+        100,
+        273.802
+      ],
+      "centerMm": [
+        0.006,
+        50.002,
+        1.895
+      ],
+      "meshCount": 5,
+      "vertices": 41770,
+      "triangles": 35600
+    },
+    "topology": "complete",
+    "openEdges": 0,
+    "components": 15,
+    "visibility": "sampled",
+    "approval": false
+  },
+  {
+    "name": "Mini-PC · Explosionsansicht",
+    "sha256": "12e7a184be7cb56008714a43e71590dc9152c36bd3201142096cc1ff36573d46",
+    "geometry": {
+      "minMm": [
+        -58.495,
+        0.002,
+        -56.003
+      ],
+      "maxMm": [
+        58.505,
+        164.602,
+        55.997
+      ],
+      "sizeMm": [
+        117,
+        164.6,
+        112
+      ],
+      "centerMm": [
+        0.005,
+        82.302,
+        -0.003
+      ],
+      "meshCount": 8,
+      "vertices": 1290,
+      "triangles": 1000
+    },
+    "topology": "complete",
+    "openEdges": 0,
+    "components": 28,
+    "visibility": "sampled",
+    "approval": false
+  }
+]
+```

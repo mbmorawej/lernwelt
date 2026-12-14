@@ -13,7 +13,11 @@ export function validateCatalog(data){
 let cached;
 export function loadCatalog(){
  return cached??=fetch(source).then(r=>{if(!r.ok)throw Error('Katalog '+r.status);return r.json()})
-  .then(validateCatalog).catch(e=>{cached=null;throw e})
+  .then(async data=>{
+   const response=await fetch(new URL('./examples.json',import.meta.url));
+   if(!response.ok)throw Error('Beispielmodelle '+response.status);
+   return validateCatalog({...data,version:'027.6.11',parts:[...data.parts,...await response.json()]})
+  }).catch(e=>{cached=null;throw e})
 }
 export function uniqueAsset(parts,category){
  const candidates=parts.filter(p=>p.category===category&&p.asset);

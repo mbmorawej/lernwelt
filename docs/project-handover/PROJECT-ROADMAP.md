@@ -91,3 +91,8 @@ Stabilization and direct movement completed. Next: user acceptance per PROJECT-S
 ## V027.6.9-r1 · 2026-12-14
 
 Phase 3 implemented for active catalog consumers and workshop views. Next: user acceptance on two distinct devices. Keep training and engineering workflows distinct.
+
+
+## V027.6.11-r1 · 2026-12-14
+
+Completed local personal imports and three public examples. Next verify real account acceptance and assess existing topology shells for generic grouping before adding logic. Retain all legacy workflows.

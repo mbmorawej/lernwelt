@@ -1,6 +1,6 @@
 # LernfachIT · PROJECT-STATE
 
-وضعیت مرجع در ۱۴ دسامبر ۲۰۲۶ · V027.6.10-r1
+وضعیت مرجع در ۱۴ دسامبر ۲۰۲۶ · V027.6.11-r1
 
 ## برای شروع چت جدید
 
@@ -34,7 +34,7 @@
 
 ۱۳ جفت در گزارش قبلی repair شامل ۲ تماس محتمل و ۱۱ هم‌پوشانی در ۵ جفت پوسته‌اند. تأیید مکانیکی صادر نشده است.
 
-گام بعدی آزمون پذیرش روی دو دستگاه متفاوت است. در Bearbeiten قطعه را پنهان کن، در Weitere Ansichten آن را شفاف کن و به نمای اصلی برگرد. حرکت و بازگردانی و گزارش را بررسی کن.
+آزمون تکمیلی پذیرش روی دو دستگاه متفاوت است. در Bearbeiten قطعه را پنهان کن، در Weitere Ansichten آن را شفاف کن و به نمای اصلی برگرد. حرکت و بازگردانی و گزارش را بررسی کن.
 
 [بازیابی پیش از مرحلهٔ سوم](https://github.com/mbmorawej/lernwelt/tree/059f1e90e1d7c9c13bde894cf0891c6ecafa753c)
 
@@ -47,3 +47,10 @@
 ## V027.6.10-r1 · 2026-12-14
 
 Default drag pans the entire view. Preserve relative positions of all parts. Test mouse and touch before changing this behavior.
+
+
+## V027.6.11-r1 · 2026-12-14
+
+در کارگاه از Bibliothek و سپس Meine Bibliothek فایل GLB را اضافه کن. بررسی خودکار از همان startSmart → run → scan استفاده می‌کند. فایل شخصی و گزارش فقط در IndexedDB همین مرورگر با شناسهٔ حساب تأییدشده نگهداری می‌شوند. پاک شدن داده‌های سایت آن‌ها را حذف می‌کند. سه مدل عمومی CC0 در examples.json ثبت شدند. آزمون کاربر واقعی روی سایت و بررسی تطبیق هندسی و گروه‌بندی عمومی هنوز باز است. تصویب نصب خودکار انجام نشده است.
+
+[Backup before this release](https://github.com/mbmorawej/lernwelt/tree/386574b05615257408a84824807eaa9c14b64bf9) · backup/campus-027-6-10-20261214

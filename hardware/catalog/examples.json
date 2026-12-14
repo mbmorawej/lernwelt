@@ -1,0 +1,35 @@
+[
+  {
+    "id": "itx-exploded",
+    "name": "Mini-ITX · 10 L · Explosionsansicht",
+    "category": "system",
+    "asset": "mini-itx-build-in-the-10-l-case-exploded.glb.gz",
+    "creator": "Innerscene",
+    "license": "CC0-1.0",
+    "source": "https://www.innerscene.com/tools/library/3d-parts/mini-itx-build-in-the-10-l-case-exploded-edc3d640",
+    "status": "unverified",
+    "spec": {}
+  },
+  {
+    "id": "itx-console",
+    "name": "Mini-ITX · 10 L · Gehäuse",
+    "category": "case",
+    "asset": "mini-itx-console-style-case-10-l-with-mesh-panels.glb.gz",
+    "creator": "Innerscene",
+    "license": "CC0-1.0",
+    "source": "https://www.innerscene.com/tools/library/3d-parts/mini-itx-console-style-case-10-l-with-mesh-panels-43e5e58f",
+    "status": "unverified",
+    "spec": {}
+  },
+  {
+    "id": "mini-pc-exploded",
+    "name": "Mini-PC · Explosionsansicht",
+    "category": "system",
+    "asset": "mini-pc-exploded-lid-fan-heatsink-mainboard-so-dimm-m-2-ssd-.glb.gz",
+    "creator": "Innerscene",
+    "license": "CC0-1.0",
+    "source": "https://www.innerscene.com/tools/library/3d-parts/mini-pc-exploded-lid-fan-heatsink-mainboard-so-dimm-m-2-ssd--e091984d",
+    "status": "unverified",
+    "spec": {}
+  }
+]
