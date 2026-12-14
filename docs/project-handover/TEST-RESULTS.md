@@ -119,3 +119,7 @@ Local integrated and live Pages 198/198 PASS. Local Chromium unrelated GLB impor
 
 ## V027.6.2-r1 · 2026-12-13
 212/212 local integrated tests passed. Chromium GLB import/export completed with and without WebGL for unrelated models. A transverse box fixture measured 5 mm separation versus 9 mm maximum sampled overlap. Synthetic 0.8/0.4 mm panel/shield spans recovered. No user GLBs or JSON reports published. [Pages success](https://github.com/mbmorawej/lernwelt/actions/runs/49151063921). Live 212/212 PASS, default ATX. 396 and 1117 triangle pairs on support candidates, no cap. 8 crossings, 1 coplanar, 2 unresolved. All 13 pairs open or unverified, no valid depth. Panel and shield spans 0.80 and 0.40 model mm. Before all profiles blocked, after 6/6, 3/6, 3/6, 0/6 sampled clear respectively. Kollisionen control disabled in test browser, overlay visual check pending.
+
+
+## 2026-12-14 · Browser 027.6.2 checkpoint
+[Recovery snapshot before topology work](https://github.com/mbmorawej/lernwelt/tree/a8f5bc8ece8a7c1048a407a29933b89ab91e4b8f). 212/212. All 13 pairs lacked confirmed closed edges. 6 and 8 mm sampled paths obstructed by the case at audio ports 2, 5 and 7. The 10 mm envelope also intersects the shield at every port. No physical approval.
