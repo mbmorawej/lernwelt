@@ -71,3 +71,7 @@ components-v027-6-4.js inventories static meshes. componentSurvey uses six ortho
 
 ## V027.6.5-r1 · 2026-12-14
 Display clone mesh selection via raycaster and shared dropdown. Inline state scoped to current view, cleared on view change. inlineInspection contains events and current rows. Original visibility samples and assembly audit remain separate.
+
+
+## V027.6.6-r1 · 2026-12-14
+hardware/engine/evidence-v027-6-6.js uses transformed bore endpoints and standoff tips with pose correspondences, planar bounds and zero-extent shell evidence. Positive chord takes priority, then proper crossing. contactEvidence keyed by pose. Mount tolerances in report scope, no names required for classification.
