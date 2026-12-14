@@ -108,3 +108,8 @@ Reuse pan for ordinary dragging. Keep Shift/Alt and expert modes. Added “Nur d
 ## V027.6.11-r1 · 2026-12-14
 
 Added account-scoped local GLB imports and automatic reports, three CC0 examples, two regression tests. Retained original catalog, current homepage and drag behavior.
+
+
+## Hardware Campus · Mobile · 2026-12-14
+
+Fixed squeezed Hardware Campus category controls and clipped navigation. Added system category and mobile regression test.

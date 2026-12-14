@@ -239,3 +239,8 @@ Stable workshop.html. Plain drag pans the model, background drag orbits, click o
 Workshop → Bibliothek → Meine Bibliothek → 3D-Modell hinzufügen. The public catalog now includes three CC0 examples. Never publish personal uploads. See PROJECT-STATE and TEST-RESULTS.
 
 [Backup before this release](https://github.com/mbmorawej/lernwelt/tree/386574b05615257408a84824807eaa9c14b64bf9) · backup/campus-027-6-10-20261214
+
+
+## Hardware Campus · Mobile · 2026-12-14
+
+Mobile Campus fix in index.html. Shared category state, native picker up to 850 CSS pixels, compact tabs on phones. Previous commit d181a5d4637ab0a7985d9dd1f4ffe4f26bf4e3bf.

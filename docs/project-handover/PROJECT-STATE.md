@@ -54,3 +54,8 @@ Default drag pans the entire view. Preserve relative positions of all parts. Tes
 در کارگاه از Bibliothek و سپس Meine Bibliothek فایل GLB را اضافه کن. بررسی خودکار از همان startSmart → run → scan استفاده می‌کند. فایل شخصی و گزارش فقط در IndexedDB همین مرورگر با شناسهٔ حساب تأییدشده نگهداری می‌شوند. پاک شدن داده‌های سایت آن‌ها را حذف می‌کند. سه مدل عمومی CC0 در examples.json ثبت شدند. آزمون کاربر واقعی روی سایت و بررسی تطبیق هندسی و گروه‌بندی عمومی هنوز باز است. تصویب نصب خودکار انجام نشده است.
 
 [Backup before this release](https://github.com/mbmorawej/lernwelt/tree/386574b05615257408a84824807eaa9c14b64bf9) · backup/campus-027-6-10-20261214
+
+
+## Hardware Campus · Mobile · 2026-12-14
+
+در عرض تا ۸۵۰ پیکسل از فهرست کشویی دسته‌ها استفاده کن. هر سه مسیر کتابخانه، مونتاژ و کارگاه روی موبایل در یک ردیف قرار دارند. نسخهٔ موتور تغییری نکرد.
