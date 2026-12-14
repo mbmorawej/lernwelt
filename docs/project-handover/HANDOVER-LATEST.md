@@ -1,5 +1,5 @@
 # LernfachIT — HANDOVER-LATEST
-Updated 2026-12-14. Current V027.6.4-r1. Read the final section for live results and next steps.
+Updated 2026-12-14. Current V027.6.5-r1. Read the final section for live results and next steps.
 Repository: https://github.com/mbmorawej/lernwelt (main); Pages https://mbmorawej.github.io/lernwelt/.
 Read the complete historical baseline [HANDOVER-V027.5.2.md](HANDOVER-V027.5.2.md), then this and [ROADMAP](PROJECT-ROADMAP.md), [ARCHITECTURE](ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md), [OPEN-ISSUES](OPEN-ISSUES.md), [TEST-RESULTS](TEST-RESULTS.md). These public files contain no passwords, PATs, SSH keys, private account information or raw reports. Connector authorization must be checked in each new chat. GitHub connection was previously verified read/write. 
 ## ادامه در چت جدید
@@ -162,3 +162,12 @@ Studio now links to https://mbmorawej.github.io/lernwelt/engineering-workflow-v0
 components-v027-6-4.js inventories static meshes. componentSurvey uses six orthographic depth buffers and up to three broad thin candidates per view. componentLab logs independent display and mounted states, local roles and before/after selected versus remaining surface contacts. No original mutation or training credit.
 Flatness cannot establish removability. Roles default to unknown. Browser-local definitions are unauthenticated. Skipped geometry and static endpoint tests limit coverage. No motion sweep, electrical validation or assembly clearance. Prior shield boundaries and five shell pairs remain unresolved.
 Review UHEE-027.6.4-Pruefbericht.json after Automatische Prüfung starten → Bauteile & Abdeckungen → Zurück → Prüfbericht exportieren. Require explicit approval before further source edits.
+
+
+## V027.6.5-r1 · 2026-12-14
+Direct workflow https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-6-5.html. Studio commit 273d4c6d7010dea044a33ed74a2fd06f68dc5e34. Previous release retained. No cuts.
+Local WebGL Chromium with workstation and monitor as arbitrary geometry fixtures: 230/230 self-tests, click selection, inline events exported, remove and mount static checks complete. 34 visible, transparent changed one material group, hide 33 visible, isolate 1, reset 34. No horizontal overflow in tool strips at 390/770/1150 px. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49264589388
+Display clone mesh selection via raycaster and shared dropdown. Inline state scoped to current view, cleared on view change. inlineInspection contains events and current rows. Original visibility samples and assembly audit remain separate.
+Next review UHEE-027.6.5-Pruefbericht.json after direct clicks, hiding and restoring parts. No further source edits without explicit approval.
+Added inline display actions, focus, isolation, local removal designation and selected static contact checks. Wrapped toolbars. Preserved separate six-view panel and V027.6.4 archive.
+Static meshes only. Local removable designation is a manual simulation, no authenticated approval. No swept motion or electrical verification. Existing repair 11 steel and 2 standoff surface hits remain. No front grille hit. Default shield WebGL scene not interactively retested on Pages.
