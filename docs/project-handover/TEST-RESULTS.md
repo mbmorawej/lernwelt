@@ -139,3 +139,7 @@ Local integrated and live Pages 198/198 PASS. Local Chromium unrelated GLB impor
 
 ## V027.6.4 browser checkpoint
 [Recovery before inline controls](https://github.com/mbmorawej/lernwelt/tree/3eb024e41249fb83a4c0a77d0855b942d3df6a29). 230/230. Shield view sampled mesh-7 and mesh-4. Empty componentLab. Repair hits: 6 + 5 steel and 2 standoff, none on front grille. No cuts.
+
+
+## V027.6.5-r1 · 2026-12-14
+Local WebGL Chromium with workstation and monitor as arbitrary geometry fixtures: 230/230 self-tests, click selection, inline events exported, remove and mount static checks complete. 34 visible, transparent changed one material group, hide 33 visible, isolate 1, reset 34. No horizontal overflow in tool strips at 390/770/1150 px. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49264589388
