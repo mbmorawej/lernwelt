@@ -75,3 +75,7 @@ Next review UHEE-027.6.5-Pruefbericht.json after direct clicks, hiding and resto
 
 ## V027.6.6-r1 · 2026-12-14
 Next review UHEE-027.6.6-Pruefbericht.json after Automatische Prüfung starten → Reparaturvariante – Diagnose → Kollisionen → pair → Prüfbericht exportieren. No further source edits without explicit approval.
+
+
+## V027.6.7-r1 · 2026-12-14
+Review V027.6.7 UI feedback and optional UHEE-027.6.7-Pruefbericht.json. No further source edits without explicit approval.
