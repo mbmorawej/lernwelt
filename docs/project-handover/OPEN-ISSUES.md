@@ -81,3 +81,7 @@ Flatness cannot establish removability. Roles default to unknown. Browser-local 
 
 ## V027.6.5-r1 · 2026-12-14
 Static meshes only. Local removable designation is a manual simulation, no authenticated approval. No swept motion or electrical verification. Existing repair 11 steel and 2 standoff surface hits remain. No front grille hit. Default shield WebGL scene not interactively retested on Pages.
+
+
+## V027.6.6-r1 · 2026-12-14
+Contact is a geometric hypothesis. No verification of threads, installed screws, clearance or physical scale. Samples are not correction distances. No general approval. Open shield boundaries remain.
