@@ -222,3 +222,8 @@ Existing assembly solver still targets supported configurations. Single-device i
 ## V027.6.9-r1 · 2026-12-14
 
 مرحلهٔ سوم انجام شد. مرجع جاری [PROJECT-STATE.md](PROJECT-STATE.md) است. پیش از تغییر بعدی، آزمون‌های موجود را بررسی کن. نسخهٔ جداگانه‌ای از کارگاه نساز.
+
+
+## Campus · 2026-12-14 · CSS
+
+Homepage CSS fix after workshop V027.6.9-r1. Keep the scene behind the portals and the admin card aligned. Workshop version unchanged.

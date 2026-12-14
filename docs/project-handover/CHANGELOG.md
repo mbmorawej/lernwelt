@@ -93,3 +93,8 @@ Campus links now target workshop.html. The lab return links use index.html. V027
 ## V027.6.9-r1 · 2026-12-14
 
 Unified active catalog access, preview asset eligibility and workshop component sessions. Added legacy draft regression test. Stable workshop URL retained.
+
+
+## Campus · 2026-12-14 · CSS
+
+index.html only: isolate background shading behind content, align admin portal, scale hero with available height and stack cards on narrow screens.

@@ -173,3 +173,8 @@ To repeat: from repo root serve with python -m http.server 8137 --bind 127.0.0.1
 ## V027.6.9-r1 · 2026-12-14
 
 Local Chromium with local dependencies. tests/catalog-project.cjs: synthetic legacy CPU/RAM draft unchanged on open, case and PSU survive save/reload; legacy IDs, duplicate rejection and ambiguous GPU checks passed. tests/workshop-drag.cjs: case, board and synthetic transformed pose, mouse, emulated touch, restore, camera, JSON export, 236 checks passed, approval=false. Shared selection and hidden-to-transparent round trip passed. No production browser test.
+
+
+## Campus · 2026-12-14 · CSS
+
+Local Chromium static layout with scripts disabled, reduced motion and all six portals visible. Widths 320, 390, 768, 1024, 1200 (648 high), 1366 and 1920. No horizontal overflow or clipped card content. No live account test.
