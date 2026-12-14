@@ -135,3 +135,7 @@ Local integrated and live Pages 198/198 PASS. Local Chromium unrelated GLB impor
 
 ## V027.6.4-r1 · 2026-12-14
 230/230 local tests passed. Chromium without WebGL imported the monitor and workstation, exported both sessions with remove/mount/open/close. Pages https://github.com/mbmorawej/lernwelt/actions/runs/49259111224 succeeded. Live default automatic report ready, 54/54 case meshes included. At 500² +Z hiding Front_bezel_and_mesh_2 exposed fan blades 1/2/3 from zero to 5844/5852/5853 pixels. Hiding frame _1 alone raised Top_IO_ports_1 from 24 to 312 and _3 from 0 to 72. At +Y hiding _3 raised top fan rails 66 to 11772.
+
+
+## V027.6.4 browser checkpoint
+[Recovery before inline controls](https://github.com/mbmorawej/lernwelt/tree/3eb024e41249fb83a4c0a77d0855b942d3df6a29). 230/230. Shield view sampled mesh-7 and mesh-4. Empty componentLab. Repair hits: 6 + 5 steel and 2 standoff, none on front grille. No cuts.
