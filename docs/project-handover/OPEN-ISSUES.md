@@ -73,3 +73,7 @@ Review UHEE-027.6.2-Pruefbericht.json after Automatische Prüfung starten → Pr
 
 ## V027.6.3-r1 · 2026-12-14
 One nonmanifold case edge remains. Correlate duplicate shell-pair samples before reporting independent overlaps. Next review UHEE-027.6.3-Pruefbericht.json from Automatische Prüfung starten → Prüfbericht exportieren. Check boundary evidence and individual shell pairs before any geometry fixes. No approval for physical assembly. No further source changes without explicit approval.
+
+
+## V027.6.4-r1 · 2026-12-14
+Flatness cannot establish removability. Roles default to unknown. Browser-local definitions are unauthenticated. Skipped geometry and static endpoint tests limit coverage. No motion sweep, electrical validation or assembly clearance. Prior shield boundaries and five shell pairs remain unresolved.
