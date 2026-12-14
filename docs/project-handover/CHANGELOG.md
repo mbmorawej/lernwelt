@@ -61,3 +61,7 @@ Added signed seating recommendations, strict crossing counts, and before/after a
 
 ## V027.6.2-r1 · 2026-12-13
 Added axial overlap sampling, closed-edge screening, contact coverage, 3D measurement colors and rear port gauges. Previous version archived.
+
+
+## V027.6.3-r1 · 2026-12-14
+Added temporary cross-mesh reconstruction, orientation correction, per-shell sampling and rear opening simulation.
