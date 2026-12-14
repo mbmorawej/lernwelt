@@ -85,3 +85,7 @@ Static meshes only. Local removable designation is a manual simulation, no authe
 
 ## V027.6.6-r1 · 2026-12-14
 Contact is a geometric hypothesis. No verification of threads, installed screws, clearance or physical scale. Samples are not correction distances. No general approval. Open shield boundaries remain.
+
+
+## V027.6.7-r1 · 2026-12-14
+Existing assembly solver still targets supported configurations. Single-device inspection accepts supported static GLBs. Imported labels may remain in original languages. Manual removal is a simulation. No mechanical approval or cuts.
