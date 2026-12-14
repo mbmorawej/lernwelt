@@ -75,3 +75,7 @@ Display clone mesh selection via raycaster and shared dropdown. Inline state sco
 
 ## V027.6.6-r1 · 2026-12-14
 hardware/engine/evidence-v027-6-6.js uses transformed bore endpoints and standoff tips with pose correspondences, planar bounds and zero-extent shell evidence. Positive chord takes priority, then proper crossing. contactEvidence keyed by pose. Mount tolerances in report scope, no names required for classification.
+
+
+## V027.6.7-r1 · 2026-12-14
+Simple mode uses the active inventory, current mesh state and pose evidence. Drawer, context actions and five bottom controls use shared operations. Camera frame uses bounding box projections and viewport aspect. Expert tools remain. قابلیت‌های جدید باید بین انواع دستگاه‌ها مشترک باشند. رفتار را با قابلیت‌ها، هندسه، ابعاد، ساختار و داده‌های معتبر تعیین کنید. وابستگی به نام دستگاه، نام فایل، شمارهٔ مش یا یک مدل خاص مجاز نیست. ابهام را «نیازمند بررسی» نشان دهید. کنترل دستی ویژگی‌های نامشخص باید از تشخیص خودکار تفکیک شود. مدل‌های اصلی، نسخه‌های پیشین و دسترسی به ابزار تخصصی حفظ شوند. در آزمون از مدل‌های متفاوت استفاده کنید. قواعد اختصاصی قدیمی به قابلیت‌های تازه تعمیم داده نشوند.
