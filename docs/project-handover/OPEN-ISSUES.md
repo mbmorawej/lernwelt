@@ -77,3 +77,7 @@ One nonmanifold case edge remains. Correlate duplicate shell-pair samples before
 
 ## V027.6.4-r1 · 2026-12-14
 Flatness cannot establish removability. Roles default to unknown. Browser-local definitions are unauthenticated. Skipped geometry and static endpoint tests limit coverage. No motion sweep, electrical validation or assembly clearance. Prior shield boundaries and five shell pairs remain unresolved.
+
+
+## V027.6.5-r1 · 2026-12-14
+Static meshes only. Local removable designation is a manual simulation, no authenticated approval. No swept motion or electrical verification. Existing repair 11 steel and 2 standoff surface hits remain. No front grille hit. Default shield WebGL scene not interactively retested on Pages.
