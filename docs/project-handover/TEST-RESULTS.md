@@ -143,3 +143,7 @@ Local integrated and live Pages 198/198 PASS. Local Chromium unrelated GLB impor
 
 ## V027.6.5-r1 · 2026-12-14
 Local WebGL Chromium with workstation and monitor as arbitrary geometry fixtures: 230/230 self-tests, click selection, inline events exported, remove and mount static checks complete. 34 visible, transparent changed one material group, hide 33 visible, isolate 1, reset 34. No horizontal overflow in tool strips at 390/770/1150 px. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49264589388
+
+
+## Browser 027.6.5 checkpoint
+[Recovery before contact classification](https://github.com/mbmorawej/lernwelt/tree/a2f13a72ea9ac60526e64e9008e0dd8646657e49). 230/230. Inline display hidden, mounted, 18 events. Repair 13 surface pairs. No cuts.
