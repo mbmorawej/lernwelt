@@ -59,3 +59,7 @@ Contact evidence in universal.assemblyEngine.contact. Geometric heuristic uses p
 
 ## V027.6.2-r1 · 2026-12-13
 collisionAudits.*.hits[].overlap and shieldEvidence.collisionAfter.hits[].overlap report oriented welded edge checks, 27 axial ray samples per eligible pair, longest common chord with world segment, and separationDepthMm only for verified axis-aligned box pairs. Surface-intersection prefilter excludes isolated containment. No general solid penetration measure. Contact BVH cap 20000, other pairs 1024, limited stored segments. ATX adapter shieldEvidence.clearance before/after compares assumed Ø3.5, 6, 8, 10 mm rear profiles (73 rays each, ±2 model mm). Panel and shield spans use two distinct ray hits and may include air. Expert Kollisionen uses red for crossings or overlap, amber for support candidates, purple for remaining evidence, cyan for sampled chord.
+
+
+## V027.6.3-r1 · 2026-12-14
+collisionAudits.*.topology and shieldEvidence.collisionAfter.topology. Exact world-coordinate shared edges within each side, adjacency parity, signed volume orientation, boundary and non-manifold counts. Closed orientable components rebuilt as temporary geometry for bounded BVH resampling. No gap filling, permanent edits or self-intersection proof. Results index original surface pairs. A shell chord may occur away from the contact. No general separation depth. shieldEvidence.openingStudy models virtual steel exclusions of radius 4.1 model mm around ports blocked by the case at 8 mm. Shield retained and tested separately. ATX-specific adapter only.
