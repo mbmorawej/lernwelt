@@ -59,6 +59,14 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
    if(await p.locator('#sheet67').isVisible())await p.locator('#sheet67 .line67 button').first().click();
    console.log('PASS shared selection and visibility');
   }
+  await drag(key==='board');
+  const pan=await read();
+  assert.deepEqual(pan.rows,before.rows);assert(!pan.moved);
+  assert.notDeepEqual(pan.cam,before.cam);assert.equal(pan.last.type,'pan');assert(pan.last.pass);
+  console.log('PASS pan',key);
+  await p.click('#fit');
+  await stage.click();
+  await p.locator('#sheet67').getByText('Nur dieses Teil bewegen',{exact:true}).click();
   await drag(key==='board');const after=await read();
   const changed=after.rows.filter((row,i)=>JSON.stringify(row)!==JSON.stringify(before.rows[i]));
   console.log(key,clicked,changed.map(r=>r[0]),after.last);

@@ -98,3 +98,8 @@ Unified active catalog access, preview asset eligibility and workshop component 
 ## Campus · 2026-12-14 · CSS
 
 index.html only: isolate background shading behind content, align admin portal, scale hero with available height and stack cards on narrow screens.
+
+
+## V027.6.10-r1 · 2026-12-14
+
+Reuse pan for ordinary dragging. Keep Shift/Alt and expert modes. Added “Nur dieses Teil bewegen” for one explicit drag.

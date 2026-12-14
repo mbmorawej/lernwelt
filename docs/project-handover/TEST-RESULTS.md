@@ -178,3 +178,8 @@ Local Chromium with local dependencies. tests/catalog-project.cjs: synthetic leg
 ## Campus · 2026-12-14 · CSS
 
 Local Chromium static layout with scripts disabled, reduced motion and all six portals visible. Widths 320, 390, 768, 1024, 1200 (648 high), 1366 and 1920. No horizontal overflow or clipped card content. No live account test.
+
+
+## V027.6.10-r1 · 2026-12-14
+
+Local Chromium, tests/workshop-drag.cjs: mouse and emulated touch pan changed camera with all mesh matrices unchanged across two GLB fixtures and a transformed assembly. Explicit one-part drag, restore, shared visibility, background orbit and 236 self-tests passed. No physical touch or live page test.

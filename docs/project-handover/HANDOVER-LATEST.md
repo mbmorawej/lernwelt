@@ -2,7 +2,7 @@
 
 > مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
 
-Updated 2026-12-14. Current V027.6.9-r1. Start with PROJECT-STATE.md.
+Updated 2026-12-14. Current V027.6.10-r1. Start with PROJECT-STATE.md.
 Repository: https://github.com/mbmorawej/lernwelt (main); Pages https://mbmorawej.github.io/lernwelt/.
 Read the complete historical baseline [HANDOVER-V027.5.2.md](HANDOVER-V027.5.2.md), then this and [ROADMAP](PROJECT-ROADMAP.md), [ARCHITECTURE](ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md), [OPEN-ISSUES](OPEN-ISSUES.md), [TEST-RESULTS](TEST-RESULTS.md). These public files contain no passwords, PATs, SSH keys, private account information or raw reports. Connector authorization must be checked in each new chat. GitHub connection was previously verified read/write. 
 ## نقطهٔ شروع چت جدید و قاعدهٔ ثبت در GitHub
@@ -227,3 +227,8 @@ Existing assembly solver still targets supported configurations. Single-device i
 ## Campus · 2026-12-14 · CSS
 
 Homepage CSS fix after workshop V027.6.9-r1. Keep the scene behind the portals and the admin card aligned. Workshop version unchanged.
+
+
+## V027.6.10-r1 · 2026-12-14
+
+Stable workshop.html. Plain drag pans the model, background drag orbits, click opens edit. Explicit single-part drag is one-shot in simple mode. No asset migration.
