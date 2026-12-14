@@ -73,3 +73,7 @@ Studio now links to https://mbmorawej.github.io/lernwelt/engineering-workflow-v0
 
 ## V027.6.5-r1 · 2026-12-14
 Added inline display actions, focus, isolation, local removal designation and selected static contact checks. Wrapped toolbars. Preserved separate six-view panel and V027.6.4 archive.
+
+
+## V027.6.6-r1 · 2026-12-14
+Normal mode exposes contact overlays, per-pair camera targeting, evidence and suggested checks. Sidebar includes variant-specific findings. Disabled original overlay during display movement or simulated removal.
