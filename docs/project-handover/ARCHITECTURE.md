@@ -67,3 +67,7 @@ collisionAudits.*.topology and shieldEvidence.collisionAfter.topology. Exact wor
 
 ## V027.6.4-r1 · 2026-12-14
 components-v027-6-4.js inventories static meshes. componentSurvey uses six orthographic depth buffers and up to three broad thin candidates per view. componentLab logs independent display and mounted states, local roles and before/after selected versus remaining surface contacts. No original mutation or training credit.
+
+
+## V027.6.5-r1 · 2026-12-14
+Display clone mesh selection via raycaster and shared dropdown. Inline state scoped to current view, cleared on view change. inlineInspection contains events and current rows. Original visibility samples and assembly audit remain separate.
