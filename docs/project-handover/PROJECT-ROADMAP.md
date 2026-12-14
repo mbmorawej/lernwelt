@@ -67,3 +67,7 @@ Next review UHEE-027.6.3-Pruefbericht.json from Automatische Prüfung starten �
 
 ## V027.6.4-r1 · 2026-12-14
 Review UHEE-027.6.4-Pruefbericht.json after Automatische Prüfung starten → Bauteile & Abdeckungen → Zurück → Prüfbericht exportieren. Require explicit approval before further source edits.
+
+
+## V027.6.5-r1 · 2026-12-14
+Next review UHEE-027.6.5-Pruefbericht.json after direct clicks, hiding and restoring parts. No further source edits without explicit approval.
