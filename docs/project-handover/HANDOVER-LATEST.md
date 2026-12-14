@@ -2,6 +2,14 @@
 Updated 2026-12-14. Current V027.6.7-r1. Read the final section for live results and next steps.
 Repository: https://github.com/mbmorawej/lernwelt (main); Pages https://mbmorawej.github.io/lernwelt/.
 Read the complete historical baseline [HANDOVER-V027.5.2.md](HANDOVER-V027.5.2.md), then this and [ROADMAP](PROJECT-ROADMAP.md), [ARCHITECTURE](ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md), [OPEN-ISSUES](OPEN-ISSUES.md), [TEST-RESULTS](TEST-RESULTS.md). These public files contain no passwords, PATs, SSH keys, private account information or raw reports. Connector authorization must be checked in each new chat. GitHub connection was previously verified read/write. 
+## نقطهٔ شروع چت جدید و قاعدهٔ ثبت در GitHub
+
+این سند را از آخرین commit شاخهٔ main بخوان. تاریخچهٔ قدیمی در پایین سند حفظ شده است. وضعیت فعلی را از آخرین بخش نسخه، اسناد پیوندشده و کد همان commit بررسی کن. اگر تغییرات جدیدتری در main وجود دارد، ابتدا تفاوت‌ها را بررسی کن و به نسخهٔ قدیمی برنگرد.
+
+طبق درخواست کاربر، در هر مرحلهٔ مجاز، تمام تغییرات پروژه شامل کد، منابع قابل انتشار، آزمون‌های قابل تکرار، تصمیم‌ها، محدودیت‌ها، نتیجهٔ بررسی‌ها و قدم بعدی را در GitHub ثبت کن. قبل از اعلام پایان، فایل‌های ثبت‌شده را بازخوانی کن و شناسهٔ commit و وضعیت واقعی انتشار را گزارش بده. برای کار نیمه‌تمام، آخرین مرحلهٔ موفق، فایل‌های تغییرکرده و کار باقیمانده را صریح بنویس. اگر ثبت یا تأیید ممکن نبود، موارد ذخیره‌نشده را نام ببر. برای ادامه به حافظهٔ چت یا پوشهٔ موقت تکیه نکن. این قاعده به‌تنهایی مجوز تغییر عملکرد محصول نیست.
+
+اطلاعات محرمانه، متن خصوصی گفتگو و گزارش‌های خام کاربر را در مخزن عمومی منتشر نکن. در عوض شواهد فنی لازم را بدون اطلاعات شخصی ثبت کن. تنظیمات محلی مرورگر، انتخاب‌های موقت و فایل‌های واردشده در زمان اجرا خودبه‌خود در GitHub ذخیره نمی‌شوند.
+
 ## قواعد دائمی توسعه و ارتباط
 توضیح‌ها و گزارش‌های گفتگو همیشه فارسی باشند. رابط کاربری آلمانی ساده و اصطلاحات فنی در صورت نیاز به زبان اصلی بمانند.
 قابلیت‌های جدید باید بین انواع دستگاه‌ها مشترک باشند. رفتار را با قابلیت‌ها، هندسه، ابعاد، ساختار و داده‌های معتبر تعیین کنید. وابستگی به نام دستگاه، نام فایل، شمارهٔ مش یا یک مدل خاص مجاز نیست. ابهام را «نیازمند بررسی» نشان دهید. کنترل دستی ویژگی‌های نامشخص باید از تشخیص خودکار تفکیک شود. مدل‌های اصلی، نسخه‌های پیشین و دسترسی به ابزار تخصصی حفظ شوند. در آزمون از مدل‌های متفاوت استفاده کنید. قواعد اختصاصی قدیمی به قابلیت‌های تازه تعمیم داده نشوند.
@@ -193,3 +201,12 @@ Simple mode uses the active inventory, current mesh state and pose evidence. Dra
 Review V027.6.7 UI feedback and optional UHEE-027.6.7-Pruefbericht.json. No further source edits without explicit approval.
 Simplified German 3D workspace, floating actions, contact navigation, responsive framing, no model changes.
 Existing assembly solver still targets supported configurations. Single-device inspection accepts supported static GLBs. Imported labels may remain in original languages. Manual removal is a simulation. No mechanical approval or cuts.
+
+
+## نقطهٔ بازیابی ۲۰۲۶-۱۲-۱۴ · V027.6.7-r1
+
+- [درخت کامل کد و مستندات پیش از ثبت این یادداشت](https://github.com/mbmorawej/lernwelt/tree/55e48aa126f56b22f5c3386051e40eceeac9e958) در commit `55e48aa126f56b22f5c3386051e40eceeac9e958` قرار دارد. [انتشار موفق همان نسخه](https://github.com/mbmorawej/lernwelt/actions/runs/49269602098). برای بازسازی از کل درخت استفاده کن، زیرا صفحه به ماژول‌های نسخه‌های قبلی وابسته است.
+- [صفحهٔ اصلی](https://mbmorawej.github.io/lernwelt/) و [کارگاه سه‌بعدی](https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-6-7.html). ورودی کارگاه در `engineering-studio-v027-4-1.html` است. هر ۲۶ مسیر مستقیم JS و JSON زیر hardware در این commit موجودند. دو مدل `desktop-monitor-24-inch.glb` و `tower-workstation-pc.glb` در ریشه با فایل‌های ارسالی یکسان‌اند.
+- بررسی مجدد پیشنهادی در مرورگر: Einzelteil → انتخاب یا بارگذاری مدل → Prüfung starten → کلیک روی قطعه → Ausblenden → Bearbeiten → Anzeigen → Bericht. این مراحل را روی هر دو مدل تکرار کن. در Montage با مدل‌های پیش‌فرض، Probleme و Weiter را آزمایش کن. گزارش مورد انتظار `UHEE-027.6.7-Pruefbericht.json` است. بخش‌های selfTests، inlineInspection، contactEvidence و approval را بررسی کن.
+- آخرین آزمون محلی ۲۳۶ از ۲۳۶ موفق بود. تعامل مستقیم نسخهٔ منتشرشده هنوز دوباره آزمایش نشده است. آخرین گزارش کاربر مربوط به ۰۲۷.۶.۶ بود. در حالت repair دو تماس محتمل و یازده جفت دارای هم‌پوشانی در پنج جفت پوسته یافت شد. تأیید مکانیکی صادر نشده است. هیچ برشی انجام نشده است.
+- قدم بعدی بررسی تجربهٔ کاربر در رابط ساده و گزارش تازه در صورت وجود است. بررسی مدل تکی و حل سازگاری مونتاژ دامنه‌های متفاوت دارند. پشتیبانی از مونتاژ همهٔ دستگاه‌ها کامل نیست. پیش از تغییر کد، درخواست صریح کاربر را بررسی کن.
