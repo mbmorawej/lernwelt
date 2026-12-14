@@ -1,7 +1,11 @@
 # LernfachIT — HANDOVER-LATEST
-Updated 2026-12-14. Current V027.6.6-r1. Read the final section for live results and next steps.
+Updated 2026-12-14. Current V027.6.7-r1. Read the final section for live results and next steps.
 Repository: https://github.com/mbmorawej/lernwelt (main); Pages https://mbmorawej.github.io/lernwelt/.
 Read the complete historical baseline [HANDOVER-V027.5.2.md](HANDOVER-V027.5.2.md), then this and [ROADMAP](PROJECT-ROADMAP.md), [ARCHITECTURE](ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md), [OPEN-ISSUES](OPEN-ISSUES.md), [TEST-RESULTS](TEST-RESULTS.md). These public files contain no passwords, PATs, SSH keys, private account information or raw reports. Connector authorization must be checked in each new chat. GitHub connection was previously verified read/write. 
+## قواعد دائمی توسعه و ارتباط
+توضیح‌ها و گزارش‌های گفتگو همیشه فارسی باشند. رابط کاربری آلمانی ساده و اصطلاحات فنی در صورت نیاز به زبان اصلی بمانند.
+قابلیت‌های جدید باید بین انواع دستگاه‌ها مشترک باشند. رفتار را با قابلیت‌ها، هندسه، ابعاد، ساختار و داده‌های معتبر تعیین کنید. وابستگی به نام دستگاه، نام فایل، شمارهٔ مش یا یک مدل خاص مجاز نیست. ابهام را «نیازمند بررسی» نشان دهید. کنترل دستی ویژگی‌های نامشخص باید از تشخیص خودکار تفکیک شود. مدل‌های اصلی، نسخه‌های پیشین و دسترسی به ابزار تخصصی حفظ شوند. در آزمون از مدل‌های متفاوت استفاده کنید. قواعد اختصاصی قدیمی به قابلیت‌های تازه تعمیم داده نشوند.
+
 ## ادامه در چت جدید
 نام محصول LernfachIT است؛ نام مخزن قدیمی حفظ شود. ابتدا GitHub main، آخرین مستندات، SHA فایل‌ها و Actions را بررسی کن. پس از هر نسخه و گزارش کاربر، این اسناد را به‌روز کن؛ هر حدود ۲۰ تا ۳۰ پیام کاری نیز نقطه بازیابی احتیاطی بساز. این عدد محدودیت رسمی ChatGPT نیست. قبل از تغییر عمده پشتیبان؛ حداکثر دو پشتیبان فعال، آرشیو تاریخی را بدون اجازه حذف نکن. فقط با «برو بریم» یا دستور اجرای صریح کاربر تغییر مخزن مجاز است؛ گزارش تست به تنهایی اجازه تغییر نیست. بعد از هر نسخه لینک مستقیم، وضعیت واقعی Pages، تست‌های اجراشده و نشده، راهنمای کوتاه دقیق و نام JSON بده. پاسخ فارسی، UI و واژگان فنی آلمانی. وعده کار پس‌زمینه نده. منوی مراحل فعلی و قابلیت‌های قبلی را حفظ کن.
 ## Known good checkpoint
@@ -180,3 +184,12 @@ hardware/engine/evidence-v027-6-6.js uses transformed bore endpoints and standof
 Next review UHEE-027.6.6-Pruefbericht.json after Automatische Prüfung starten → Reparaturvariante – Diagnose → Kollisionen → pair → Prüfbericht exportieren. No further source edits without explicit approval.
 Normal mode exposes contact overlays, per-pair camera targeting, evidence and suggested checks. Sidebar includes variant-specific findings. Disabled original overlay during display movement or simulated removal.
 Contact is a geometric hypothesis. No verification of threads, installed screws, clearance or physical scale. Samples are not correction distances. No general approval. Open shield boundaries remain.
+
+
+## V027.6.7-r1 · 2026-12-14
+Direct https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-6-7.html. Studio 47dd99a9d4d0c5b57f8d2ebae44a6f0ba1319323. Archive V027.6.6 retained.
+Chromium local tests with monitor and workstation GLBs as unrelated geometry fixtures: 236/236 self-tests, selection, hide, show, JSON download. After responsive framing fix verified 390px viewport, drawer and selection. Replayed 13 repair pairs for next/previous UI (11 possible overlaps, 2 plausible contacts), checked camera target change. WebGL disabled: single monitor fallback opened 6 parts, expert toggle worked. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49269393967. Live default interaction not retested.
+Simple mode uses the active inventory, current mesh state and pose evidence. Drawer, context actions and five bottom controls use shared operations. Camera frame uses bounding box projections and viewport aspect. Expert tools remain. قابلیت‌های جدید باید بین انواع دستگاه‌ها مشترک باشند. رفتار را با قابلیت‌ها، هندسه، ابعاد، ساختار و داده‌های معتبر تعیین کنید. وابستگی به نام دستگاه، نام فایل، شمارهٔ مش یا یک مدل خاص مجاز نیست. ابهام را «نیازمند بررسی» نشان دهید. کنترل دستی ویژگی‌های نامشخص باید از تشخیص خودکار تفکیک شود. مدل‌های اصلی، نسخه‌های پیشین و دسترسی به ابزار تخصصی حفظ شوند. در آزمون از مدل‌های متفاوت استفاده کنید. قواعد اختصاصی قدیمی به قابلیت‌های تازه تعمیم داده نشوند.
+Review V027.6.7 UI feedback and optional UHEE-027.6.7-Pruefbericht.json. No further source edits without explicit approval.
+Simplified German 3D workspace, floating actions, contact navigation, responsive framing, no model changes.
+Existing assembly solver still targets supported configurations. Single-device inspection accepts supported static GLBs. Imported labels may remain in original languages. Manual removal is a simulation. No mechanical approval or cuts.
