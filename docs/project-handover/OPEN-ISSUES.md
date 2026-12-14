@@ -69,3 +69,7 @@ Side inference depends on mesh partitioning. Surface intersections and open port
 
 ## V027.6.2-r1 · 2026-12-13
 Review UHEE-027.6.2-Pruefbericht.json after Automatische Prüfung starten → Prüfbericht exportieren. Check open mesh topology, per-port byCase/byShield, truncation and contacts. Avoid assuming dimensions of actual plugs, watertight solids, confirmed fit or automatic repair. Further source changes need user authorization.
+
+
+## V027.6.3-r1 · 2026-12-14
+One nonmanifold case edge remains. Correlate duplicate shell-pair samples before reporting independent overlaps. Next review UHEE-027.6.3-Pruefbericht.json from Automatische Prüfung starten → Prüfbericht exportieren. Check boundary evidence and individual shell pairs before any geometry fixes. No approval for physical assembly. No further source changes without explicit approval.
