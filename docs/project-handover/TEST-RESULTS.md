@@ -147,3 +147,7 @@ Local WebGL Chromium with workstation and monitor as arbitrary geometry fixtures
 
 ## Browser 027.6.5 checkpoint
 [Recovery before contact classification](https://github.com/mbmorawej/lernwelt/tree/a2f13a72ea9ac60526e64e9008e0dd8646657e49). 230/230. Inline display hidden, mounted, 18 events. Repair 13 surface pairs. No cuts.
+
+
+## V027.6.6-r1 · 2026-12-14
+Local Chromium WebGL with imported geometry and replay of user 027.6.5 audit: 236/236, numbered focus events, overlay objects, camera targets and JSON verified. Repair 9 matching sites, 2 plausible bearing pairs and 11 positive mesh pairs (5 unique shell pairs). Shield: 2 plausible, 7 positive, 1 crossing, 3 unresolved. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49266754619. Live default interaction not retested.
