@@ -96,3 +96,8 @@ Existing assembly solver still targets supported configurations. Single-device i
 
 ## V027.6.8-r1 · 2026-12-14
 No full mounting validation, cross-session pose storage or new catalog migration. A mesh with independent mesh descendants is not directly draggable to avoid moving children. No new behavior in the six-view software renderer. Existing education and authentication flows were preserved but not exhaustively replayed.
+
+
+## V027.6.9-r1 · 2026-12-14
+
+Shared visibility and selection are session-only. No automatic migration of private storage. Real hardware fit, physical touch devices and production thumbnails still need verification.

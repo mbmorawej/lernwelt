@@ -2,7 +2,7 @@
 
 > مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
 
-Updated 2026-12-14. Current V027.6.8-r1. Start with PROJECT-STATE.md.
+Updated 2026-12-14. Current V027.6.9-r1. Start with PROJECT-STATE.md.
 Repository: https://github.com/mbmorawej/lernwelt (main); Pages https://mbmorawej.github.io/lernwelt/.
 Read the complete historical baseline [HANDOVER-V027.5.2.md](HANDOVER-V027.5.2.md), then this and [ROADMAP](PROJECT-ROADMAP.md), [ARCHITECTURE](ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md), [OPEN-ISSUES](OPEN-ISSUES.md), [TEST-RESULTS](TEST-RESULTS.md). These public files contain no passwords, PATs, SSH keys, private account information or raw reports. Connector authorization must be checked in each new chat. GitHub connection was previously verified read/write. 
 ## نقطهٔ شروع چت جدید و قاعدهٔ ثبت در GitHub
@@ -217,3 +217,8 @@ Existing assembly solver still targets supported configurations. Single-device i
 
 ## V027.6.8-r1 · 2026-12-14
 برای ادامه از سند وضعیت مرجع آغاز کن. ورودی‌های جدید، قابلیت‌های حفظ‌شده، نقطهٔ بازگشت و گام بعد در آن ثبت شده‌اند. تغییرات مرحلهٔ ۳ مجاز نشده‌اند.
+
+
+## V027.6.9-r1 · 2026-12-14
+
+مرحلهٔ سوم انجام شد. مرجع جاری [PROJECT-STATE.md](PROJECT-STATE.md) است. پیش از تغییر بعدی، آزمون‌های موجود را بررسی کن. نسخهٔ جداگانه‌ای از کارگاه نساز.

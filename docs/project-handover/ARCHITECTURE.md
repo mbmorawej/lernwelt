@@ -86,3 +86,8 @@ Simple mode uses the active inventory, current mesh state and pose evidence. Dra
 
 ## V027.6.8-r1 · 2026-12-14
 The active WebGL workshop uses one ray hit for pointer selection and manipulation. A camera-facing drag plane passes through the picked point. World deltas are converted to parent-local coordinates. Only display clones move. View-specific local transforms are kept by mesh path for this analysis, cleared on model reset or new analysis. Moving disables original contact overlays. The fallback stays separate.
+
+
+## V027.6.9-r1 · 2026-12-14
+
+Active readers use hardware/catalog/catalog.js with components-v027-4-1.json. Keep legacy IDs and historical snapshots. hardware/engine/component-session.js shares per-pose state across the workshop and six-view dialog, delegating operations to components-v027-6-4.js. Visual offsets do not change source geometry.

@@ -86,3 +86,8 @@ Review V027.6.7 UI feedback and optional UHEE-027.6.7-Pruefbericht.json. No furt
 
 ## V027.6.8-r1 · 2026-12-14
 Stabilization and direct movement completed. Next: user acceptance per PROJECT-STATE. Preserve educational projects. Stage 3 awaits explicit confirmation.
+
+
+## V027.6.9-r1 · 2026-12-14
+
+Phase 3 implemented for active catalog consumers and workshop views. Next: user acceptance on two distinct devices. Keep training and engineering workflows distinct.

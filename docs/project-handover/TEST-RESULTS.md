@@ -168,3 +168,8 @@ Chromium local tests with monitor and workstation GLBs as unrelated geometry fix
 Baseline b8fca10bfe12ee35a05c6e754575bf9cebd6e8f9. Local Chromium with WebGL and locally resolved Three.js modules: 236/236 self-tests, UHEE-027.6.8-Pruefbericht.json, approval false. Mouse on workstation, emulated touch on monitor, plus synthetic assembly with rotated nonuniform parent using those test fixtures. Each drag changed exactly one selected mesh world matrix, kept the camera fixed and passed the engineering snapshot check. Round-trip view switching preserved coordinates. Ctrl+Z, undo button and reset each restored original matrices. Background drag changed camera only. Campus links and both lab return targets checked statically. No physical compatibility test between fixtures. Live default interaction not retested.
 
 To repeat: from repo root serve with python -m http.server 8137 --bind 127.0.0.1 and run node tests/workshop-drag.cjs with Playwright, Chromium and CDN access. The test injects observation hooks and a synthetic pose only in the local browser response.
+
+
+## V027.6.9-r1 · 2026-12-14
+
+Local Chromium with local dependencies. tests/catalog-project.cjs: synthetic legacy CPU/RAM draft unchanged on open, case and PSU survive save/reload; legacy IDs, duplicate rejection and ambiguous GPU checks passed. tests/workshop-drag.cjs: case, board and synthetic transformed pose, mouse, emulated touch, restore, camera, JSON export, 236 checks passed, approval=false. Shared selection and hidden-to-transparent round trip passed. No production browser test.

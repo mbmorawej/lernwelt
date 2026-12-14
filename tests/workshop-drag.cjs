@@ -11,14 +11,14 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  // Instrument the local test response only. No test hooks in the deployed document.
  await p.route(url.href,async route=>{
   const response=await route.fetch();
-  const body=(await response.text()).replace('initState();render();try{const r=await fetch(',`
+  const body=(await response.text()).replace('initState();render();try{parts=(await loadCatalog()).parts;',`
   window.inspectScene=()=>({view:inlineModel.key,selected:partSelect.value,cam:camera.position.toArray(),axes:camera.matrixWorld.toArray(),moved:displayMoved,
     centers:inlineModel.rows.map(a=>a.o.getWorldPosition(new T.Vector3()).toArray()),rows:inlineModel.rows.map(a=>[a.id,...a.o.matrixWorld.toArray()]),last:manipChecks.at(-1)});
   window.testPose=()=>{poseMap.alternative={rotation:[[0,-1,0],[1,0,0],[0,0,1]],translationMm:[40,30,10]};showView('alternative')};
-  initState();render();try{const r=await fetch(`);
+  initState();render();try{parts=(await loadCatalog()).parts;`);
   // A rotated and non-uniformly scaled parent must still follow screen-space drag.
-  const scene=body.replace("inlineModel=inventory(T,visibilityRootForView())",
-    "if(k==='alternative'){visible.rotation.y=.28;visible.scale.set(1.05,.91,1.08);visible.updateMatrixWorld(true)}inlineModel=inventory(T,visibilityRootForView())");
+  const scene=body.replace("inlineModel=stateStore.attach(k,visibilityRootForView(),definitionHash(k)).m",
+    "if(k==='alternative'){visible.rotation.y=.28;visible.scale.set(1.05,.91,1.08);visible.updateMatrixWorld(true)}inlineModel=stateStore.attach(k,visibilityRootForView(),definitionHash(k)).m");
   await route.fulfill({response,body:scene})
  });
  await p.goto(url.href);await p.click('#expertToggle');
@@ -40,6 +40,25 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   const before=await read();
   await stage.click();let clicked=(await read()).selected;assert(clicked,'no pick: '+key);
   await p.locator('#sheet67 .line67 button').first().click();
+  if(key==='case'){
+   const edit=async name=>{
+    const sheet=p.locator('#sheet67');
+    if(!await sheet.isVisible())await p.click('[data-tab=edit]');
+    await sheet.getByText(name,{exact:true}).click({timeout:8000});
+   };
+   await edit('Ausblenden');await edit('Weitere Ansichten');
+   const dlg=p.locator('dialog[open]');
+   await dlg.waitFor({timeout:8000});
+   assert.equal(await dlg.locator('#src').inputValue(),key);
+   assert.equal(await dlg.locator('#list input:checked').count(),1);
+   assert.match(await dlg.locator('#list label').filter({has:p.locator('input:checked')}).innerText(),/verborgen/);
+   await dlg.getByRole('button',{name:'Transparent',exact:true}).click();
+   await dlg.locator('#done').click();
+   await p.waitForFunction(()=>document.querySelector('#visibilityTarget').selectedOptions[0]?.textContent.includes('transparent'),null,{timeout:8000});
+   await edit('Anzeigen');
+   if(await p.locator('#sheet67').isVisible())await p.locator('#sheet67 .line67 button').first().click();
+   console.log('PASS shared selection and visibility');
+  }
   await drag(key==='board');const after=await read();
   const changed=after.rows.filter((row,i)=>JSON.stringify(row)!==JSON.stringify(before.rows[i]));
   console.log(key,clicked,changed.map(r=>r[0]),after.last);

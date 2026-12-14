@@ -88,3 +88,8 @@ Simplified German 3D workspace, floating actions, contact navigation, responsive
 
 ## V027.6.8-r1 · 2026-12-14
 Campus links now target workshop.html. The lab return links use index.html. V027.6.7 and the earlier studio remain linked in the archive. Added direct part drag, view-local restoration, undo and a browser test. No catalog, database or GLB changes.
+
+
+## V027.6.9-r1 · 2026-12-14
+
+Unified active catalog access, preview asset eligibility and workshop component sessions. Added legacy draft regression test. Stable workshop URL retained.
