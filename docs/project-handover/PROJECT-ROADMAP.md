@@ -96,3 +96,8 @@ Phase 3 implemented for active catalog consumers and workshop views. Next: user 
 ## V027.6.11-r1 · 2026-12-14
 
 Completed local personal imports and three public examples. Next verify real account acceptance and assess existing topology shells for generic grouping before adding logic. Retain all legacy workflows.
+
+
+## V027.6.12-r1 · 2026-12-14
+
+Geometric review available; validate suggested groups before building manual acceptance or coupled motion.

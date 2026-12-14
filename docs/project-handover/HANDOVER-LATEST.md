@@ -2,7 +2,7 @@
 
 > مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
 
-Updated 2026-12-14. Current V027.6.11-r1. Start with PROJECT-STATE.md.
+Updated 2026-12-14. Current V027.6.12-r1. Start with PROJECT-STATE.md.
 Repository: https://github.com/mbmorawej/lernwelt (main); Pages https://mbmorawej.github.io/lernwelt/.
 Read the complete historical baseline [HANDOVER-V027.5.2.md](HANDOVER-V027.5.2.md), then this and [ROADMAP](PROJECT-ROADMAP.md), [ARCHITECTURE](ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md), [OPEN-ISSUES](OPEN-ISSUES.md), [TEST-RESULTS](TEST-RESULTS.md). These public files contain no passwords, PATs, SSH keys, private account information or raw reports. Connector authorization must be checked in each new chat. GitHub connection was previously verified read/write. 
 ## نقطهٔ شروع چت جدید و قاعدهٔ ثبت در GitHub
@@ -244,3 +244,8 @@ Workshop → Bibliothek → Meine Bibliothek → 3D-Modell hinzufügen. The publ
 ## Hardware Campus · Mobile · 2026-12-14
 
 Mobile Campus fix in index.html. Shared category state, native picker up to 850 CSS pixels, compact tabs on phones. Previous commit d181a5d4637ab0a7985d9dd1f4ffe4f26bf4e3bf.
+
+
+## V027.6.12-r1 · 2026-12-14
+
+Read PROJECT-STATE first. Single scan now reports geometry-based suggestions under parts.single.groupProposals. Keep default drag intact. Backup branch backup/campus-before-groups-027-6-12.

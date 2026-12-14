@@ -113,3 +113,8 @@ Added account-scoped local GLB imports and automatic reports, three CC0 examples
 ## Hardware Campus · Mobile · 2026-12-14
 
 Fixed squeezed Hardware Campus category controls and clipped navigation. Added system category and mobile regression test.
+
+
+## V027.6.12-r1 · 2026-12-14
+
+Added non-destructive group proposals to the existing single-model report and review panel for public and local models.

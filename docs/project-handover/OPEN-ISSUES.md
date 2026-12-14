@@ -106,3 +106,8 @@ Shared visibility and selection are session-only. No automatic migration of priv
 ## V027.6.11-r1 · 2026-12-14
 
 Device-local only, no server backup. Separate browser profiles are needed on shared devices. No real-session test. Expired sessions require Campus sign-in. Exact mechanical/electrical compatibility, automatic semantic grouping, matching and insertion order remain unverified. Pair checks still need two chosen parts.
+
+
+## V027.6.12-r1 · 2026-12-14
+
+Candidates depend on orientation and axis alignment. No group edits, semantic classification, mechanical fit or approval. Incomplete topology, degenerates, open regions and >512 closed shells stop suggestions.

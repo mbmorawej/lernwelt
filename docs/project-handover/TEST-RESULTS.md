@@ -300,3 +300,8 @@ Local Chromium with local dependencies. tests/personal-library.cjs with mocked a
 ## Hardware Campus · Mobile · 2026-12-14
 
 tests/mobile-campus.cjs passed with isolated Campus and original header measurements, local Chromium touch emulation and a fixture account. Widths 320, 375, 390, 430, 600, 601, 768, 844, 1024, 1440. Category filtering, resize retention and tab taps tested. No physical iPhone test or live login.
+
+
+## V027.6.12-r1 · 2026-12-14
+
+Local node tests/group-proposals.mjs passed positive, reordered, ambiguous, overlapping, distant and partial cases. Chromium tests/catalog-models.cjs opened details and exported 1, 2 and 3 candidates for the exploded ITX, console and mini PC. Mini PC member counts 3, 4 and 1. Mock account tests/personal-library.cjs passed with 236 checks per report, session isolation and deletion. No production account test.
