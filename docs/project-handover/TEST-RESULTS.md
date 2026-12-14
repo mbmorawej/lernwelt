@@ -127,3 +127,7 @@ Local integrated and live Pages 198/198 PASS. Local Chromium unrelated GLB impor
 
 ## V027.6.3-r1 · 2026-12-14
 222/222 local integrated tests passed. Local Chromium full GLBs monitor 20 and tower 34 closed candidates. Single reversed triangle corrected on copy, nonmanifold seam and open plane rejected. Box separation after reconstruction 5 model mm. Unrelated GLB UI export without WebGL passed. [Pages deployment](https://github.com/mbmorawej/lernwelt/actions/runs/49252790166) successful. Live ATX 222/222 PASS, report ready. Repair case 173 closed candidates, zero open edges, one nonmanifold edge, 348 shared seams, 23874 triangle flips (reflected diagnostic). Board 261 closed candidates, zero open edges, 16 inconsistent edges and 12 triangle flips. All 13 source pairs have candidate shell comparisons. Positive sampled chords for indices 2–12 (UI pairs 3–13), 2.050–5.983 model mm, possibly repeated shell pairs. No general separation depth. Virtual three steel exclusions Ø8.2 mm gave 6/6 clear at Ø3.5, 6, 8 mm and 0/6 at Ø10 mm. No geometry cut, no mechanical approval.
+
+
+## 2026-12-14 · Browser 027.6.3 checkpoint
+[Recovery snapshot before component management](https://github.com/mbmorawej/lernwelt/tree/66b4ccc4ab30377bf6308fca15cbf24174ab89d4). 222/222. Eleven positive samples collapse to five shell pairs in the repair variant. After shield substitution 16 open board edges prevent a complete comparison. Three virtual openings previously simulated. Preserve all original meshes, no new cuts. Investigate covers separately.
