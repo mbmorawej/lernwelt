@@ -131,3 +131,7 @@ Local integrated and live Pages 198/198 PASS. Local Chromium unrelated GLB impor
 
 ## 2026-12-14 · Browser 027.6.3 checkpoint
 [Recovery snapshot before component management](https://github.com/mbmorawej/lernwelt/tree/66b4ccc4ab30377bf6308fca15cbf24174ab89d4). 222/222. Eleven positive samples collapse to five shell pairs in the repair variant. After shield substitution 16 open board edges prevent a complete comparison. Three virtual openings previously simulated. Preserve all original meshes, no new cuts. Investigate covers separately.
+
+
+## V027.6.4-r1 · 2026-12-14
+230/230 local tests passed. Chromium without WebGL imported the monitor and workstation, exported both sessions with remove/mount/open/close. Pages https://github.com/mbmorawej/lernwelt/actions/runs/49259111224 succeeded. Live default automatic report ready, 54/54 case meshes included. At 500² +Z hiding Front_bezel_and_mesh_2 exposed fan blades 1/2/3 from zero to 5844/5852/5853 pixels. Hiding frame _1 alone raised Top_IO_ports_1 from 24 to 312 and _3 from 0 to 72. At +Y hiding _3 raised top fan rails 66 to 11772.
