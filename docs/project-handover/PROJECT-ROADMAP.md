@@ -63,3 +63,7 @@ Review UHEE-027.6.2-Pruefbericht.json after Automatische Prüfung starten → Pr
 
 ## V027.6.3-r1 · 2026-12-14
 Next review UHEE-027.6.3-Pruefbericht.json from Automatische Prüfung starten → Prüfbericht exportieren. Check boundary evidence and individual shell pairs before any geometry fixes. No approval for physical assembly. No further source changes without explicit approval.
+
+
+## V027.6.4-r1 · 2026-12-14
+Review UHEE-027.6.4-Pruefbericht.json after Automatische Prüfung starten → Bauteile & Abdeckungen → Zurück → Prüfbericht exportieren. Require explicit approval before further source edits.
