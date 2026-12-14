@@ -63,3 +63,7 @@ collisionAudits.*.hits[].overlap and shieldEvidence.collisionAfter.hits[].overla
 
 ## V027.6.3-r1 · 2026-12-14
 collisionAudits.*.topology and shieldEvidence.collisionAfter.topology. Exact world-coordinate shared edges within each side, adjacency parity, signed volume orientation, boundary and non-manifold counts. Closed orientable components rebuilt as temporary geometry for bounded BVH resampling. No gap filling, permanent edits or self-intersection proof. Results index original surface pairs. A shell chord may occur away from the contact. No general separation depth. shieldEvidence.openingStudy models virtual steel exclusions of radius 4.1 model mm around ports blocked by the case at 8 mm. Shield retained and tested separately. ATX-specific adapter only.
+
+
+## V027.6.4-r1 · 2026-12-14
+components-v027-6-4.js inventories static meshes. componentSurvey uses six orthographic depth buffers and up to three broad thin candidates per view. componentLab logs independent display and mounted states, local roles and before/after selected versus remaining surface contacts. No original mutation or training credit.
