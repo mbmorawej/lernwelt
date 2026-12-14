@@ -1,4 +1,7 @@
 # Open issues
+
+> مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
+
 1. GPU raw model has 27.527 m length, generic names Object_9..22. Uniform scale hypothesis .01 gives 31.00669 ×132.15558 ×275.27237 mm; plausible only, not verified. Do not certify or apply silently. Need reference evidence for actual product/units and edge connector/bracket geometry; no insertion pose yet.
 2. Rear I/O repaired case still 7 audio/steel mesh pairs, 4 shield/steel, 2 potential standoff contacts. Audio intersection Y 308.94994..311.00090 mm, blocked sample Y310.04366. 8/64 audio group blocked. Shield_2 is entire flat 158.75×44.45 mm face of two triangles; may be opaque placeholder; examine actual triangles/rays before changing. Need separate repair variant + regression, not arbitrary panel cut or move board.
 3. PCIe 7 covers, four center differences -3.3024mm; not proof bracket offset error. Need mating geometry, removable covers, insertion path. 
@@ -89,3 +92,7 @@ Contact is a geometric hypothesis. No verification of threads, installed screws,
 
 ## V027.6.7-r1 · 2026-12-14
 Existing assembly solver still targets supported configurations. Single-device inspection accepts supported static GLBs. Imported labels may remain in original languages. Manual removal is a simulation. No mechanical approval or cuts.
+
+
+## V027.6.8-r1 · 2026-12-14
+No full mounting validation, cross-session pose storage or new catalog migration. A mesh with independent mesh descendants is not directly draggable to avoid moving children. No new behavior in the six-view software renderer. Existing education and authentication flows were preserved but not exhaustively replayed.

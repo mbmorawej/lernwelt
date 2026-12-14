@@ -1,4 +1,7 @@
 # Verified baseline results — V027.5.2
+
+> مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
+
 Source: actual user browser JSON UHEE-027.5.2-Pruefbericht.json (2026-12-11), original in handover bundle. Public summary excludes personal metadata and raw report.
 24/24 self-tests; interaction pan 10, part 6, rotate 3, all pass; automatic repair clone isolation pass, fault false, display reset false (not moved). Original asset hashes board b21d4ca8391b6ab35c024aa3aa128461dd7d75daf271f5a0d39ed71cc3a67938, GPU 94015425c5f0d703a5cc2bf45d2bea75eee66047b44814b3f38b9fa4c391d815. Case original hash check in repair module. 
 Board PCB 305.01×1.6×244.009 mm; original case 9 standoffs; repaired pose 9/9, orientation dot 1, contact delta ~4.64e-8 mm, rear plane -235 mm gap 0, clearance estimated 5.73999 mm (not local solid check). Repair case reflected X, standoffs shifted [0,-3.3,-11] mm, source unchanged. Rear shield bounds x34.81..79.26 y307.70..466.45 z-235..-234.60. 
@@ -159,3 +162,9 @@ Local Chromium WebGL with imported geometry and replay of user 027.6.5 audit: 23
 
 ## V027.6.7-r1 · 2026-12-14
 Chromium local tests with monitor and workstation GLBs as unrelated geometry fixtures: 236/236 self-tests, selection, hide, show, JSON download. After responsive framing fix verified 390px viewport, drawer and selection. Replayed 13 repair pairs for next/previous UI (11 possible overlaps, 2 plausible contacts), checked camera target change. WebGL disabled: single monitor fallback opened 6 parts, expert toggle worked. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49269393967. Live default interaction not retested.
+
+
+## V027.6.8-r1 · 2026-12-14
+Baseline b8fca10bfe12ee35a05c6e754575bf9cebd6e8f9. Local Chromium with WebGL and locally resolved Three.js modules: 236/236 self-tests, UHEE-027.6.8-Pruefbericht.json, approval false. Mouse on workstation, emulated touch on monitor, plus synthetic assembly with rotated nonuniform parent using those test fixtures. Each drag changed exactly one selected mesh world matrix, kept the camera fixed and passed the engineering snapshot check. Round-trip view switching preserved coordinates. Ctrl+Z, undo button and reset each restored original matrices. Background drag changed camera only. Campus links and both lab return targets checked statically. No physical compatibility test between fixtures. Live default interaction not retested.
+
+To repeat: from repo root serve with python -m http.server 8137 --bind 127.0.0.1 and run node tests/workshop-drag.cjs with Playwright, Chromium and CDN access. The test injects observation hooks and a synthetic pose only in the local browser response.

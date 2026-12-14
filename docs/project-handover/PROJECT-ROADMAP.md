@@ -1,4 +1,7 @@
 # Project roadmap
+
+> مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
+
 - LF1 preserve real Cisco switch ports, monitor and tablet/stele, off/on audio, lesson navigation Fachrichtung → Kurs/AP1/AP2 → Lernfeld, Glass Dock, sources, Text lesen/Markieren/Notiz, XP/Level/Regeln, progress and responsive iPhone/Safari, modern animated landing. Previous features not all regression-tested.
 - LF2 Hardware Campus: shared component library, PC-Konfigurator, Meine Projekte, Montage-Labor; real case/board/CPU/RAM/GPU/SSD/cooler/PSU with actual sizes, mounting, locks, screws, cables, rear ports, ventilation. Do not lose earlier lab or use artificial shrink-to-fit.
 - V027.5.3 implemented: uniform scale reference variants, anonymous mesh shape candidates, separate rear obstruction samples; user browser report reviewed; 30/30 engine tests, 5/5 interaction checks. Digital passport evidence persisted in report, catalog migration still pending. Then validate GPU bracket/edge connector, correct actual aperture if justified with separate variant and repeat all affected tests. 
@@ -79,3 +82,7 @@ Next review UHEE-027.6.6-Pruefbericht.json after Automatische Prüfung starten �
 
 ## V027.6.7-r1 · 2026-12-14
 Review V027.6.7 UI feedback and optional UHEE-027.6.7-Pruefbericht.json. No further source edits without explicit approval.
+
+
+## V027.6.8-r1 · 2026-12-14
+Stabilization and direct movement completed. Next: user acceptance per PROJECT-STATE. Preserve educational projects. Stage 3 awaits explicit confirmation.

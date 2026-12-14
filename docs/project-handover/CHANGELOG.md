@@ -1,4 +1,7 @@
 # Changelog
+
+> مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
+
 - V017–V018 LF1 responsive, 3D Switch/Monitor, Glass Dock, lesson and sources. Preserve previous work.
 - V025.6 catalog/render; V026 connector engine, projects/lab; V026.8 production baseline backup.
 - V027.3 geometry previews 3.1/3.2/3.3: case, board, standoff and rear analysis, manual alignment provisional.
@@ -81,3 +84,7 @@ Normal mode exposes contact overlays, per-pair camera targeting, evidence and su
 
 ## V027.6.7-r1 · 2026-12-14
 Simplified German 3D workspace, floating actions, contact navigation, responsive framing, no model changes.
+
+
+## V027.6.8-r1 · 2026-12-14
+Campus links now target workshop.html. The lab return links use index.html. V027.6.7 and the earlier studio remain linked in the archive. Added direct part drag, view-local restoration, undo and a browser test. No catalog, database or GLB changes.

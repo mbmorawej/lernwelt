@@ -1,5 +1,8 @@
 # LernfachIT — HANDOVER-LATEST
-Updated 2026-12-14. Current V027.6.7-r1. Read the final section for live results and next steps.
+
+> مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
+
+Updated 2026-12-14. Current V027.6.8-r1. Start with PROJECT-STATE.md.
 Repository: https://github.com/mbmorawej/lernwelt (main); Pages https://mbmorawej.github.io/lernwelt/.
 Read the complete historical baseline [HANDOVER-V027.5.2.md](HANDOVER-V027.5.2.md), then this and [ROADMAP](PROJECT-ROADMAP.md), [ARCHITECTURE](ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md), [OPEN-ISSUES](OPEN-ISSUES.md), [TEST-RESULTS](TEST-RESULTS.md). These public files contain no passwords, PATs, SSH keys, private account information or raw reports. Connector authorization must be checked in each new chat. GitHub connection was previously verified read/write. 
 ## نقطهٔ شروع چت جدید و قاعدهٔ ثبت در GitHub
@@ -210,3 +213,7 @@ Existing assembly solver still targets supported configurations. Single-device i
 - بررسی مجدد پیشنهادی در مرورگر: Einzelteil → انتخاب یا بارگذاری مدل → Prüfung starten → کلیک روی قطعه → Ausblenden → Bearbeiten → Anzeigen → Bericht. این مراحل را روی هر دو مدل تکرار کن. در Montage با مدل‌های پیش‌فرض، Probleme و Weiter را آزمایش کن. گزارش مورد انتظار `UHEE-027.6.7-Pruefbericht.json` است. بخش‌های selfTests، inlineInspection، contactEvidence و approval را بررسی کن.
 - آخرین آزمون محلی ۲۳۶ از ۲۳۶ موفق بود. تعامل مستقیم نسخهٔ منتشرشده هنوز دوباره آزمایش نشده است. آخرین گزارش کاربر مربوط به ۰۲۷.۶.۶ بود. در حالت repair دو تماس محتمل و یازده جفت دارای هم‌پوشانی در پنج جفت پوسته یافت شد. تأیید مکانیکی صادر نشده است. هیچ برشی انجام نشده است.
 - قدم بعدی بررسی تجربهٔ کاربر در رابط ساده و گزارش تازه در صورت وجود است. بررسی مدل تکی و حل سازگاری مونتاژ دامنه‌های متفاوت دارند. پشتیبانی از مونتاژ همهٔ دستگاه‌ها کامل نیست. پیش از تغییر کد، درخواست صریح کاربر را بررسی کن.
+
+
+## V027.6.8-r1 · 2026-12-14
+برای ادامه از سند وضعیت مرجع آغاز کن. ورودی‌های جدید، قابلیت‌های حفظ‌شده، نقطهٔ بازگشت و گام بعد در آن ثبت شده‌اند. تغییرات مرحلهٔ ۳ مجاز نشده‌اند.

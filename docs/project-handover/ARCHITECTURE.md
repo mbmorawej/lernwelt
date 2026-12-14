@@ -1,4 +1,7 @@
 # UHEE — Universal Hardware Engineering Engine
+
+> مرجع وضعیت جاری و ادامهٔ پروژه [PROJECT-STATE.md](PROJECT-STATE.md) است. بخش‌های نسخه‌های قبلی تاریخچه‌اند.
+
 Shared engine behind learner Hardware Campus and Engineering Studio, not standalone product. Catalog & passports → geometry → anchors → compatibility → rigid pose → collision & connector access → repair evidence → retest → approval gate → report. Unknown never approved. Real hardware electrical specifications independent of mesh. Versioned asset/source/license/hash/units and evidence; anchors positionMm/quaternion/type/gender/tolerance/allowed targets. glTF assumed metres, engineering mm, Y-up; actual physical scale must be evidenced.
 Workflow left ten steps: Bauteilauswahl, Modellprüfung, Ankerpunkte, Kompatibilität, Positionierung, Mechanische Prüfung, Fehlerbehebung, Endprüfung, Freigabe, Prüfbericht. Single primary action, automatic sequence; user confirms repair. Viewer right, mobile responsive. Door/light/x-ray/collision/focus/camera views; pan drag, Shift move display part, Alt rotate, double click focus, reset. Canonical roots isolated; display clone transforms never used for collision; shared immutable geometry/material resources, private display materials only. Hide overlays when display moves. Snapshot checks before/after; lock on mismatch. 
 ## Files
@@ -79,3 +82,7 @@ hardware/engine/evidence-v027-6-6.js uses transformed bore endpoints and standof
 
 ## V027.6.7-r1 · 2026-12-14
 Simple mode uses the active inventory, current mesh state and pose evidence. Drawer, context actions and five bottom controls use shared operations. Camera frame uses bounding box projections and viewport aspect. Expert tools remain. قابلیت‌های جدید باید بین انواع دستگاه‌ها مشترک باشند. رفتار را با قابلیت‌ها، هندسه، ابعاد، ساختار و داده‌های معتبر تعیین کنید. وابستگی به نام دستگاه، نام فایل، شمارهٔ مش یا یک مدل خاص مجاز نیست. ابهام را «نیازمند بررسی» نشان دهید. کنترل دستی ویژگی‌های نامشخص باید از تشخیص خودکار تفکیک شود. مدل‌های اصلی، نسخه‌های پیشین و دسترسی به ابزار تخصصی حفظ شوند. در آزمون از مدل‌های متفاوت استفاده کنید. قواعد اختصاصی قدیمی به قابلیت‌های تازه تعمیم داده نشوند.
+
+
+## V027.6.8-r1 · 2026-12-14
+The active WebGL workshop uses one ray hit for pointer selection and manipulation. A camera-facing drag plane passes through the picked point. World deltas are converted to parent-local coordinates. Only display clones move. View-specific local transforms are kept by mesh path for this analysis, cleared on model reset or new analysis. Moving disables original contact overlays. The fallback stays separate.
