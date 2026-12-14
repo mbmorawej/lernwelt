@@ -151,3 +151,7 @@ Local WebGL Chromium with workstation and monitor as arbitrary geometry fixtures
 
 ## V027.6.6-r1 · 2026-12-14
 Local Chromium WebGL with imported geometry and replay of user 027.6.5 audit: 236/236, numbered focus events, overlay objects, camera targets and JSON verified. Repair 9 matching sites, 2 plausible bearing pairs and 11 positive mesh pairs (5 unique shell pairs). Shield: 2 plausible, 7 positive, 1 crossing, 3 unresolved. Pages deployment succeeded https://github.com/mbmorawej/lernwelt/actions/runs/49266754619. Live default interaction not retested.
+
+
+## Browser 027.6.6 checkpoint
+[Recovery before simplified workspace](https://github.com/mbmorawej/lernwelt/tree/5772c86ebe2e11abdc7982efacf8dc76f34eed4b). User report: 236/236, repair 2 possible supports and 11 overlapping pairs across 5 shell pairs. No mechanical approval. Retain expert workflow.
