@@ -77,3 +77,7 @@ Added inline display actions, focus, isolation, local removal designation and se
 
 ## V027.6.6-r1 · 2026-12-14
 Normal mode exposes contact overlays, per-pair camera targeting, evidence and suggested checks. Sidebar includes variant-specific findings. Disabled original overlay during display movement or simulated removal.
+
+
+## V027.6.7-r1 · 2026-12-14
+Simplified German 3D workspace, floating actions, contact navigation, responsive framing, no model changes.
