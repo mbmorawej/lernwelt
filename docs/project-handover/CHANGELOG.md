@@ -65,3 +65,7 @@ Added axial overlap sampling, closed-edge screening, contact coverage, 3D measur
 
 ## V027.6.3-r1 · 2026-12-14
 Added temporary cross-mesh reconstruction, orientation correction, per-shell sampling and rear opening simulation.
+
+
+## V027.6.4-r1 · 2026-12-14
+Studio now links to https://mbmorawej.github.io/lernwelt/engineering-workflow-v027-6-4.html (979f34676f4edd9809e521fa30b84d891ccf883c). V027.6.3 archived. No GLB edits or cuts.
